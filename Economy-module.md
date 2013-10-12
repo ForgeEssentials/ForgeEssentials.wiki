@@ -29,6 +29,7 @@ The syntax is:<br />
 Examples:<br />
 ``/paidcommand @p 100 i diamond 1`` would add 1 diamond for a 100 currency <br />
 ``/sellcommand @p 64x3:0 i diamond 1`` would add 1 diamond for a stack of dirt(id 3)
+``/sellcommand @p 32x17 addtowallet @p 1`` would sell 32 Oak Wood (id 17) for 1 gold
 ### Footnote
 <br />
 I'm sure that someone will clear this up, or add to it if I don't get to it in the next couple of days. --Zhivotnoya
