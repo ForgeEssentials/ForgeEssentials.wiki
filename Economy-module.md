@@ -7,7 +7,7 @@ A Basic server economy module. Players have access to a virtual wallet and with 
 
 ``` S:currencyPlural=Credits``` The plural form of your currency
 
-``` I:startbuget=100 ``` _not a typo_ The ammount of money players start with when they join the server
+``` I:startbuget=100 ``` _not a typo_ The amount of money players start with when they join the server
 
 # Commands and Permissions
 
@@ -24,12 +24,12 @@ Inteded for use with commandblocks.
 <br />
 <br />
 The syntax is:<br />
-``/paidcommand <player> <amount> <command [args]>``<br />
-``/sellcommand <player> <['amount'x]item[:'meta']> <command [args]>``<br />
+``/paidcommand <player> <amount> <command [args]>`` Takes money from the player and executes a command<br />
+``/sellcommand <player> <['amount'x]item[:'meta']> <command [args]>`` Takes items from the player and executes a command<br />
 Examples:<br />
-``/paidcommand @p 100 i diamond 1`` would add 1 diamond for a 100 currency <br />
-``/sellcommand @p 64x3:0 i diamond 1`` would add 1 diamond for a stack of dirt(id 3)
-``/sellcommand @p 32x17 addtowallet @p 1`` would sell 32 Oak Wood (id 17) for 1 gold
+``/paidcommand @p 100 i diamond 1`` would add 1 diamond for 100 currency <br />
+``/sellcommand @p 64x3:0 i diamond 1`` would add 1 diamond for a stack of dirt(id 3)<br />
+``/sellcommand @p 32x17 addtowallet @p 1`` would buy 32 Oak Wood (id 17) for 1 gold (player gets 1 gold)<br />
 ### Footnote
 <br />
 I'm sure that someone will clear this up, or add to it if I don't get to it in the next couple of days. --Zhivotnoya
