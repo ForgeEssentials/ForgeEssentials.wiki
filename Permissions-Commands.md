@@ -4,8 +4,16 @@ That's right, I've deemed the system finished *enough* to warrant documentation.
 ## Where to Begin
 Well, let's start off with the basics. 
 
-### Zones
+## Zones
 Zones allow multiple areas of layered permissions.  For more detailed information, see the [zones page] (https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-System-and-Zones).  For the purpose of this document, however, I will say this:  The root zone is called _GLOBAL_.  This is the zone that all WORLD zones reside in.  Each dimension has its own unique Zone.
+
+### "Here"
+You can use the keyword "here" to specify the zone you're in.  The zone manager will search for the lowest-level zone, and work its way up to the WorldZones as its highest reach.
+
+## Groups
+
+### Listing Groups
+<table><tr><td>/p group list</td></tr></table>
 
 ### Creating Groups
 <table><tr><td>/p group create &#60group&#62</td></tr></table>
@@ -16,6 +24,7 @@ Groups, by default, are created in the _GLOBAL_ zone.  You can change this by sp
 Each zone can have multiple groups, and groups can be part of multiple zones (this particular feature not yet implemented).  Groups specified under the _GLOBAL_ zone are frowned upon, but will serve well enough as cross-world group usage in a pinch.
 
 Now for another tag: _SUPER_.  Use this ZoneName if you have any group that needs to have its permissions checked FIRST, before anything else.  _SUPER_ is also global: it spans worlds.  But unlike _GLOBAL_, which is always checked last, a player's _SUPER_ group is always checked first, before any local zones or world zones.
+
 ### Modifying Groups
 <table><tr><td>/p group &#60group&#62 (prefix|suffix|parent|priority) set &#60value&#62 [zone]</td></tr></table>
 
@@ -28,8 +37,6 @@ Allow == true, deny == false.  You can use this command to change a group's sett
 <table><tr><td>/p group delete &#60group&#62 [zone]</td></tr></table>
 
 Last in this area is the delete command.  Like everything else, it defaults to the worldZone, but you can specify the zone.
-### "Here"
-Also, you can use the keyword "here" to specify the zone you're in.  The zone manager will search for the lowest-level zone, and work its way up to the WorldZones as its highest reach.
 
 ##Users
 Next is the users section.  Users can be a part of many different groups.  In fact, it's bound to happen throughout the course of your server, as anyone who makes a zone has admin rights over that zone for the users who come into them.  Players also have their own permissions that you can set.  A player's permissions are checked before the zone and allowed unless the zone specifically denies them the permission.  This is always the case, except when a player has a _SUPER_ permission.  Then that is ALWAYS what is used, whether it's allowed or denied.  Any zone that deals with that specific node has no effect on that node.
