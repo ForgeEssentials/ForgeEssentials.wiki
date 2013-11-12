@@ -1,8 +1,6 @@
 ## A New Start
 Welcome, one and all, to the fantastical explanation you've all been waiting for:  Permissions commands!
 That's right, I've deemed the system finished *enough* to warrant documentation.  So, without further adieu, let us begin!
-## Where to Begin
-Well, let's start off with the basics. 
 
 ## Zones
 Zones allow multiple areas of layered permissions.  For more detailed information, see the [zones page] (https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-System-and-Zones).  For the purpose of this document, however, I will say this:  The root zone is called _GLOBAL_.  This is the zone that all WORLD zones reside in.  Each dimension has its own unique Zone.
@@ -17,7 +15,6 @@ You can use the keyword "here" to specify the zone you're in.  The zone manager 
 
 ### Creating Groups
 <table><tr><td>/p group create &#60group&#62</td></tr></table>
-Yes, I have it notated that way for a reason :P
 
 Groups, by default, are created in the _GLOBAL_ zone.  You can change this by specifying a zone for any [zone] parameter in the commands.
 
@@ -56,6 +53,17 @@ Using it this way allows you to modify a player's super permissions, those that 
 
 Using this without the set, add or remove keywords will allow you to view the player's current group's name.  Using "set" will clear whatever other groups the player is in, either in the specified zone, or in _GLOBAL_ by default, and add them to the specified group.  Adding merely makes them part of the group in addition to whatever others they may be in, and remove takes them out of the group.
 
+### Viewing Permissions for a User or Group
+<table><tr><td>/p export</td></tr></table>
+
+This command will export all setting to a group of files located in _.../ForgeEssentials/Permissions/export/_:
+* groups.txt - All groups and their parent, prefix, suffix, priority, and players within the group
+* permissionProps.txt - ?
+* permissions.txt - All groups and players, along with the specific permissions that apply to each
+* players.txt - All players along with their prefix and suffix
+
+There is currently no way to list what permissions a player is affected by in the game console.
+
 ##Examples
 Now, I know, when reading that, that it might seem a little confusing.  However, don't worry about the zones too much, as they are a more advanced level of protection and administration.  We made the defaults the way they are so that you don't have to worry about getting your permissions set up quickly.  Any group you create will, by default, be used across all dimensions in your server.  That being said, however, examples are always a great help.  So here's at least one:
 
@@ -86,6 +94,8 @@ What to call our group?  Let's see, most of those are pretty basic, but the abil
 <tr><td>/p user AbrarSyed group set Members</td></tr></table>
 And there you go!  AbrarSyed is now a part of the Members group, and can use those specific commands and place/break blocks and utilize right clicks.
 ## Superperms
+**Superperms do not work as of build #219.**
+
 Now, what if there was one thing you wanted Abrar, and only Abrar, to be able to do no matter where he was, like, say, /i.  All you'd have to do is run this command:
 <table><tr><td>/p user AbrarSyed supers allow ForgeEssentials.BasicCommands.i</td></tr></table>
 And bam, Abrar can now give himself whatever he wants, wherever he wants, whenever he wants, no matter what other groups or zones say about that node.  You can do the same for any players you put in staff groups, and make super groups by using the _SUPER_ zone tag.
