@@ -16,28 +16,28 @@
 		<td>Displays information about the zone such as parent, priority, and location</td>
 	</tr>
 	<tr>
-		<td>/zone &lt;define> &lt;name> </td>
+		<td>/zone define &lt;zonename> </td>
 		<td>Creates a a zone with the given name</td>
 	</tr>
 	<tr>
-		<td>/zone &lt;redefine> &lt;name> </td>
+		<td>/zone redefine &lt;zonename> </td>
 		<td>Changes an existing zone to the new selection</td>
 	</tr>
 	<tr>
-		<td>/zone &lt;remove|delete> &lt;name> </td>
+		<td>/zone &lt;remove|delete> &lt;zonename> </td>
 		<td>Removes the specified zone</td>
 	</tr>
 	<tr>
-		<td>/zone &lt;setparent> &lt;name> &lt;name></td>
+		<td>/zone setparent &lt;zonename1> &lt;zonename2></td>
 		<td>Sets the parent of the first zone to the second zone.</td>
 	</tr>
 	<tr>
-		<td>/zone &lt;entry> &lt;name> [... message ...]</td>
+		<td>/zone entry &lt;zonename> [... message ...]</td>
 		<td>Sets the zone's entry message to the specified.<br>
 keyword "remove" as the message will erase any existing message</td>
 	</tr>
 	<tr>
-		<td>/zone &lt;exit> &lt;name> [... message ...]</td>
+		<td>/zone exit &lt;zonename> [... message ...]</td>
 		<td>Sets the zone's exit message to the specified.<br>
 keyword "remove" as the message will erase any existing message</td>
 	</tr>
