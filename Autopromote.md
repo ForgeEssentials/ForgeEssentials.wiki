@@ -1,46 +1,14 @@
-* [Commands](#command)
-* [Other Info](#other)
+**COMMANDS**  
+Command: `/autopromote`. Alias: `/ap`
 
-# Commands <a name="command"></a>
-Command: "/autopromote". Alias: "/ap"
-<table>
-	<tr>
-		<th>Command Usage</th>
-		<th>Permission Node</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>/ap [zone] [get]</td>
-		<td>ForgeEssentials.autoPromote</td>
-		<td>Get the autopromote for the [zone] you are in.</td>
-	</tr>
-	<tr>
-		<td>/ap &lt;zone> <enable|disable></td>
-		<td>ForgeEssentials.autoPromote</td>
-		<td>Enables or disables the autopromote for that zone.</td>
-	</tr>
-	<tr>
-		<td>/ap &lt;zone> edit add <time> <group></td>
-		<td>ForgeEssentials.autoPromote</td>
-		<td>Add a time and corresponding group to the list.</td>
-	</tr>
-	<tr>
-		<td>/ap &lt;zone> message [get]</td>
-		<td>ForgeEssentials.autoPromote</td>
-		<td>Get the current message</td>
-	</tr>
-	<tr>
-		<td>/ap &lt;zone> message <enable|disable></td>
-		<td>ForgeEssentials.autoPromote</td>
-		<td>Enables or disables the autopromote message for that zone.</td>
-	</tr>
-	<tr>
-		<td>/ap &lt;zone> message set [msg ...]</td>
-		<td>ForgeEssentials.autoPromote</td>
-		<td>Set the message. Use %time for the time played, %group for the new group and '&'for color codes.</td>
-	</tr>
-	<tr>
-</table>
-
-# Other Info <a name="other"></a>
-This system was writen by Dries007 and will most likely contain bugs.
+Command Usage                         |Permission Node      |Description
+--------------------------------------|---------------------|---
+`/ap <zone> get`                      |`fe.perm.autoPromote`|Get the status of autopromote for the zone specified.
+`/ap <zone> enable`                   |`fe.perm.autoPromote`|Enables autopromote for that zone.
+`/ap <zone> <disable>`                |`fe.perm.autoPromote`|Disables autopromote for that zone.
+`/ap <zone> edit add <number> <group>`|`fe.perm.autoPromote`|Add a group to a numbered position the list.
+`/ap <zone> edit delete <number>`     |`fe.perm.autoPromote`|Add a numbered position from the list.
+`/ap <zone> message [get]`            |`fe.perm.autoPromote`|Get the current message
+`/ap <zone> message enable`           |`fe.perm.autoPromote`|Enables the autopromote message for that zone.
+`/ap <zone> message disable`          |`fe.perm.autoPromote`|Disables the autopromote message for that zone.
+`/ap <zone> message set <msg ...>`    |`fe.perm.autoPromote`|Set the message. Use %time for the time played, %group for the new group and '&'for color codes.
