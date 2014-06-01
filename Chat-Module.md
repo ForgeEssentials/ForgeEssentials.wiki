@@ -10,27 +10,59 @@ The chat configuration file contains a list of banned words. You can add and rem
 
 **COMMANDS**
 
-Command Usage|Aliases|Permission Node|Description
-------|-------------|-----|------
-`/msg [player,server,console,irc] <message>`|`/tell` or `/whisper`|`fe.chat.msg`|Sends a message directly to a player. Sends a private message.
-`/r`||`fe.chat.r`|Replies to a message
-`/nickname <nick>`|`/nick`|`fe.chat.nickname`|Changes the your own nickname
-`/nickname del`|`/nick`|`fe.chat.nickname`|Removes your own nickname
-`/nickname <playername> <nick>`|`/nick`|`fe.chat.nickname.others`|Changes another players nickname
-`/nickname <playername> del`|`/nick`|`fe.chat.nickname.others`|Removes another players nickname
-`/mute <playername>`||`fe.chat.mute`|Mutes a player
-`/unmute <player>`||`fe.chat.unmute`|Unmutes a player
-`/pm <player>`||`fe.chat.pm`|Enable persistent message for a player. Use /pm to turn off.
-`/mail <playername> <message>`|`/femail`|`fe.chat.mail`|Sends a message to someone which can be read later.
-`/automessage select <id>`|`/am`|`fe.chat.automessage`|Select a message as the next message to broadcast
-`/automessage broadcast <id>`|`/am`|`fe.chat.automessage`|Broadcast a selected message
-`/automessage add <message>`|`/am`|`fe.chat.automessage`|Add a message
-`/automessage del <id>`|`/am`|`fe.chat.automessage`|Remove a message
-`/irc <reconnect>`||`fe.chat.irc`| Connects the IRC bot to the configured IRC server.
-`/irc <disconnect>`||`fe.chat.irc`| Disconnects the IRC bot to the configured IRC server.
+**_AutoMessage_**  
+`/automessage (select/broadcast/del) <id>` or `/am`  
+`fe.chat.automessage`  
+Select a message as the next message to broadcast or broadcasts a selected message or delete a message.  
+`/automessage add <message>`  
+Add a message
+
+**_IRC_**  
+`/irc (reconnect/disconnect)`  
+`fe.chat.irc`  
+Connects the IRC bot to the configured IRC server or disconnects it.
+
+**_Mail_**  
+`/mail <playername> <message>` or `/femail`  
+`fe.chat.mail`  
+Sends a message to someone which can be read later.
+
+**_Msg_**  
+`/msg (<playername>/server/console/irc) <message>` or `/tell` or `/whisper`  
+`fe.chat.msg`  
+Sends a message directly to a player. Sends a private message.
+
+**_Mute_**  
+`/mute <playername>`  
+`fe.chat.mute`  
+Mutes a player.
+
+**_Nickname_**  
+`/nickname (<nick>/del)` or `/nick`  
+`fe.chat.nickname`  
+Changes or removes your own nickname.  
+`/nickname <playername> (<nick>/del)`  
+`fe.chat.nickname.others`  
+Changes or removes the specified players nickname.
+
+**_Pm_**  
+`/pm <playername> [message]`  
+`fe.chat.pm`  
+Sets or removes a persistant message.
+
+**_R_**  
+`/r`  
+`fe.chat.r`  
+Replies to a message.
+
+**_Unmute_**  
+`/unmute <playername>`  
+`fe.chat.unmute`  
+Unmutes a player.
 
 **OTHER PERMISSIONS**  
-`fe.chat.usecolor`  Controls if a & format tags will be replaced when the player chats.
+`fe.chat.usecolor`  
+Controls if a & format tags will be replaced when the player chats.
 
 **IRC INTERGTATION**  
 The chat module now contains integrated support for IRC courtesy of luacs1998. If you know what IRC is... then this feature is largely self-explanatory. Settings for IRC may be found in the chat config. 

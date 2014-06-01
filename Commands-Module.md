@@ -97,7 +97,7 @@ Changes the specified player's gamemode to the specified type (can be number or 
 `fe.commands.getcommandbook`  
 Gives you a book with all the commands you are allowed to use.  
 
-**_Give_**
+**_Give_**  
 `/give <playername> <item[:meta]> [amount]`  
 `fe.commands.give`  
 Gives the specified player the specified amount of the specified item.  Meta and amount are optional.  If not specified, meta defaults to 0, amount defaults to 64.

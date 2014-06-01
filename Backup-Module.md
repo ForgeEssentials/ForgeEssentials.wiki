@@ -11,11 +11,10 @@ And you can use the AutoBackup & AutoRemove functions, explained in the config, 
 
 **COMMANDS**  
  
- Command Usage         |Permission Node|Description
------------------------|---------------|---
-`/backup`              |`fe.backup`    |Makes a backup of all loaded worlds.
-`/backup <dimensionID>`|`fe.backup`    |Makes a backup of a specific world.
-`/backup <foldername>` |`fe.backup`    |Specifies which folder to backup to relative to the server's jar file.
+**_Backup_**  
+`/backup [(<dimID>/<foldername>)]`  
+`fe.backup`  
+Makes a backup of all loaded worlds or a specific dimension or specifies which folder to backup to relative to the servers jar.
 
 **AUTOBACKUP**  
 Some properties explained:
