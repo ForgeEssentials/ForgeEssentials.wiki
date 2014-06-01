@@ -1,14 +1,263 @@
-### /back  
-Teleport to your last death point.  
-_ForgeEssentials.BasicCommands.back_  
-### /home [here|x y z]  
-Teleports your to your home.  
-_ForgeEssentials.BasicCommands.home_  
- "/home here" sets your home to your current location.  
- "/home x y z" sets your home to specific coordinates, where x, y, and z are numbers.  
-_ForgeEssentials.BasicCommands.home.set_  
-### /burn [me|player] [ammount]  
-sets a player on fire. Default ammount is 15.  
-_ForgeEssentials.BasicCommands.burn.me_  
-_ForgeEssentials.BasicCommands.burn.{player}_  
-_ForgeEssentials.BasicCommands.burn_  
+**SYNTAX EXPLANATION**  
+  
+Anything surrounded by `[ ]` is optional and to be replaced.  
+Anything surrounded by `< >` is required and to be replaced.  
+Anything surrounded by `( )` are one or more alternatives separated by `/`, choose one.
+
+
+**COMMANDS**  
+
+**_AFK_**  
+`/afk`  
+`fe.commands.afk`  
+Marks you as away from keyboard and makes you invulnerable.
+
+**_Bind_**  
+`/bind <(left/right/clear)> <command>`  
+`fe.commands.bind`  
+Binds a command to left/right-click with the object you are currently holding.
+
+**_Burn_**  
+`/burn [seconds]`  
+`fe.commands.burn`  
+Sets you on fire.  
+`/burn <playername> [seconds]`  
+`fe.commands.burn.others`  
+Sets a player on fire.
+
+**_Butcher_**  
+`/butcher`  
+`fe.commands.butcher`  
+Kills all hostile mobs within 10 blocks.  
+`/butcher <(<radius>/-1/world)> <type> <x>, <y>, <z> <dimID>`  
+`fe.commands.butcher`  
+Kill all mobs within a certain radius. Putting "world" instead of a numerical radius specifies the entire dimension.  The 6 types you can choose from are: passive (all non-hostile mobs except tamed animals), hostile (doesn't cover bosses), golem, villager, tamed, and all (everything but bosses and players).  
+
+**_Capabilities_**  
+`/capabilities`  
+`fe.commands.capabilities`  
+Lists possible capabilities.  
+`/capabilities <playername>`  
+`fe.commands.capabilities`  
+Lists the players capabilities.  
+`/capabilities <playername> <capability> <(true/false)>`  
+`fe.commands.capabilities`  
+Allows you to add capabilities to players.
+
+**_ChunkLoaderList_**  
+`/chunkloaderlist`  
+`fe.commands.chunkloaderlist`  
+Lists all chunkloaders.
+
+**_Colorize_**  
+`colorize`  
+`fe.commands.colorize`  
+On rightclick it takes written color codes on signs and changes the text color.
+
+**_Craft_**  
+`craft`  
+`fe.commands.craft`  
+Portable crafting table in command form.
+
+**_DoAs_**  
+`/doas <playername> <command>`  
+`fe.commands.doas`  
+Does a command as another player.
+
+**_Drop_**  
+`/drop <X> <Y> <Z> <ItemID> <Meta> <Quantity>`  
+`fe.commands.drop`  
+Spawns in an item at the coordinates either as a dropped item or placed inside a targeted inventory.
+
+**_Enchant_**  
+`/enchant <enchantmentname> <level>`  
+`fe.commands.enchant`  
+Enchants the item you are currently holding to the specified numeric level.
+
+**_Enderchest_**  
+`/enderchest` or `/echest`  
+`fe.commands.enderchest`  
+Opens your vanilla enderchest inventory.
+
+**_Findblock_**  
+`/findblock <blockname> [max distance] [amount of blocks] [speed]` or `/fb`  
+`fe.commands.findblock`  
+Finds where blocks are by name.
+
+**_GameMode_**  
+`/gamemode [type]` or `/gm`  
+`fe.commands.gamemode`  
+Changes your gamemode to the specified type (can be number or string).  If type is not specified, game mode is changed from survival/adventure to creative, or creative to survival.  
+`/gamemode <playername> [type]`  
+`fe.commands.gamemode.others`  
+Changes the specified player's gamemode to the specified type (can be number or string).  If type is not specified, game mode is changed from survival/adventure to creative, or creative to survival.
+
+**_GetCommandBook_**  
+`/getcommandbook` or `/cmb` or `/gcmb`  
+`fe.commands.getcommandbook`  
+Gives you a book with all the commands you are allowed to use.  
+
+**_Give_**
+`/give <playername> <item[:meta]> [amount]`  
+`fe.commands.give`  
+Gives the specified player the specified amount of the specified item.  Meta and amount are optional.  If not specified, meta defaults to 0, amount defaults to 64.
+
+**_Heal_**  
+`/heal`  
+`fe.commands.heal`  
+Restores your health, hunger and extinguishes them.  
+`/heal <playername>`  
+`fe.commands.heal.others`  
+Restores the target's health, hunger and extinguishes them.
+
+**_InventorySee_**  
+`/invsee <playername>`  
+`fe.commands.invsee`  
+Allows you to see a player's inventory. Top row is their hotbar.
+
+**_Jump_**  
+`/jump` or `/j`  
+`fe.commands.jump`  
+Teleports you to the location you are currently looking at.
+
+**_Kill_**  
+`/kill`  
+`fe.commands.kill`  
+Kill yourself.  
+`/kill <playername>`  
+`fe.commands.kill.others`  
+Kill the specified player.
+
+**_Kit_**  
+`/kit`  
+`fe.commands.kit`  
+Lists available kits.  
+`/kit <kitname>`  
+`fe.commands.kit.<kitname>`  
+Get a kit.  
+`/kit set <kitname> [timeout in seconds]`  
+`fe.commands.kit.admin`  
+Save your inventory as a kit.  
+`/kit del <kitname>`  
+Delete a kit.
+
+**_List_**  
+`/list` or `/who` or `/online` or `/players`  
+`fe.commands.list`  
+Gives you a list of all online players.
+
+**_Locate_**  
+`/locate <playername>` or `/loc` or `/gps` or `/playerinfo`  
+`fe.commands.locate`  
+Gives you the position of a player.
+
+**_Modlist_**  
+`/modlist [pagenumber]`  
+`fe.commands.modlist`  
+Prints a list of mods installed on the server.
+
+**_Motd_**
+`/motd [(reload)]`  
+`fe.commands.motd`  
+Get the message of the day or reload it from file.
+
+**_Ping_**  
+`/ping`  
+`fe.commands.ping`  
+Gives the time taken to communicate with the server in milliseconds.
+
+**_Potion_**  
+`/potion me <effect> <duration> [amplifier]`  
+`fe.commands.potion`  
+Applies the specified effect to you for the specified duration.  
+`/potion <playername> <effect> <duration> [amplifier]`  
+`fe.commands.potion.others`  
+Applies the specified effect to the specified player for the specified duration.
+
+**_Pulse_**  
+`/pulse <X> <Y> <Z> [PulseLength]`  
+`fe.commands.pulse`  
+Causes a redstone pulse at the specified coordinates. Default Pulse Lenght is 1 tick.
+
+**_Push_**  
+`/push <X> <Y> <Z>`  
+`fe.commands.push`  
+Pushes a button/lever at the specified coordinates.
+
+**_Remove_**  
+`/remove <radius> <x, y, z>`  
+`fe.commands.remove`  
+Removes all dropped items within the specified radius around the specified point, or 15 blocks by default.
+
+**_Rename_**  
+`/rename <name>`  
+`fe.commands.rename`  
+Renames the item you are currently holding.
+
+**_Repair_**  
+`/repair`  
+`fe.commands.repair`  
+Restores your currently held item to an undamaged state.  
+`/repair <playername>`  
+`fe.commands.rename`  
+Restores the specified players currently held item to an undamaged state.
+
+**_Rules_**  
+`/rules [(book)]`  
+`fe.commands.rules`  
+Tells you the rules of the server in chat or as a book.  
+`/rules add <ruletext>`  
+`fe.commands.rules.edit`  
+Creates a new rule.  
+`/rules remove <rulenumber>`  
+`fe.commands.rules.edit`  
+Removes the rule at the specified number.  
+`/rules <rulenumber> <newruletext>`  
+`fe.commands.rules.edit`  
+Changes the rule text for the specified number.  
+`/rule <rulenumber> <newrulenumber>`  
+`fe.commands.rules.edit`  
+Moves the specified rule to a new number
+
+**_ServerDo_**  
+`/serverdo <command>`  
+`fe.commands.serverdo`  
+Run a command as if it was run from the server console.
+
+**_ServerSettings_**  
+`/serversettings [option] [value]` or `/ss`  
+`fe.commands.serversettings`  
+Gets available options or sets them to the specified value.
+
+**_Smite_**  
+`/smite [(me)]`  
+`fe.commands.smite`  
+Strike the block your are looking at with lightning, or specify "me" to strike yourself.  
+`/smite <playername>`  
+`fe.commands.smite.others`  
+Strike the specified player with lightning.
+
+**_SpawnMob_**  
+`/spawnmob <mobname> <amount> [<x> <y> <z>] [dimension]`  
+`fe.commands.spawnmob` 
+Spawns the specified mob where you are looking or at the specified coordinates.
+
+**_Time_**  
+`/time [dimID, none for all] <(freeze/lock/set/add)> <(<number>/day/night)>`  
+`fe.commands.time`  
+Manipulate time by either freezing it or locking it to the current part of the cycle or set it or add to it.
+
+**_Vanish_**  
+`/vanish`  
+`fe.commands.vanish`  
+Make yourself invisible to other players.
+
+**_VirtualChest_**  
+`/virtualchest` or `/vchest`  
+`fe.commands.virtualchest`  
+Opens a virtual chest with the size of a double chest.
+
+**_Weather_**  
+`/weather [DimID, none for all] <(rain/storm)> [(on/off)]`  
+`fe.commands.weather`  
+Manipulates the weather by allowing you to turn on or permanently turn off rain or storm.

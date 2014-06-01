@@ -2,7 +2,7 @@
 * [Authentication](Authentication Module)
 * [Backup](Backup Module)
 * [Chat](Chat Module)
-* [Commands](Commands)
+* [Commands](Commands Module)
 * [Economy](Economy Module)
 * [PlayerLogger] (playerLogger)
 * [Protection](Protection Module)
