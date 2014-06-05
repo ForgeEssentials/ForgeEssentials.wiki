@@ -28,7 +28,7 @@ The syntax is:<br />
 ``/sellcommand <player> <['amount'x]item[:'meta']> <command [args]>`` Takes items from the player and executes a command<br />
 Examples:<br />
 ``/paidcommand @p 100 /give @p diamond 1`` would add 1 diamond for 100 currency <br />
-``/sellcommand @p 64x3:0 i diamond 1`` would add 1 diamond for a stack of dirt(id 3)<br />
+``/sellcommand @p 64x3:0 /give @p diamond 1`` would add 1 diamond for a stack of dirt(id 3)<br />
 ``/sellcommand @p 32x17 addtowallet @p 1`` would buy 32 Oak Wood (id 17) for 1 gold (player gets 1 gold)<br />
 ### Footnote
 <br />
