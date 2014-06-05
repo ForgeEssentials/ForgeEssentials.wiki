@@ -20,7 +20,7 @@ A Basic server economy module. Players have access to a virtual wallet and with 
 
 /money -- Displays how much you have in your wallet <br /> &nbsp;&nbsp; **ForgeEssentials.Economy.money** <br /><br />
 ### Shop setup
-Inteded for use with commandblocks.
+Inteded for use with commandblocks.(make sure commandblocks are enabled in server see footnote for instructions on how to enable them)
 <br />
 <br />
 The syntax is:<br />
@@ -32,4 +32,5 @@ Examples:<br />
 ``/sellcommand @p 32x17 addtowallet @p 1`` would buy 32 Oak Wood (id 17) for 1 gold (player gets 1 gold)<br />
 ### Footnote
 <br />
-I'm sure that someone will clear this up, or add to it if I don't get to it in the next couple of days. --Zhivotnoya
+To Enable commandblocks in the server, navigate to your server folder and open server.properties file with notepad. then find the line enable-command-block=false and change the false to true. save the file and enjoy!
+-BloodWyrm-
