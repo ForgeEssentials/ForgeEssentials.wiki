@@ -1,11 +1,11 @@
 These will eventually link to the rewritten wikipages for the modules
 
 * [After-Life](Afterlife Module)
-* Authentication - Not rewritten yet
+* [Authentication](Authentication Module)
 * [Backup](Backup Module)
 * [Chat](Chat Module)
 * [Commands](Commands Module)
-* Economy - Not rewritten yet
+* [Economy](Economy Module)
 * PlayerLogger - Not rewritten yet
 * Protection - Not rewritten yet
 * Questioner - Not rewritten yet

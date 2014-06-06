@@ -1,36 +1,67 @@
-# Description
-
+**DESCRIPTION**  
 A Basic server economy module. Players have access to a virtual wallet and with that money they can buy, sell, and transfer it to other players.
 
-# Configuration
+**CONFIGURATION**  
 ``` S:currencySingular=Credit``` the singular form of your currency
 
 ``` S:currencyPlural=Credits``` The plural form of your currency
 
 ``` I:startbuget=100 ``` _not a typo_ The amount of money players start with when they join the server
 
-# Commands and Permissions
+**COMMANDS**
 
-/addtowallet _player_ _amount_ -- Adds _amount_ to wallet of _player_<br /> &nbsp;&nbsp; **ForgeEssentials.Economy.addtowallet** <br /><br />
+**_AddToWallet_**  
+`/addtowallet <playername> <amount>` or `/walletadd`  
+`fe.economy.addtowallet`  
+Adds an amount to the wallet of a player.
 
-/setwallet _player_ _amount_ -- Sets the wallet of _player_ to _amount_<br /> &nbsp;&nbsp; **ForgeEssentials.Economy.setwallet** <br /><br />
+**_GetWallet_**  
+`/getwallet <player>`  
+`fe.economy.getwallet`
+Displays a players wallet.
 
-/pay _player_ -- Pays a player from your own wallet<br /> &nbsp;&nbsp; **ForgeEssentials.Economy.pay** <br /><br />
-/getwallet _player_ -- Display's a _players_ money(wallet)<br /> &nbsp;&nbsp; **ForgeEssentials.Economy.getwallet** <br /><br />
+**_Money_**  
+`/money` or `/wallet`  
+`fe.conomy.money`  
+Displays how much you have in your wallet.
 
-/money -- Displays how much you have in your wallet <br /> &nbsp;&nbsp; **ForgeEssentials.Economy.money** <br /><br />
-### Shop setup
+**_PaidCommand_**  
+`/paidcommand <playername> <amount> <command [args]>` or `/pc` or `/pcmd`  
+Intended for use in a commandblock. Takes money from the player and executes a command.
+
+**_Pay_**  
+`/pay <playername> <amount>`  
+`fe.economy.pay`  
+Pays a player from your own wallet
+
+**_RemoveWallet_**  
+`/removewallet <playername> <amount>` or `/walletremove`  
+`fe.economy.removewallet`
+Removes an amount from a players wallet.
+
+**_RequestPayment_**  
+`/requestpayment <playername> <amount>`  
+`fe.economy.requestpayment`  
+Request a player to pay you a specified amount.
+
+**_SellCommand_**  
+`/sellcommand <playername> <['amount'x]item[:'meta']> <command [args]>` or `/sc` or `/scmd`  
+Intended for use in a commandblock. Takes one or more items from a player and executes a command.
+
+**_SetWallet_**  
+`/setwallet _player_ _amount_`  
+`fe.economy.setwallet`  
+Sets the wallet of a player to an amount.
+
+
+**SHOP SETUP**  
 Inteded for use with commandblocks.(make sure commandblocks are enabled in server see footnote for instructions on how to enable them)
-<br />
-<br />
-The syntax is:<br />
-``/paidcommand <player> <amount> <command [args]>`` Takes money from the player and executes a command<br />
-``/sellcommand <player> <['amount'x]item[:'meta']> <command [args]>`` Takes items from the player and executes a command<br />
-Examples:<br />
-``/paidcommand @p 100 /give @p diamond 1`` would add 1 diamond for 100 currency <br />
-``/sellcommand @p 64x3:0 /give @p diamond 1`` would add 1 diamond for a stack of dirt(id 3)<br />
-``/sellcommand @p 32x17 addtowallet @p 1`` would buy 32 Oak Wood (id 17) for 1 gold (player gets 1 gold)<br />
-### Footnote
-<br />
-To Enable commandblocks in the server, navigate to your server folder and open server.properties file with notepad. then find the line enable-command-block=false and change the false to true. save the file and enjoy!
+
+Examples:  
+``/paidcommand @p 100 /give @p diamond 1`` Adds 1 diamond for 100 currency  
+``/sellcommand @p 64x3:0 /give @p diamond 1`` Adds 1 diamond for a stack of dirt(itemid 3)  
+``/sellcommand @p 32x17 addtowallet @p 1`` Adds 1 currency for 32 Oak Wood (itemid 17)
+
+**FOOTNOTE**  
+To enable commandblocks in the server, navigate to your server folder and open server.properties file with notepad. then find the line enable-command-block=false and change the false to true. save the file and enjoy!
 -BloodWyrm-
