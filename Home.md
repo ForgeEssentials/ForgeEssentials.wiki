@@ -12,7 +12,7 @@ Here you may find help getting started with permissions.
 **Permissions System Documentation - Not rewritten yet**  
 Here may be found a detailed explanation of both the permission and zone systems.
 
-**Permissions Command Reference - Not rewritten yet**  
+**[Permissions Command Reference](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-Commands)**  
 All of ForgeEssential's commands are documented here.
 
 **Use of ForgeEssentials in practice - Not rewritten yet**  
