@@ -29,7 +29,7 @@ S:potionEffects <
 
 Permission                                             |Description
 -------------------------------------------------------|---
-`ForgeEssentials.Afterlife.deathchest.make`            |Allows the creation of a deathchest when a player dies
-`ForgeEssentials.Afterlife.deathchest.protectionBypass`|Allows the breaking of any deathchest regardless of protection time
-`ForgeEssentials.Afterlife.bypassPotions`              |Disables potion effects on death
-`ForgeEssentials.Afterlife.bypassStats`                |Gives full health and hunger on death regardless of what is configured under respawnStats
+`fe.afterlife.deathchest.make`            |Allows the creation of a deathchest when a player dies
+`fe.afterlife.deathchest.protectionBypass`|Allows the breaking of any deathchest regardless of protection time
+`fe.afterlife.bypassPotions`              |Disables potion effects on death
+`fe.afterlife.bypassStats`                |Gives full health and hunger on death regardless of what is configured under respawnStats

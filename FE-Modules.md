@@ -12,5 +12,5 @@ These will eventually link to the rewritten wikipages for the modules
 * Snooper - Not rewritten yet
 * Ticket - Not rewritten yet
 * Vote - Not rewritten yet
-* World-Control - Not rewritten yet
+* [World-Control](World Control Module)
 * World-Border - Not rewritten yet
