@@ -88,7 +88,7 @@ Finds where blocks are by name.
 `/gamemode [type]` or `/gm`  
 `fe.commands.gamemode`  
 Changes your gamemode to the specified type (can be number or string).  If type is not specified, game mode is changed from survival/adventure to creative, or creative to survival.  
-`/gamemode <playername> [type]`  
+`/gamemode [type] <playername>`  
 `fe.commands.gamemode.others`  
 Changes the specified player's gamemode to the specified type (can be number or string).  If type is not specified, game mode is changed from survival/adventure to creative, or creative to survival.
 
