@@ -28,4 +28,4 @@ Here may be found documentation of recent changes to the mod.
 [Localizations and Translations information](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Localization-Guide)  
 [How to edit permissions in flatfile](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Export-Import-permissions)  
 
-[Latest beta builds] (http://adf.ly/peUd0) - **WARNING! MAY NOT BE STABLE!**
+[Latest beta builds] (http://ci.forgeessentials.com) - **WARNING! MAY NOT BE STABLE!**
