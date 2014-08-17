@@ -1,3 +1,6 @@
+**1.3.0**
+See [luacs' blog](http://luacs1998.wordpress.com/2014/06/27/1-6-4-fe-1-3-0/) for details.
+
 **1.2.0**
 
 1. Added
