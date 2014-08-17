@@ -6,4 +6,6 @@ The source contains the API source, the javadocs contain HTML-generated FE javad
 
 Use com.forgeessentials.api.APIRegistry as the main entry point to FE functions.
 
-To register permissions (1.6.4 only), you will need to have a method, annotated with the @PermRegister annotation, and taking com.forgeessentials.api.permissions.IPermRegisterEvent as the only argument. To do the actual registration, call event.registerPermissionLevel. You can see how this is done in the actual FE code.
+To register permissions (1.6.4, 1.3.0.1 and below only), you will need to have a method, annotated with the @PermRegister annotation, and taking com.forgeessentials.api.permissions.IPermRegisterEvent as the only argument. To do the actual registration, call event.registerPermissionLevel. You can see how this is done in the actual FE code.
+
+If you're using 1.3.0.2 simply call methods in APIRegistry.permReg.
