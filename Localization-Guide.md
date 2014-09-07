@@ -1,1 +1,0 @@
-Kindly refer to https://github.com/ForgeEssentials/FELocalizations/blob/master/README.md
