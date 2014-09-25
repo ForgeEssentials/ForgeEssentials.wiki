@@ -14,6 +14,14 @@ Current commands are
 /p group <GROUPNAME> perms
 /p group <GROUPNAME> allow|deny|clear <PERM>
 /p group <GROUPNAME> allow|deny|clear <ZONE> <PERM> <PERM> <PERM> ...
+/p group <GROUPNAME> prefix <PREFIX>
+/p group <GROUPNAME> suffix <SUFFIX>
+
+/p zones
+/p test <PERMISSION>
+/p list
+/p save
+/p reload
 ````
 
 ## Zones
