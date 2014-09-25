@@ -1,3 +1,21 @@
+## This page is outdated since 1.7.10
+Current commands are
+````
+/p user <USERNAME>
+/p user <USERNAME> group add|remove <GROUPNAME>
+/p user <USERNAME> perms
+/p user <USERNAME> allow|deny|clear <PERM>
+/p user <USERNAME> allow|deny|clear <ZONE> <PERM> <PERM> <PERM> ...
+/p user <USERNAME> prefix <PREFIX>
+/p user <USERNAME> suffix <SUFFIX>
+
+/p group <GROUPNAME>
+/p group <GROUPNAME> create
+/p group <GROUPNAME> perms
+/p group <GROUPNAME> allow|deny|clear <PERM>
+/p group <GROUPNAME> allow|deny|clear <ZONE> <PERM> <PERM> <PERM> ...
+````
+
 ## Zones
 Zones allow multiple areas of layered permissions.  For more detailed information, see the [zones page](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-System-and-Zones).  For the purpose of this document, however, I will say this:  The root zone is called `_GLOBAL_`.  This is the zone that all WORLD zones reside in.  Each dimension has its own unique Zone.
 
