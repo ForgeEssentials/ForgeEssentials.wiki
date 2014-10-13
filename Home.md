@@ -1,29 +1,36 @@
-The wiki is being rewritten, some information may be wrong or missing
+The wiki is being rewritten, some information may be wrong or missing.
 
-**[Core Features](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Core-Features)**  
-Information about the mod's core features may be found here.
+* [Core Features](Core-Features)
+* Modules
+  * [After-Life](Afterlife Module)
+  * [Authentication](Authentication Module)
+  * [Backup](Backup Module)
+  * [Chat](Chat Module)
+  * [Commands](Commands Module)
+  * [Economy](Economy Module)
+  * [PlayerLogger] (playerLogger) - Not rewritten yet
+  * [Protection](Protection Module) - Not rewritten yet
+  * [Questioner](Questioner Module) - Not rewritten yet
+  * [Snooper](Snooper Module) - Not rewritten yet
+  * [Ticket](Ticket Module) - Not rewritten yet
+  * [Vote](Voting Module) - Not rewritten yet
+  * [World-Control](World Control Module)
+  * [World-Border](World-Border Module)
 
-**[Module pages](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/FE-Modules)**  
-These pages contain everything you need to know about each module. They include information about the possible permissions, commands, and configurations that you can do with the module.
+* Permissions
+  * [Detailed explanation of the permission system](Permissions-System-and-Zones)
+  * [Permission command-reference](Permissions-Commands)
 
-**[Getting Started with Permissions](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-Commands) - Not rewritten yet**  
-Here you may find help getting started with permissions.
+* [Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice) - Not rewritten yet 
+<br>Here you may find examples and ideas how to use ForgeEssentials to your advantage.
 
-**[Permissions System Documentation](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-System-and-Zones) - Not rewritten yet**  
-Here may be found a detailed explanation of both the permission and zone systems.
+* [Changelog](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/ChangeLog)
+<br>Here may be found documentation of recent changes to the mod.
 
-**[Permissions Command Reference](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-Commands-Reference) - Not rewritten yet**  
-All of ForgeEssential's commands are documented here.
+* Miscellaneous things
+  * [About ForgeEssentials](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/About-ForgeEssentials)  
+  * [Minecraft Forums Post](http://www.minecraftforum.net/topic/1661157-) 
+  * [How to edit permissions in flatfile](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Export-Import-permissions)  
 
-**[Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice) - Not rewritten yet**  
-Here you may find examples and ideas how to use ForgeEssentials to your advantage.
-
-**[Changelog](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/ChangeLog)**  
-Here may be found documentation of recent changes to the mod.
-
-**Miscellaneous Things!**  
-[About ForgeEssentials](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/About-ForgeEssentials)  
-[Minecraft Forums Post](http://www.minecraftforum.net/topic/1661157-) 
-[How to edit permissions in flatfile](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Export-Import-permissions)  
-
-[Latest beta builds] (http://ci.forgeessentials.com) - **WARNING! MAY NOT BE STABLE!**
+* [Latest beta builds] (http://ci.forgeessentials.com)
+  <br>**WARNING! MAY NOT BE STABLE!**
