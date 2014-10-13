@@ -9,7 +9,7 @@ would become
 
 ***
 
-* `feperm|p`
+* `/feperm` or `/p`
   * `user <USER>` display information about the user
     * `allow|deny|clear|true|false`
       * `<PERMISSION>` modify global user permissions
@@ -35,6 +35,14 @@ would become
   * `test <PERMISSION>` test a permission for the current player
   * `reload` reload permissions from persistence backend
   * `save` save permissions to persistence backend
+
+* `/area`or `/zone`
+  * `list` list existing areas
+  * `define <AREA>` define area based on current selection
+  * `redefine <AREA>` redefine area based on current selection
+  * `delete <AREA>` delete area
+  * `entry|exit <AREA> <MESSAGE>` set entry|exit message
+  * ~~info <AREA>~~ not yet implemented
 
 ***
 
@@ -82,6 +90,16 @@ Flattened list of commands
 	reload permissions from persistence backend
 /p save
 	save permissions to persistence backend
+
+
+/area define <AREA>
+	define area based on current selection
+/area redefine <AREA>
+	redefine area based on current selection
+/area delete <AREA>
+	delete area
+/area entry|exit <AREA>
+	set entry/exit message
 ````
 
 <br>
