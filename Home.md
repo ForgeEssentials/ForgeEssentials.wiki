@@ -19,7 +19,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 * Permissions
   * [Detailed explanation of the permission system](Permissions-System-and-Zones)
-  * [Permission command-reference](Permissions-Commands)
+  * [Permission command-reference](Permission-Commands)
 
 * [Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice) - Not rewritten yet 
 <br>Here you may find examples and ideas how to use ForgeEssentials to your advantage.
