@@ -1,28 +1,100 @@
-## This page is outdated since 1.7.10
-Current commands are
-````
-/p user <USERNAME>
-/p user <USERNAME> group add|remove <GROUPNAME>
-/p user <USERNAME> perms
-/p user <USERNAME> allow|deny|clear <PERM>
-/p user <USERNAME> allow|deny|clear <ZONE> <PERM> <PERM> <PERM> ...
-/p user <USERNAME> prefix <PREFIX>
-/p user <USERNAME> suffix <SUFFIX>
+# Command structure
 
-/p group <GROUPNAME>
-/p group <GROUPNAME> create
-/p group <GROUPNAME> perms
-/p group <GROUPNAME> allow|deny|clear <PERM>
-/p group <GROUPNAME> allow|deny|clear <ZONE> <PERM> <PERM> <PERM> ...
-/p group <GROUPNAME> prefix <PREFIX>
-/p group <GROUPNAME> suffix <SUFFIX>
+This tree smbolizes the command structure for the FE permission command.  
+The symbol `|` means multiple choice and `<ARG` means an argument that should be replaced.  
+Example:  
+`/feperm user <USER> allow <ZONE> <PERMISSION>`  
+would become  
+`/feperm user TestUser allow TestZone fe.commands.*`
+
+***
+
+* `feperm|p`
+  * `user <USER>` display information about the user
+    * `allow|deny|clear|true|false`
+      * `<PERMISSION>` modify global user permissions
+      * `<ZONE> <PERMISSION>` modify zone-specific user permissions
+    * `prefix|suffix` show user prefix/suffix
+      * `<FIX>` change user prefix/suffix
+    * `spawn here|clear|bed` change user spawn
+    * `perms` list user-specific permissions
+    * `group`
+  * `group <GROUP>` display information about the group
+    * `create` create the group if it does not exist yet
+    * `allow|deny|clear|true|false`
+      * `<PERMISSION>` modify global group permissions
+      * `<ZONE> <PERMISSION>` modify zone-specific group permissions
+    * `prefix|suffix` show group prefix/suffix
+      * `<FIX>` change group prefix/suffix
+    * `spawn` change user spawn
+    * `perms` list group-specific permissions
+    * ~~parent~~ not yet implemented
+    * ~~priority~~ not yet implemented
+  * `zones` list all existing zones
+  * `list` list permissions of current user
+  * `test <PERMISSION>` test a permission for the current player
+  * `reload` reload permissions from persistence backend
+  * `save` save permissions to persistence backend
+
+***
+
+Flattened list of commands
+````
+/p user <USER>
+	display information about user
+/p user <USER> allow|deny|clear <PERM>
+	modify global user permissions
+/p user <USER> allow|deny|clear <ZONE> <PERMISSION>
+	modify zone-specific user permissions
+/p user <USER> prefix|suffix
+	show user prefix/suffix 
+/p user <USER> prefix|suffix <FIX>
+	change user prefix/suffix 
+/p user <USER> perms
+	list user-specific permissions
+/p user <USER> group add<GROUPNAME>
+	add user to group
+/p user <USER> group remove <GROUPNAME>
+	remove user from group
+
+/p group <GROUP>
+	display information about the group
+/p group <GROUP> create
+	create the group if it does not exist yet
+/p group <GROUP> allow|deny|clear <PERMISSION>
+	global group permissions
+/p group <GROUP> allow|deny|clear <ZONE> <PERMISSION>
+	modify zone-specific group permissions
+/p group <GROUP> prefix|suffix
+	show group prefix/suffix 
+/p group <GROUP> prefix|suffix <FIX>
+	change group prefix/suffix 
+/p group <GROUP> perms
+	list group-specific permissions
 
 /p zones
-/p test <PERMISSION>
+	list all existing zones
 /p list
-/p save
+	list permissions of current user
+/p test <PERMISSION>
+	test a permission for the current player
 /p reload
+	reload permissions from persistence backend
+/p save
+	save permissions to persistence backend
 ````
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+## Everything below this point is outdated since 1.7.10
+
+<br>
 
 ## Zones
 Zones allow multiple areas of layered permissions.  For more detailed information, see the [zones page](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-System-and-Zones).  For the purpose of this document, however, I will say this:  The root zone is called `_GLOBAL_`.  This is the zone that all WORLD zones reside in.  Each dimension has its own unique Zone.
