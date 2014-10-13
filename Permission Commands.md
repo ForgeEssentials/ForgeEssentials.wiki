@@ -26,7 +26,7 @@ would become
       * `<ZONE> <PERMISSION>` modify zone-specific group permissions
     * `prefix|suffix` show group prefix/suffix
       * `<FIX>` change group prefix/suffix
-    * `spawn` change user spawn
+    * `spawn here|clear|bed` change user spawn
     * `perms` list group-specific permissions
     * ~~parent~~ not yet implemented
     * ~~priority~~ not yet implemented
