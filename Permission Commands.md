@@ -32,7 +32,7 @@ would become
     * ~~priority~~ not yet implemented
   * `zones` list all existing zones
   * `list` list objects
-    * `perms` list of permissions of current user
+    * `perms` list of permissions for current user
     * `zones` list of zones
     * `users` list of users
     * `groups` list of groups
@@ -86,8 +86,14 @@ Flattened list of commands
 
 /p zones
 	list all existing zones
-/p list
-	list permissions of current user
+/p list perms
+	list of permissions for current user
+/p list zones
+	list of zones
+/p list users
+	list of users
+/p list groups
+	list of groups
 /p test <PERMISSION>
 	test a permission for the current player
 /p reload
