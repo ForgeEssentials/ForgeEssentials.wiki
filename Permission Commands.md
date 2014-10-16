@@ -31,7 +31,11 @@ would become
     * ~~parent~~ not yet implemented
     * ~~priority~~ not yet implemented
   * `zones` list all existing zones
-  * `list` list permissions of current user
+  * `list` list objects
+    * `perms` list of permissions of current user
+    * `zones` list of zones
+    * `users` list of users
+    * `groups` list of groups
   * `test <PERMISSION>` test a permission for the current player
   * `reload` reload permissions from persistence backend
   * `save` save permissions to persistence backend
