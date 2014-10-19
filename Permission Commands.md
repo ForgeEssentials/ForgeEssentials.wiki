@@ -1,6 +1,6 @@
-* _GUEST_ is the group applying to all players that are in no group
-* _ALL_ is the global group applying to all players
-* _OPS_ is the group applying to all OPs on a server
+* `_GUEST_` is the group applying to all players that are in no group
+* `_ALL_` is the global group applying to all players
+* `_OPS_` is the group applying to all OPs on a server
 
 # Command structure
 
