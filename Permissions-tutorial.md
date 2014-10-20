@@ -10,7 +10,9 @@ Permission-rules are always stored either player-based or group-based. To set pe
 
 ### Permission properties
 
-TO BE DONE
+__TO BE DONE__  
+__Permission properties cannot be modified by commands right now.  
+(`/p user|group <USER|GROUP> set <ZONE> <PERMISSION> <VALUE>` is not implemented yet)__
 
 ### Prefix / suffix rules
 
