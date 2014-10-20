@@ -14,6 +14,7 @@ would become
     * `allow|deny|clear|true|false`
       * `<PERMISSION>` modify global user permissions
       * `<ZONE> <PERMISSION>` modify zone-specific user permissions
+    * `value <ZONE> <PERMISSION> <VALUE>` set permission property
     * `prefix|suffix` show user prefix/suffix
       * `<FIX>` change user prefix/suffix
     * `spawn here|clear|bed` change user spawn
@@ -24,6 +25,7 @@ would become
     * `allow|deny|clear|true|false`
       * `<PERMISSION>` modify global group permissions
       * `<ZONE> <PERMISSION>` modify zone-specific group permissions
+    * `value <ZONE> <PERMISSION> <VALUE>` set permission property
     * `prefix|suffix` show group prefix/suffix
       * `<FIX>` change group prefix/suffix
     * `spawn here|clear|bed` change user spawn
@@ -58,6 +60,8 @@ Flattened list of commands
 	modify global user permissions
 /p user <USER> allow|deny|clear <ZONE> <PERMISSION>
 	modify zone-specific user permissions
+/p user <USER> value <ZONE> <PERMISSION> <VALUE
+	set permission properties
 /p user <USER> prefix|suffix
 	show user prefix/suffix 
 /p user <USER> prefix|suffix <FIX>
@@ -77,6 +81,8 @@ Flattened list of commands
 	global group permissions
 /p group <GROUP> allow|deny|clear <ZONE> <PERMISSION>
 	modify zone-specific group permissions
+/p group <GROUP> value <ZONE> <PERMISSION> <VALUE
+	set permission properties
 /p group <GROUP> prefix|suffix
 	show group prefix/suffix 
 /p group <GROUP> prefix|suffix <FIX>
