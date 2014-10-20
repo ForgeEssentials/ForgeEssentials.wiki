@@ -17,7 +17,7 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [World-Control](World Control Module)
   * [World-Border](World-Border Module)
 
-* Permissions
+* [Permissions](Permissions-tutorial) (tutorial)
   * [Detailed explanation of the permission system](Permissions-System-and-Zones)
   * [Permission command-reference](Permission-Commands)
 
