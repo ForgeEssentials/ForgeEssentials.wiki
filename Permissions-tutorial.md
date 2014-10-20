@@ -8,6 +8,19 @@ Permission-rules are always stored either player-based or group-based. To set pe
 `/p user <USER> allow|deny|clear [ZONE] <PERMISSON>` for players or  
 `/p group <GROUP> allow|deny|clear [ZONE] <PERMISSON>` for groups
 
+### Permission properties
+
+TO BE DONE
+
+### Prefix / suffix rules
+
+You can set up rules that determine the prefix and suffix a player has on the server.
+This means the prefix/suffix of a player can change depending on where he currently is in the server.
+Example: `/p group _GUEST_ prefix [GUEST]` gives all guests (players in no other group) the prefix "[GUEST]"
+
+If you want more control over prefixes and suffixes, you can control these with `fe.internal.prefix` and `fe.internal.suffix` permission properties.
+For example you can create an area at spawn with `/area define spawn` and then set a prefix for all players in that region with `/p group _ALL_ set spawn fe.internal.prefix [SPAWN]`.
+
 ## Groups
 
 There exist some special, internal groups:
