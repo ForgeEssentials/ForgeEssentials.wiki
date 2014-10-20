@@ -91,5 +91,5 @@ The root permission for the Protection module is `fe.protection`, and there are 
 /p group Members allow fe.protection.allowBlockInteractions
 /p group Members allow fe.protection.allowEntityInteractions
 /p group Members allow fe.commands.afk
-/p user AbrarSyed group set Members
+/p user MyTestUser group set Members
 ````
