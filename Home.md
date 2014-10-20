@@ -1,6 +1,9 @@
 The wiki is being rewritten, some information may be wrong or missing.
 
 * [Core Features](Core-Features)
+* __[Permissions tutorial / basics](Permissions-tutorial)__
+  * [Detailed explanation of the permission system](Permissions-System-and-Zones)
+  * [Permission command-reference](Permission-Commands)
 * Modules
   * [After-Life](Afterlife Module)
   * [Authentication](Authentication Module)
@@ -17,15 +20,11 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [World-Control](World Control Module)
   * [World-Border](World-Border Module)
 
-* [Permissions](Permissions-tutorial) (tutorial)
-  * [Detailed explanation of the permission system](Permissions-System-and-Zones)
-  * [Permission command-reference](Permission-Commands)
+* [Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice) - Not rewritten yet  
+Here you may find examples and ideas how to use ForgeEssentials to your advantage.
 
-* [Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice) - Not rewritten yet 
-<br>Here you may find examples and ideas how to use ForgeEssentials to your advantage.
-
-* [Changelog](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/ChangeLog)
-<br>Here may be found documentation of recent changes to the mod.
+* [Changelog](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/ChangeLog)  
+Here may be found documentation of recent changes to the mod.
 
 * Miscellaneous things
   * [About ForgeEssentials](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/About-ForgeEssentials)  
