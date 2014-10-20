@@ -1,4 +1,4 @@
-# Command structure
+# Command-tree
 
 This tree smbolizes the command structure for the FE permission command.  
 The symbol `|` means multiple choice and `<ARG` means an argument that should be replaced.  
@@ -6,8 +6,6 @@ Example:
 `/feperm user <USER> allow <ZONE> <PERMISSION>`  
 would become  
 `/feperm user TestUser allow TestZone fe.commands.*`
-
-***
 
 * `/feperm` or `/p`
   * `user <USER>` display information about the user
@@ -50,9 +48,8 @@ would become
   * `entry|exit <AREA> <MESSAGE>` set entry|exit message
   * ~~info <AREA>~~ not yet implemented
 
-***
+# Flattened list of commands
 
-Flattened list of commands
 ````
 /p user <USER>
 	display information about user
