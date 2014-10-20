@@ -43,7 +43,7 @@ Areas are managed with the `/area` command. You can list areas with `/area list 
 
 ### Creating areas
 
-First you need to make a selection for the region. This can be done with worldedit if installed, or `/fewand`.
+First you need to make a selection for the region. This can be done with worldedit if installed, or `//fewand`.
 
 After that you can define an area with `/area define <NAME>` where `<NAME>` can be any identifier, that has not been used yet.
 
