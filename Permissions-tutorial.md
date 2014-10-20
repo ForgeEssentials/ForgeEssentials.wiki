@@ -73,3 +73,23 @@ Areas can be changed with `/area redefine <NAME>` or deleted with `/area delete 
 ### Area entry / exit messages (untested!)
 
 You can set messages that are displayed for players that are entering or leaving any area with `/area entry <AREA> <MESSAGE...>` or `/area exit <AREA> <MESSAGE...>`.
+
+# Examples
+
+## Create a "Members" group
+
+Create a group "Members" and allow them to use the afk command and to be able to break / interact with blocks and entitys. After that add a player to the "Members" group.  
+Also assign a colored prefix to "Members" (see [Minecraft Color Codes](http://www.minecraftwiki.net/wiki/Formatting_codes#Color_codes)).
+
+The root permission for the Protection module is `fe.protection`, and there are four subnodes: `allowEdits`, `allowBlockInteractions`, `allowEntityInteractions` and `overrideProtection`.
+
+````
+/p group Members create`  
+/p group Members prefix set &f[&2Member&f]
+-- /p group Members priority set 10 -- TO BE DONE
+/p group Members allow fe.protection.allowEdits
+/p group Members allow fe.protection.allowBlockInteractions
+/p group Members allow fe.protection.allowEntityInteractions
+/p group Members allow fe.commands.afk
+/p user AbrarSyed group set Members
+````
