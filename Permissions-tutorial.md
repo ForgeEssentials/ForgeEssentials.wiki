@@ -33,6 +33,11 @@ There exist some special, internal groups:
 
 You can create new groups with `/p group <GROUPNAME> create`
 
+### Adding / removing players from groups
+
+You can use `/p user <USER> group set|add|remove <group_name>` to add or remove players from groups.  
+You can view a player's current groups with `/p user <USER> group`.
+
 ## Zones
 
 The optional __[ZONE]__ parameter specifies, if the rule should be used globally, or only in certain worlds/regions.  
