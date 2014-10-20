@@ -1,5 +1,7 @@
 # Basics
 
+See also: [Detailed explanation of the permission system](Permissions-System-and-Zones) and [Permission command-reference](Permission-Commands)
+
 ## Permission commands
 
 Permission-rules are always stored either player-based or group-based. To set permissions use the command  
