@@ -28,8 +28,8 @@ would become
       * `<FIX>` change group prefix/suffix
     * `spawn here|clear|bed` change user spawn
     * `perms` list group-specific permissions
+    * `priority <PRIO>` set group priority
     * ~~parent~~ not yet implemented
-    * ~~priority~~ not yet implemented
   * `zones` list all existing zones
   * `list` list objects
     * `perms` list of permissions for current user
@@ -65,6 +65,8 @@ would become
 	change user prefix/suffix 
 /p user <USER> perms
 	list user-specific permissions
+/p user <USER> spawn here|clear|bed
+	set user spawn
 /p user <USER> group add<GROUPNAME>
 	add user to group
 /p user <USER> group remove <GROUPNAME>
@@ -86,6 +88,10 @@ would become
 	change group prefix/suffix 
 /p group <GROUP> perms
 	list group-specific permissions
+/p group <GROUP> spawn here|clear|bed
+	set group spawn
+/p group <GROUP> priority <PRIO>
+	set group priority
 
 /p zones
 	list all existing zones
