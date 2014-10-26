@@ -46,10 +46,14 @@ For example you can create an area at spawn with `/area define spawn` and then s
 
 # Groups
 
-There exist some special, internal groups:
-* `_ALL_` is the global group applying to all players
-* `_GUEST_` is the group applying to all players that are in no group
-* `_OPS_` is the group applying to all OPs on a server
+Groups allow you to make management of permissions for many users easier.
+Players can belong to multiple groups at once.
+Groups with higher priority are checked first for permissions.
+
+There exist three internal groups, that always exist:
+* `_ALL_` is the global group applying to all players (default priority 0)
+* `_GUEST_` is the group applying to all players that are in no group (default priority 10)
+* `_OPS_` is the group applying to all OPs on a server (default priority 50)
 
 ## Creating groups
 
