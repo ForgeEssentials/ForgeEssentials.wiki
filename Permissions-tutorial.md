@@ -5,7 +5,7 @@ See also: [Detailed explanation of the permission system](Permissions-System-and
 Permissions consist of nodes.  
 For example let's take the following permissions from FE:
 ````
-fe.perm.group                               # Allow showing group info
+fe.perm.group                               # Allow basic access to groups (displays infos)
 fe.perm.group.fix                           # Allow setting group prefix / suffix
 fe.perm.group.perms                         # Allow modifying group permissions
 fe.perm.group.spawn                         # Allow setting group spawn
