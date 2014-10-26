@@ -1,19 +1,42 @@
-# Basics
-
 See also: [Detailed explanation of the permission system](Permissions-System-and-Zones) and [Permission command-reference](Permission-Commands)
 
-## Permission commands
+# Permissions
+
+Permissions consist of nodes.  
+For example let's take the following permissions from FE:
+````
+fe.perm.autoPromote
+fe.perm.list.perms
+fe.perm.test
+fe.perm.zone
+fe.perm.zone.info
+fe.perm.zone.list
+````
+You can control access to all these permissions separately.
+Another way is to use the asterix wildcard on any parent node to control access to all child permissions.
+
+To allow access to `fe.perm.zone`, `fe.perm.zone.info` and `fe.perm.zone.list` you can use the permission  `fe.perm.zone.*`.
+
+## Permission list
+
+After starting the server, you can find a list of all known permissions in `./ForgeEssentials/Permissions/PermissionsList.txt`.  
+This file gets updated each time the server restarts and contains comments describing some permissions.  
+If you have any problems providing or denying access to particular functions, first take a look at that file and see if you can find the permission you want to use there.
+
+# Permission commands
 
 Permission-rules are always stored either player-based or group-based. To set permissions use the command  
 `/p user <USER> allow|deny|clear [ZONE] <PERMISSON>` for players or  
 `/p group <GROUP> allow|deny|clear [ZONE] <PERMISSON>` for groups
 
-### Permission properties
+You can also use the TAB key to complete permission names in the permission commands of `/p`.
+
+## Permission properties
 
 Some permissions can also be set values.  
 That can be done with `/p user|group <USER|GROUP> value <ZONE> <PERMISSION> <VALUE>`.
 
-### Prefix / suffix rules
+## Prefix / suffix rules
 
 You can set up rules that determine the prefix and suffix a player has on the server.
 This means the prefix/suffix of a player can change depending on where he currently is in the server.
@@ -22,23 +45,23 @@ Example: `/p group _GUEST_ prefix [GUEST]` gives all guests (players in no other
 If you want more control over prefixes and suffixes, you can control these with `fe.internal.prefix` and `fe.internal.suffix` permission properties.
 For example you can create an area at spawn with `/area define spawn` and then set a prefix for all players in that region with `/p group _ALL_ value spawn fe.internal.prefix [SPAWN]`.
 
-## Groups
+# Groups
 
 There exist some special, internal groups:
 * `_ALL_` is the global group applying to all players
 * `_GUEST_` is the group applying to all players that are in no group
 * `_OPS_` is the group applying to all OPs on a server
 
-### Creating groups
+## Creating groups
 
 You can create new groups with `/p group <GROUPNAME> create`
 
-### Adding / removing players from groups
+## Adding / removing players from groups
 
 You can use `/p user <USER> group set|add|remove <group_name>` to add or remove players from groups.
 You can view a player's current groups with `/p user <USER> group`.
 
-## Zones
+# Zones
 
 The optional __[ZONE]__ parameter specifies, if the rule should be used globally, or only in certain worlds/regions.  
 There exist three types of zones that can be used on a server:
@@ -52,25 +75,25 @@ There exist three types of zones that can be used on a server:
   Area are regions that can be created with `/area define <NAME>`.  
   Rules in this zone apply only to players that are currently in the specified area.
 
-### Finding zones
+## Finding zones
 
 You can find zones for your current position with `/p list zones`
 
-## Areas
+# Areas
 
 Areas are managed with the `/area` command. You can list areas with `/area list [PAGE]`.
 
-### Creating areas
+## Creating areas
 
 First you need to make a selection for the region. This can be done with worldedit if installed, or `//fewand`.
 
 After that you can define an area with `/area define <NAME>` where `<NAME>` can be any identifier, that has not been used yet.
 
-### Modifying areas
+## Modifying areas
 
 Areas can be changed with `/area redefine <NAME>` or deleted with `/area delete <NAME>`
 
-### Area entry / exit messages (untested!)
+## Area entry / exit messages (untested!)
 
 You can set messages that are displayed for players that are entering or leaving any area with `/area entry <AREA> <MESSAGE...>` or `/area exit <AREA> <MESSAGE...>`.
 
