@@ -5,17 +5,15 @@ See also: [Detailed explanation of the permission system](Permissions-System-and
 Permissions consist of nodes.  
 For example let's take the following permissions from FE:
 ````
-fe.perm.autoPromote
-fe.perm.list.perms
-fe.perm.test
-fe.perm.zone
-fe.perm.zone.info
-fe.perm.zone.list
+fe.perm.group                               # Allow showing group info
+fe.perm.group.fix                           # Allow setting group prefix / suffix
+fe.perm.group.perms                         # Allow modifying group permissions
+fe.perm.group.spawn                         # Allow setting group spawn
 ````
 You can control access to all these permissions separately.
 Another way is to use the asterix wildcard on any parent node to control access to all child permissions.
 
-To allow access to `fe.perm.zone`, `fe.perm.zone.info` and `fe.perm.zone.list` you can use the permission  `fe.perm.zone.*`.
+To allow access to `fe.perm.group`, `fe.perm.group.fix`, `fe.perm.group.perms` and `fe.perm.group.spawn` you can use the permission  `fe.perm.group.*`.
 
 ## Permission list
 
