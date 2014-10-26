@@ -108,7 +108,7 @@ The root permission for the Protection module is `fe.protection`, and there are 
 ````
 /p group Members create`  
 /p group Members prefix set &f[&2Member&f]
--- /p group Members priority set 10 -- TO BE DONE
+/p group Members priority set 10
 /p group Members allow fe.protection.allowEdits
 /p group Members allow fe.protection.allowBlockInteractions
 /p group Members allow fe.protection.allowEntityInteractions
