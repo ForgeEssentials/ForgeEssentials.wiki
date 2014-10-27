@@ -25,15 +25,15 @@ You can find an example here (dated 2014-10-26): http://pastebin.com/Fw2W1wHN
 # Permission commands
 
 Permission-rules are always stored either player-based or group-based. To set permissions use the command  
-`/p user <USER> allow|deny|clear [ZONE] <PERMISSON>` for players or  
-`/p group <GROUP> allow|deny|clear [ZONE] <PERMISSON>` for groups
+`/p user <USER> allow|deny|clear <PERMISSON>` for players or  
+`/p group <GROUP> allow|deny|clear <PERMISSON>` for groups
 
 You can also use the TAB key to complete permission names in the permission commands of `/p`.
 
 ## Permission properties
 
 Some permissions can also be set values.  
-That can be done with `/p user|group <USER|GROUP> value <ZONE> <PERMISSION> <VALUE>`.
+That can be done with `/p user|group <USER|GROUP> value <PERMISSION> <VALUE>`.
 
 ## Prefix / suffix rules
 
@@ -41,8 +41,7 @@ You can set up rules that determine the prefix and suffix a player has on the se
 This means the prefix/suffix of a player can change depending on where he currently is in the server.
 Example: `/p group _GUEST_ prefix [GUEST]` gives all guests (players in no other group) the prefix "[GUEST]"
 
-If you want more control over prefixes and suffixes, you can control these with `fe.internal.prefix` and `fe.internal.suffix` permission properties.
-For example you can create an area at spawn with `/area define spawn` and then set a prefix for all players in that region with `/p group _ALL_ value spawn fe.internal.prefix [SPAWN]`.
+For example you can create an area at spawn with `/area define spawn` and then set a prefix for all players in that region with `/p group _ALL_ zone spawn value fe.internal.prefix [SPAWN]`.
 
 # Groups
 
@@ -66,7 +65,6 @@ You can view a player's current groups with `/p user <USER> group`.
 
 # Zones
 
-The optional __[ZONE]__ parameter specifies, if the rule should be used globally, or only in certain worlds/regions.  
 There exist three types of zones that can be used on a server:
 * Server zone:  
   The default zone that is used if no __[ZONE]__ parameter is specified.  
@@ -77,6 +75,17 @@ There exist three types of zones that can be used on a server:
 * Area zone:  
   Area are regions that can be created with `/area define <NAME>`.  
   Rules in this zone apply only to players that are currently in the specified area.
+
+All permission modification commands work on the server zone by default.  
+To change permissions for a specific zone only, you need to add a `zone <zone>` argument after the group or username.  
+````
+/p user <user> <PERM-COMMAND>
+/p user <user> zone <zone> <PERM-COMMAND>
+
+/p group <group> <PERM-COMMAND>
+/p group <group> zone <zone> <PERM-COMMAND>
+````
+For example `/p group _ALL_ spawn here` becomes `/p group _ALL_ zone city spawn here` to make the spawn-setting only affect players in the area named "city"
 
 ## Finding zones
 
@@ -117,5 +126,6 @@ The root permission for the Protection module is `fe.protection`, and there are 
 /p group Members allow fe.protection.allowBlockInteractions
 /p group Members allow fe.protection.allowEntityInteractions
 /p group Members allow fe.commands.afk
+/p group Members spawn here
 /p user MyTestUser group set Members
 ````
