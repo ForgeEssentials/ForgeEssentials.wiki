@@ -18,6 +18,14 @@ would become
     * `spawn here|clear|bed` change user spawn
     * `perms` list user-specific permissions
     * `group`
+    * `zone <zone>` Modify zone-specific permissions
+      * `allow|deny|clear|true|false`
+        * `<PERMISSION>` modify global user permissions
+        * `<ZONE> <PERMISSION>` modify zone-specific user permissions
+      * `value <ZONE> <PERMISSION> <VALUE>` set permission property
+      * `prefix|suffix` show user prefix/suffix
+        * `<FIX>` change user prefix/suffix
+      * `spawn here|clear|bed` change user spawn
   * `group <GROUP>` display information about the group
     * `create` create the group if it does not exist yet
     * `allow|deny|clear|true|false`
@@ -30,6 +38,14 @@ would become
     * `perms` list group-specific permissions
     * `priority <PRIO>` set group priority
     * ~~parent~~ not yet implemented
+    * `zone <zone>` Modify zone-specific permissions
+      * `allow|deny|clear|true|false`
+        * `<PERMISSION>` modify global group permissions
+        * `<ZONE> <PERMISSION>` modify zone-specific group permissions
+      * `value <ZONE> <PERMISSION> <VALUE>` set permission property
+      * `prefix|suffix` show group prefix/suffix
+        * `<FIX>` change group prefix/suffix
+      * `spawn here|clear|bed` change user spawn
   * `zones` list all existing zones
   * `list` list objects
     * `perms` list of permissions for current user
@@ -53,20 +69,28 @@ would become
 ````
 /p user <USER>
 	display information about user
-/p user <USER> allow|deny|clear <PERM>
+/p user <USER> allow|deny|clear <PERMISSIONS...>
 	modify global user permissions
-/p user <USER> allow|deny|clear <ZONE> <PERMISSION>
-	modify zone-specific user permissions
-/p user <USER> value <ZONE> <PERMISSION> <VALUE
-	set permission properties
+/p user <USER> value <PERMISSION> <VALUE>
+	set permission property
 /p user <USER> prefix|suffix
 	show user prefix/suffix 
 /p user <USER> prefix|suffix <FIX>
 	change user prefix/suffix 
-/p user <USER> perms
-	list user-specific permissions
 /p user <USER> spawn here|clear|bed
 	set user spawn
+/p user <USER> zone <ZONE> allow|deny|clear <PERMISSIONS...>
+	modify global user permissions in specific zone
+/p user <USER> zone <ZONE> value <PERMISSION> <VALUE>
+	set permission property in specific zone
+/p user <USER> zone <ZONE> prefix|suffix
+	show user prefix/suffix for specific zone
+/p user <USER> zone <ZONE> prefix|suffix <FIX>
+	change user prefix/suffix for specific zone
+/p user <USER> zone <ZONE> spawn here|clear|bed
+	set user spawn for specific zone
+/p user <USER> perms
+	list user-specific permissions
 /p user <USER> group add<GROUPNAME>
 	add user to group
 /p user <USER> group remove <GROUPNAME>
@@ -76,20 +100,28 @@ would become
 	display information about the group
 /p group <GROUP> create
 	create the group if it does not exist yet
-/p group <GROUP> allow|deny|clear <PERMISSION>
-	global group permissions
-/p group <GROUP> allow|deny|clear <ZONE> <PERMISSION>
-	modify zone-specific group permissions
-/p group <GROUP> value <ZONE> <PERMISSION> <VALUE
-	set permission properties
+/p group <GROUP> allow|deny|clear <PERMISSIONS...>
+	modify  global group permissions
+/p group <GROUP> value <PERMISSION> <VALUE>
+	set permission property
 /p group <GROUP> prefix|suffix
 	show group prefix/suffix 
 /p group <GROUP> prefix|suffix <FIX>
 	change group prefix/suffix 
-/p group <GROUP> perms
-	list group-specific permissions
 /p group <GROUP> spawn here|clear|bed
 	set group spawn
+/p group <GROUP> zone <ZONE> allow|deny|clear <PERMISSIONS...>
+	modify  global group permissions in specific zone
+/p group <GROUP> zone <ZONE> value <PERMISSION> <VALUE>
+	set permission property in specific zone
+/p group <GROUP> zone <ZONE> prefix|suffix
+	show group prefix/suffix for specific zone
+/p group <GROUP> zone <ZONE> prefix|suffix <FIX>
+	change group prefix/suffix for specific zone
+/p group <GROUP> zone <ZONE> spawn here|clear|bed
+	set group spawn for specific zone
+/p group <GROUP> perms
+	list group-specific permissions
 /p group <GROUP> priority <PRIO>
 	set group priority
 
