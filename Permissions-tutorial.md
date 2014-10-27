@@ -85,8 +85,8 @@ To change permissions for a specific zone only, you need to add a `zone <zone>` 
 /p group <group> <PERM-COMMAND>
 /p group <group> zone <zone> <PERM-COMMAND>
 ````
-For example `/p group _ALL_ spawn here` becomes `/p group _ALL_ zone city spawn here` to make the spawn-setting only affect players in the area named "city".  
-Here is an example of area based spawning: https://www.youtube.com/watch?v=rAxvH0OoE9E
+For example `/p group _ALL_ spawn here` becomes `/p group _ALL_ zone city spawn here` to make the spawn-setting only affect players in the area named "city". Here is an example of area based spawning:  
+https://www.youtube.com/watch?v=rAxvH0OoE9E
 
 ## Finding zones
 
