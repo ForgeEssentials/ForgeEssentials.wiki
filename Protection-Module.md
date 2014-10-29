@@ -18,7 +18,11 @@ If this configuration is set to true, the permissions controlling mobspawning wi
 The protection module is similar to the ModifyWorld plugin for PEx. it simply adds permissions relating to protection of the world.
 
 # Note on block-place
-If you are working with all permissions denied by default (*=false permission) then you need to allow `fe.protection.allowEdits=true` __AND__ usage of all block with `fe.protection.itemUse.tile.*=true` !
+If you are working with all permissions denied by default (*=false permission) then you need to allow edits __AND__ usage of all block with the following permissions!
+````
+fe.protection.allowEdits=true
+fe.protection.itemUse.tile.*=true
+````
 
 # Permissions <a name="perm"></a>
 <table>
