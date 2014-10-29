@@ -24,34 +24,34 @@ The protection module is similar to the ModifyWorld plugin for PEx. it simply ad
 		<th>Description</th>
 	</tr>
 	<tr>
-		<td>ForgeEssentials.Protection.overrideProtection</td>
+		<td>fe.protection.overrideProtection</td>
 		<td>If allowed, overrides every other Protection permission</td>
 	</tr>
 	<tr>
-		<td>ForgeEssentials.Protection.allowEdits</td>
+		<td>fe.protection.allowEdits</td>
 		<td>Allows the breaking and placing of blocks.</td>
 	</tr>
 	<tr>
-		<td>ForgeEssentials.Protection.allowBlockInteractions</td>
+		<td>fe.protection.allowBlockInteractions</td>
 		<td>Allows the usage of blocks such as levers, buttons, and doors</td>
 	</tr>
 	<tr>
-		<td>ForgeEssentials.Protection.allowEntityInteractions</td>
+		<td>fe.protection.allowEntityInteractions</td>
 		<td>Allows interacting with mobs in any way.<br /> hitting mobs, getting hit by mobs, milking cows, and shearing sheap <br /> are all controlled by this permission</td>
 	</tr>	<tr>
-		<td>ForgeEssentials.Protection.pvp</td>
+		<td>fe.protection.pvp</td>
 		<td>Allows Player vs Player damage</td>
 	</tr>
 	<tr>
-		<td>ForgeEssentials.Protection.itemUse</td>
+		<td>fe.protection.itemUse</td>
 		<td>Allows using specific items in the world. See below</td>
 	</tr>
 	<tr>
-		<td>ForgeEssentials.Protection.mobSpawn.natural</td>
+		<td>fe.protection.mobSpawn.natural</td>
 		<td>Allows the natural spawning of mobs in the world. See below</td>
 	</tr>
 	<tr>
-		<td>ForgeEssentials.Protection.mobSpawn.forced</td>
+		<td>fe.protection.mobSpawn.forced</td>
 		<td>Allows the forced spawning of mobs in the world. See below</td>
 	</tr>
 </table>
