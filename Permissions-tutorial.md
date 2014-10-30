@@ -20,7 +20,7 @@ To allow access to `fe.perm.group`, `fe.perm.group.fix`, `fe.perm.group.perms` a
 After starting the server, you can find a list of all known permissions in `./ForgeEssentials/Permissions/PermissionsList.txt`.  
 This file gets updated each time the server restarts and contains comments describing some permissions.  
 If you have any problems providing or denying access to particular functions, first take a look at that file and see if you can find the permission you want to use there.  
-You can find an example here (dated 2014-10-26): http://pastebin.com/Fw2W1wHN
+You can find an example here (dated 2014-10-30): http://pastebin.com/JdvgT6qK
 
 # Permission commands
 
