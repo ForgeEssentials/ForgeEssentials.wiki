@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
+
 **MODLIST**  
 When FE starts it writes out all the mods loaded to `./ForgeEssentials/modlist.txt`
 
