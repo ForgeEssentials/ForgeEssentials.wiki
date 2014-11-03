@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
+
 * [Installation](#install)
 * [Configuration](#config)
 * [Usage](#use)
@@ -64,7 +66,7 @@ fe.protection.itemUse.tile.*=true
 </table>
 
 ## ItemUse permission
-ForgeEssentials uses an sophisticated algorithm to search for all existing items in Minecraft as of the start of the server. It compiles a list of all of these items, and converts them into permissions. To make the list of generated permissions more manageable, `ForgeEssentials.Protection.itemUse._ALL_` has been registerred than all the variations that have you will learn about below. The names are created in the following format: `[source].[block|item].[name|id]`
+ForgeEssentials uses an sophisticated algorithm to search for all existing items in Minecraft as of the start of the server. It compiles a list of all of these items, and converts them into permissions. To make the list of generated permissions more manageable, `fe.protection.itemUse.*` has been registerred than all the variations that have you will learn about below. The names are created in the following format: `[source].[block|item].[name|id]`
 
 example for vanilla dirt: `vanilla.block.dirt`
 
@@ -85,9 +87,9 @@ Sometimes, multiples items are scrunched into a single ItemID like in the case o
 
 In order to get arround this, the permissions checked for items when they are used is the following.
 
-if the item is registerred: `ForgeEssentials.protection.itemUse.[source].[block|item].[name].[#damage|#meta]`
+if the item is registerred: `fe.protection.itemUse.[source].[block|item].[name].[#damage|#meta]`
 
-if the item somehow evaded registration: `ForgeEssentials.protection.itemUse.unknownSource.unknownType.[#id].[#damage|#meta]`
+if the item somehow evaded registration: `fe.protection.itemUse.unknownSource.unknownType.[#id].[#damage|#meta]`
 
 if you wish to Allow/Deny all an entire ID. Use the name format. if you wish to deny an ID with a specific damage value, simple add the damage value to the end of the permission as the above format.
 
@@ -109,11 +111,11 @@ format example: `[forced|natural].[mobName]`
 
 Note that the source of the mob is not included in the permission.
 
-`ForgeEssentials.Protection.mobSpawn.natural.Ghast`
+`fe.protection.mobSpawn.natural.Ghast`
 
-`ForgeEssentials.Protection.mobSpawn.natural.Giant`
+`fe.protection.mobSpawn.natural.Giant`
 
-`ForgeEssentials.Protection.mobSpawn.natural.LavaSlime`
+`fe.protection.mobSpawn.natural.LavaSlime`
 
 
 actual permission examples
