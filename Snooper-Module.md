@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
+
 So, what is the snooper? Its a module of ForgeEssentials that lets you get all kinds of data from your server.
 It is based upon (but not compatible with) the vanilla system.
 
