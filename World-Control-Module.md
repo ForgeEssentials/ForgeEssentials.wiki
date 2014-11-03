@@ -1,3 +1,6 @@
+**_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
+**_Use [WorldEdit for forge](http://wiki.sk89q.com/wiki/WorldEdit) in MC 1.7.10_**  
+
 **CONFIGURATION**  
 The configuration file for this Module can be found in `/ForgeEssentials/WorldControl.config.cfg`  
   
