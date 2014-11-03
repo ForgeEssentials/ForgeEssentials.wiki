@@ -3,7 +3,7 @@
 # Command-tree
 
 This tree smbolizes the command structure for the FE permission command.  
-The symbol `|` means multiple choice and `<ARG` means an argument that should be replaced.  
+The symbol `|` means multiple choice and `<ARG>` means an argument that should be replaced.  
 Example:  
 `/feperm user <USER> allow <ZONE> <PERMISSION>`  
 would become  
@@ -39,7 +39,9 @@ would become
     * `spawn here|clear|bed` change user spawn
     * `perms` list group-specific permissions
     * `priority <PRIO>` set group priority
-    * ~~parent~~ not yet implemented
+    * `include` manage group includes
+      * `add|remove <GROUP>` add or remove groups from includes
+      * `clear` clear group-includes
     * `zone <zone>` Modify zone-specific permissions
       * `allow|deny|clear|true|false`
         * `<PERMISSION>` modify global group permissions
@@ -126,6 +128,10 @@ would become
 	list group-specific permissions
 /p group <GROUP> priority <PRIO>
 	set group priority
+/p group <GROUP> include add|remove <GROUP>
+	add or remove groups from includes
+/p group <GROUP> include clear
+	clear group-includes
 
 /p zones
 	list all existing zones
