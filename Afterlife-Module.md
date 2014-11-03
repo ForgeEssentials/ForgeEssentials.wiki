@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
+
 This module adds a DeathChest (in the form of a player Skull), Potion effects on respawn and adjustable health and hunger levels on respawn.
 
 **CONFIGURATION**  
