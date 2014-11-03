@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.7.10-1.4.0-beta1_**  
+
 **WARNING**  
 Do NOT change anything in the backup folder. Only copy out of the folder and change there. If you make changes to the folder structure, if WILL mess up the AutoRemove system.
 
