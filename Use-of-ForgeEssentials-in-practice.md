@@ -1,3 +1,7 @@
+# NOTE: Permissions and commands mentioned here may be outdated
+
+---
+
 ## In the beginning there was Chaos
 
 Welcome to this little tutorial and/or bank of ideas how to use Permissions and Zones to improve your server and add new features.
@@ -34,105 +38,75 @@ Remember, Permissions are easy to edit in flatfile (config outside of Minecraft)
 
 [World Guard](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice#world-guard)
 
-## World Guard
 
+
+
+## World Guard
 [Come back to the quick list](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice#quick-list-of-examples)
 
-**Requirements:**
 
+
+### Requirements
 ForgeEssentials, Protection submod
 
-**What is it:**
 
-Our example player is called Bruce. Meet Bruce: he is a new player who just came to our server. He would love to own a plot of land, but is scared of random griefers from the outside!
 
-Poor Bruce, what can we do to help him?
-**We make a World Guard around a plot of his choice**
+### Example
+Meet Bruce: he is a new player who just came to our server.
+He would love to own a plot of land, but is scared of random griefers from the outside!
+
+Poor Bruce, what can we do to help him?  
+**We make a World-Guard around a plot of his choice**
 
 World Guard is disabling or allowing specific permissions for specific groups or players in specific area.
 I.e. preventing anyone but Bruce to build, destroy or use items in his own plot.
 
-**How it works:**
 
-You can define zones by selecting an area with a wand (see: _//fewand_ command).
-By default, new zones belong to no other zone, but you can then set a 'parent' zone for that specific zone. That will connect groups (and not only) belonging to the parent-zone with the child-zone.
 
-Now, depending on how you created your server groups, you may have a set of totally different groups from the example ones, but that does not matter here.
+### How it works
+You can control permissions for any zone you want.
+This could be the whole server, a dimension, or just a small area in a dimension.
 
-You can allow or deny permissions for each group to any zone (as long as the group is connected to that zone) and you can do the same for users.
+In our case we want to control just an area, so we need to define it first.
+This can done with the `/area define <name>` command, but first you need to select a region with a wand or with commands (see: `//fewand`).
 
-In the example, we will deny protection permissions, but you can deny or allow any permissions you like for any group or user.
+In our example, we want to control protection permissions, but you can control any other permissions you like for any group or user.
 
-**How to:**
 
-In the example, the default group for all regular players is group called "Members".
 
+### How to
 Bruce is scared of Members griefing his house, so he asks us to make a World Guard around his house.
 
-We have to keep in mind Bruce is part of Members, too!
+1. **Select a region**
 
-**1)** Define a zone around Bruce's plot.
+  Use `//fewand` or `//fepos1` and `//fepos2` to select the region first.  
+  Once you have the plot selected, you can use `//expand` command to expand the region a bit underground and into the air:
+  ````
+  //expand down 80
+  //expand up 20
+  ````
+  If you have the FE client-mod installed, you will see how your selection is much taller now.
 
-To do that, we need to select an area around his plot with a wand.
+2. **Define the area**
 
-We assume that you already know how to make a wand (see _//fewand_ command) and select areas by touching blocks with left/right click while holding a wand.
+  After you made your selection, you can define the area with `/area define bruce_plot`  
+  If you want to change the area after you have defined it, you can do that with `/area redefine bruce_plot`
+  
+3. **Deny protection-permissions for other all players in _bruce_plot_**
 
-Once we have the plot selected, we can use an //expand command to expand the plot a bit underground and into the air, or on the sides.
+  `/p group _ALL_ zone bruce_plot deny fe.protection.allowBlockInteractions fe.protection.allowEdits`
+  
+  You can change `_ALL_` to a default group if you have one.  
+  Another possibility would be to use `_GUESTS_` as group, so that all players that have no group (i.e. guests) can't do anything there.
+  
+4. **Allow protection-permissions for bruce in _bruce_plot_**
 
-Bruce is going to build a basement and a tower on his plot, so we expand the selection up and down a bit, using these commands:
+  `/p user bruce zone bruce_plot allow fe.protection.allowBlockInteractions fe.protection.allowEdits`
+  
+  This gives _bruce_ access to his own plot.
 
-`//expand down 20`
-
-`//expand up 20`
-
-If you have client-side selection mod, you will see how your selection is much taller now.
-
-Now, to define the zone, we will call it _bruceplot_ and use this command:
-`/zone define bruceplot`
-
-We will be using the _GLOBAL_ zone as a parent to import the Members group into the zone:
-`/zone setparent bruceplot _GLOBAL_`
-
-That's it for the zone.
-
-**2)** Deny (set to false) the protection permissions for all members inside the _bruceplot_ zone
-
-To do that, we have to use following commands:
-
-`/p group Members deny ForgeEssentials.Protection.allowBlockInteractions bruceplot`
-
-`/p group Members deny ForgeEssentials.Protection.allowEdits bruceplot`
-
-Let's explain from the start:
-
-_/p group_ is part of the command where we are 'entering group permissions editing branch of commands' :)
-
-_Members_ is the name of group we are disallowing to build on _bruceplot_
-
-_deny [permission name]_ is of course the part where we choose to deny X permission
-
-_bruceplot_ is the name of zone affected, if you left it blank it would use _GLOBAL_ zone as default
-
-Congratulations, by now you would have disabled permission to build for all Members on _bruceplot_!
-
-**3)** Allow Bruce to build on his plot of land
-
-Bruce is part of Members group, so at the moment he can't build on his plot. Let's fix it by allowing him to! We will add back what he lost:
-
-_ForgeEssentials.Protection.allowEdits_
-
-_ForgeEssentials.Protection.allowBlockInteractions_
-
-which makes the group/user to use their own permissions for Protection instead of those set in the zone.
-
-`/p user Bruce allow ForgeEssentials.Protection.allowEdits bruceplot`
-
-`/p user Bruce allow ForgeEssentials.Protection.allowBlockInteractions bruceplot`
-
-This is similar in construction to groups, except we are allowing an user's protection permissions to override those set in the zone, and not denying permissions for a group.
-
-This is it! Bruce has now a very own plot of land, where regular players with group Members can't build or destroy blocks.
-
+This is it!  
+Bruce has now a very own plot of land, where regular players with group Members can't build or destroy blocks.
 They also can't interact with blocks (i.e. open chests), so he's safe now! Yay!
 
 [Come back to the top of World Guard example](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice#world-guard)
