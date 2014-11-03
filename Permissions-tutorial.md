@@ -28,7 +28,9 @@ Permission-rules are always stored either player-based or group-based. To set pe
 `/p user <USER> allow|deny|clear <PERMISSON>` for players or  
 `/p group <GROUP> allow|deny|clear <PERMISSON>` for groups
 
-You can also use the TAB key to complete permission names in the permission commands of `/p`.
+**IMPORTANT NOTE:**  
+The permission command fully supports TAB-completion - even for permission names.  
+For example you can type `/p group _ALL_ allow fe.p`, press TAB - and it will complete either `fe.perm` or `fe.protection` for you. After that you can type `.` and press TAB again, to get the sub-nodes of the node you selected.
 
 ## Permission properties
 
