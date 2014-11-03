@@ -20,7 +20,7 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [World-Control](World Control Module)
   * [World-Border](World-Border Module)
 
-* [Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice) - Not rewritten yet  
+* [Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice)  
 Here you may find examples and ideas how to use ForgeEssentials to your advantage.
 
 * [Changelog](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/ChangeLog)  
