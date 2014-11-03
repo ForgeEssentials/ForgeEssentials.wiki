@@ -1,4 +1,4 @@
-Last updated for forgeessentials-1.7.10-1.4.0-beta2
+**_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
 
 ## In the beginning there was Chaos
 
