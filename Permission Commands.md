@@ -50,6 +50,27 @@ would become
       * `prefix|suffix` show group prefix/suffix
         * `<FIX>` change group prefix/suffix
       * `spawn here|clear|bed` change user spawn
+  * `global` manage global permissions (group `_ALL_`)
+    * `allow|deny|clear|true|false`
+      * `<PERMISSION>` modify global group permissions
+      * `<ZONE> <PERMISSION>` modify zone-specific group permissions
+    * `value <ZONE> <PERMISSION> <VALUE>` set permission property
+    * `prefix|suffix` show group prefix/suffix
+      * `<FIX>` change group prefix/suffix
+    * `spawn here|clear|bed` change user spawn
+    * `perms` list group-specific permissions
+    * `priority <PRIO>` set group priority
+    * `include` manage group includes
+      * `add|remove <GROUP>` add or remove groups from includes
+      * `clear` clear group-includes
+    * `zone <zone>` Modify zone-specific permissions
+      * `allow|deny|clear|true|false`
+        * `<PERMISSION>` modify global group permissions
+        * `<ZONE> <PERMISSION>` modify zone-specific group permissions
+      * `value <ZONE> <PERMISSION> <VALUE>` set permission property
+      * `prefix|suffix` show group prefix/suffix
+        * `<FIX>` change group prefix/suffix
+      * `spawn here|clear|bed` change user spawn
   * `zones` list all existing zones
   * `list` list objects
     * `perms` list of permissions for current user
@@ -131,6 +152,35 @@ would become
 /p group <GROUP> include add|remove <GROUP>
 	add or remove groups from includes
 /p group <GROUP> include clear
+	clear group-includes
+
+/p global allow|deny|clear <PERMISSIONS...>
+	modify  global group permissions
+/p global value <PERMISSION> <VALUE>
+	set permission property
+/p global prefix|suffix
+	show group prefix/suffix 
+/p global prefix|suffix <FIX>
+	change group prefix/suffix 
+/p global spawn here|clear|bed
+	set group spawn
+/p global zone <ZONE> allow|deny|clear <PERMISSIONS...>
+	modify  global group permissions in specific zone
+/p global zone <ZONE> value <PERMISSION> <VALUE>
+	set permission property in specific zone
+/p global zone <ZONE> prefix|suffix
+	show group prefix/suffix for specific zone
+/p global zone <ZONE> prefix|suffix <FIX>
+	change group prefix/suffix for specific zone
+/p global zone <ZONE> spawn here|clear|bed
+	set group spawn for specific zone
+/p global perms
+	list group-specific permissions
+/p global priority <PRIO>
+	set group priority
+/p global include add|remove <GROUP>
+	add or remove groups from includes
+/p global include clear
 	clear group-includes
 
 /p zones
