@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.7.10-1.4.0-beta1_**  
+
 **CONFIGURATION**
 The configuration file for this can be found in `./ForgeEssentials/Chat/config.cfg`
 For the chat formatting, codes are provided in the config file. 
