@@ -1,7 +1,3 @@
-# NOTE: Permissions and commands mentioned here may be outdated
-
----
-
 ## In the beginning there was Chaos
 
 Welcome to this little tutorial and/or bank of ideas how to use Permissions and Zones to improve your server and add new features.
