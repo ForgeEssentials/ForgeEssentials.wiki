@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.7.10-1.4.0-beta1_**  
+
 **SYNTAX EXPLANATION**  
   
 Anything surrounded by `[ ]` is optional and to be replaced.  
