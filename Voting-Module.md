@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
+
 #Note: This is a placeholder!
 #Rewards
 If you are using the config:
