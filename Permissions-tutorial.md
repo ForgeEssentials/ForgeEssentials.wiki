@@ -2,6 +2,23 @@
 
 See also: [Detailed explanation of the permission system](Permissions-System-and-Zones) and [Permission command-reference](Permission-Commands)
 
+# Quickstart
+
+Use the following commands to setup a members group and deny access to nearly all features for guests:
+````
+/p group members create
+/p group guests create
+/p group _GUESTS_ include add guests
+/p group guests deny *
+/p group guests allow fe.protection.interact.tile.button.* fe.protection.interact.tile.doorWood.* fe.protection.interact.tile.lever.* fe.protection.interact.tile.trapdoor.*
+````
+The first two commands create our two server-groups.
+
+`/p group _GUESTS_ include add guests` includes our `guests` group from the system-group `_GUESTS_`, which contains all players without any group.
+This basically means, that `guests` becomes the default group for all players.
+
+`/p group guests deny *` denies ALL permissions for guests and the last command only allows them to interact with some basic game-objects (doors, buttons, etc.).
+
 # Permissions
 
 Permissions consist of nodes.  
