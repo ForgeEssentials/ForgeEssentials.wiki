@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
+
 See also: [Detailed explanation of the permission system](Permissions-System-and-Zones) and [Permission command-reference](Permission-Commands)
 
 # Permissions
