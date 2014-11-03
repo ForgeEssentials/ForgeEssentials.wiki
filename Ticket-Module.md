@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
+
 * [Installation](#install)
 * [Configuration](#config)
 * [Usage](#use)
