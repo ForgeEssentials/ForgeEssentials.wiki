@@ -1,3 +1,5 @@
+**_Last updated for forgeessentials-1.7.10-1.4.0-beta1_**  
+
 **DESCRIPTION**  
 A Basic server economy module. Players have access to a virtual wallet and with that money they can buy, sell, and transfer it to other players.
 
