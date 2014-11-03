@@ -67,6 +67,18 @@ You can create new groups with `/p group <GROUPNAME> create`
 You can use `/p user <USER> group set|add|remove <group_name>` to add or remove players from groups.
 You can view a player's current groups with `/p user <USER> group`.
 
+## Group inheritance / default groups
+
+You can include groups from other groups.  
+To do this, use the `/p group <GROUP> include add <GROUP>` command.
+
+If you include a group from another one, it's the same as if the player was added to the included group, too.
+That way you can also define a default group like `members`:
+
+````
+/p group _GUESTS_ include add members
+````
+
 # Zones
 
 There exist three types of zones that can be used on a server:
