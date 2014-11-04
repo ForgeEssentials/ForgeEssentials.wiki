@@ -1,23 +1,30 @@
+# Short help
+
+I didn't have time to update the wiki yet so a short help:
+- If working with protection-permissions, always try `/protectdebug` first.
+
+  It shows you which permissions are checked when you do anything.
+- Look into `./ForgeEssentials/Permissions/PermissionList.txt` to get help for permissions.
+- `/itemperm` shows you the item-permission for the item you are holding in your hand.
+
+  The permission-name it prints needs to be appended to the end of the general permission you want to modify.
+  
+  Example:  
+  You want to get the permission for breaking stone blocks. `/itemperm` with stone in hand shows `tile.stone.0`. The break-permission is `fe.protection.break`, so the full permission would be  
+  `fe.protection.break.tile.stone.0` or more generalized
+  `fe.protection.break.tile.stone.*`
+
+---
+
+# EVERYTHING OUTDATED BELOW
+
+---
+
 **_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
 
-* [Installation](#install)
-* [Configuration](#config)
 * [Usage](#use)
 * [Permissions](#perm)
 * [Other Info](#other)
-
-# Installation <a name="install"></a>
-Put this module in the mods folder. If the Core is installed, it will be loaded.
-
-# Configuration <a name="config"></a>
-`B:enable=true`
-If this configuration is set to false, None of the permissions created by this module will be checked.
-
-`B:enableMobCheck=false`
-If this configuration is set to true, the permissions controlling mobspawning will take effect. Sometimes the mob-spawn permissions cause extensive ammounts of lag. You have been warned.
-
-# Usage <a name="use"></a>
-The protection module is similar to the ModifyWorld plugin for PEx. it simply adds permissions relating to protection of the world.
 
 # Note on block-place
 If you are working with all permissions denied by default (*=false permission) then you need to allow edits __AND__ usage of all block with the following permissions!
