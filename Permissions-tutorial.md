@@ -62,7 +62,8 @@ You can find an example here (dated 2014-10-30): http://pastebin.com/JdvgT6qK
 
 Permission-rules are always stored either player-based or group-based. To set permissions use the command  
 `/p user <USER> allow|deny|clear <PERMISSON>` for players or  
-`/p group <GROUP> allow|deny|clear <PERMISSON>` for groups
+`/p group <GROUP> allow|deny|clear <PERMISSON>` for groups or  
+`/p global allow|deny|clear <PERMISSON>` for global permissions (same as `/p group _ALL_`)
 
 **IMPORTANT NOTE:**  
 The permission command fully supports TAB-completion - even for permission names.  
