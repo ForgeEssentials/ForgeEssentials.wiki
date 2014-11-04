@@ -2,6 +2,8 @@ There was no time to update this wiki page yet, so please bare with the quicksta
 
 # Quickstart guide
 
+Be sure to read the [**PERMISSION TUTORIAL**](Permissions-tutorial) first, or you won't know how to set up permissions, which control protection.
+
 - If working with protection-permissions, always try `/protectdebug` first.
 
   It shows you which permissions are checked when you do anything.
