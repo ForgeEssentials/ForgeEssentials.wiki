@@ -6,18 +6,33 @@ See also: [Detailed explanation of the permission system](Permissions-System-and
 
 Use the following commands to setup a members group and deny access to nearly all features for guests:
 ````
+/p global spawn here
+
 /p group members create
+/p group members prefix set &f[&2MEMBER&f]
+
 /p group guests create
+/p group guests prefix set &f[&2GUEST&f]
 /p group _GUESTS_ include add guests
 /p group guests deny *
 /p group guests allow fe.protection.interact.tile.button.* fe.protection.interact.tile.doorWood.* fe.protection.interact.tile.lever.* fe.protection.interact.tile.trapdoor.*
+
+/p user MyTestUser group set members
 ````
-The first two commands create our two server-groups.
+### Explanation:
+
+`/p global spawn here` sets the global spawn.
+
+`/p group members create` and `/p group guests create` create our two server-groups.
+
+`/p group members prefix set &f[&2MEMBER&f]` sets the chat prefix for our group.
 
 `/p group _GUESTS_ include add guests` includes our `guests` group from the system-group `_GUESTS_`, which contains all players without any group.
 This basically means, that `guests` becomes the default group for all players.
 
-`/p group guests deny *` denies ALL permissions for guests and the last command only allows them to interact with some basic game-objects (doors, buttons, etc.).
+`/p group guests deny *` denies **all** permissions for guests and the next command only allows them to interact with some basic game-objects (doors, buttons, etc.).
+
+`/p user MyTestUser group set members` sets _MyTestUser_'s group to `members`
 
 # Permissions
 
@@ -145,7 +160,7 @@ You can set messages that are displayed for players that are entering or leaving
 
 # Examples
 
-## Create a "Members" group
+## [OUTDATED] Create a "Members" group
 
 Create a group "Members" and allow them to use the afk command and to be able to break / interact with blocks and entitys. After that add a player to the "Members" group.  
 Also assign a colored prefix to "Members" (see [Minecraft Color Codes](http://www.minecraftwiki.net/wiki/Formatting_codes#Color_codes)).
