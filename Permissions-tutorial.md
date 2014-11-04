@@ -34,6 +34,8 @@ This basically means, that `guests` becomes the default group for all players.
 
 `/p user MyTestUser group set members` sets _MyTestUser_'s group to `members`
 
+---
+
 # Permissions
 
 Permissions consist of nodes.  
