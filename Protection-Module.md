@@ -1,6 +1,7 @@
-# Short help
+There was no time to update this wiki page yet, so please bare with the quickstart guide only.
 
-I didn't have time to update the wiki yet so a short help:
+# Quickstart guide
+
 - If working with protection-permissions, always try `/protectdebug` first.
 
   It shows you which permissions are checked when you do anything.
