@@ -108,9 +108,8 @@ There are currently two proposals for flatfile format.
 <area>		Name of the area
 ````
 
-Permissions are stored in `<world-dir>/FEPermissions/` directory (indicated below as `./`).
-
-Files that are not used any more will be automatically removed on next server startup.
+Permissions are stored in `<world-dir>/FEPermissions` directory  
+(indicated below as `./`).
 
 ## Full flatfile format (default permission storage)
 
