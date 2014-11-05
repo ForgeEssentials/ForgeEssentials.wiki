@@ -108,11 +108,12 @@ There are currently two proposals for flatfile format.
 <area>		Name of the area
 ````
 
-"permissions/" is the root directory for storing permissions and is used here just as a placeholder to recognize the folder structure.
+Permissions are stored in `<world-dir>/FEPermissions/` directory (indicated below as `./`).
 
 Files that are not used any more will be automatically removed on next server startup.
 
 ## Full flatfile format (default permission storage)
+
 ````
 ./server.xml							server data
 ./groups/<group>.txt					global group-permissions
