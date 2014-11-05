@@ -7,7 +7,7 @@ Be sure to read the [**PERMISSION TUTORIAL**](Permissions-tutorial) first, or yo
 - If you are working with protection-permissions and have trouble, always try `/protectdebug` first.
 
   It shows you which permissions are checked when you do anything.
-- Look into `./ForgeEssentials/Permissions/PermissionList.txt` to get help for permissions.
+- Look into `./ForgeEssentials/PermissionList.txt` to get help for permissions.
 - `/itemperm` shows you the item-permission for the item you are holding in your hand.
 
   The permission-name it prints needs to be appended to the end of the general permission you want to modify.
