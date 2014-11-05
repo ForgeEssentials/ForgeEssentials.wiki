@@ -4,8 +4,8 @@ The wiki is being rewritten, some information may be wrong or missing.
 * __[Permissions tutorial / basics](Permissions-tutorial)__
   * [Detailed explanation of the permission system](Permissions-System-and-Zones)
   * [Permission command-reference](Permission-Commands)
-* Modules
-  * [Protection](Protection Module)
+* Modules (bold ones have been updated - other ones can be outdated)
+  * [**Protection**](Protection Module)
   * [After-Life](Afterlife Module)
   * [Economy](Economy Module)
   * [World-Border](World-Border Module)
