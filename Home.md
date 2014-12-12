@@ -2,7 +2,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 ### Guides
 * [How to set spawn](Guide:-How-to-set-spawn)
-* [Guide: Protection (world guard)](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Guide:-Protection-%28world-guard%29)
+* [Protection (world guard)](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Guide:-Protection-%28world-guard%29)
 * [Use of ForgeEssentials in practice](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Use-of-ForgeEssentials-in-practice)  
 Here you may find examples and ideas how to use ForgeEssentials to your advantage.
 
