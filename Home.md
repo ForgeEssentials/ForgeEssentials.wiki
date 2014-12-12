@@ -12,7 +12,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 ### Modules
 (bold ones have been updated - other ones can be outdated)
-* [**Protection**](Protection Module)
+* [**Protection**](Protection-%28world-guard%29)
 * [After-Life](Afterlife Module)
 * [Economy](Economy Module)
 * [World-Border](World-Border Module)
