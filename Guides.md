@@ -1,0 +1,1 @@
+* [How to set spawn](Guide:-How-to-set-spawn)
