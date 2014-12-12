@@ -1,8 +1,8 @@
-* [Quickstart](#Quickstart guide)
+* [Quickstart](#quickstart)
 * [Permissions](#permissions)
 * [Other Info](#other)
 
-# Quickstart guide
+# Quickstart
 
 Be sure to read the [**PERMISSION TUTORIAL**](Permissions-tutorial) first, or you won't know how to set up permissions, which control protection.
 
@@ -78,56 +78,6 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 
 ---
 # EVERYTHING OUTDATED BELOW
-
-
-**_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
-
-
-# Note on block-place
-If you are working with all permissions denied by default (*=false permission) then you need to allow edits __AND__ usage of all block with the following permissions!
-````
-fe.protection.allowEdits=true
-fe.protection.itemUse.tile.*=true
-````
-
-# Permissions <a name="perm"></a>
-<table>
-	<tr>
-		<th>Node</th>
-		<th>Description</th>
-	</tr>
-	<tr>
-		<td>fe.protection.overrideProtection</td>
-		<td>If allowed, overrides every other Protection permission</td>
-	</tr>
-	<tr>
-		<td>fe.protection.allowEdits</td>
-		<td>Allows the breaking and placing of blocks.</td>
-	</tr>
-	<tr>
-		<td>fe.protection.allowBlockInteractions</td>
-		<td>Allows the usage of blocks such as levers, buttons, and doors</td>
-	</tr>
-	<tr>
-		<td>fe.protection.allowEntityInteractions</td>
-		<td>Allows interacting with mobs in any way.<br /> hitting mobs, getting hit by mobs, milking cows, and shearing sheap <br /> are all controlled by this permission</td>
-	</tr>	<tr>
-		<td>fe.protection.pvp</td>
-		<td>Allows Player vs Player damage</td>
-	</tr>
-	<tr>
-		<td>fe.protection.itemUse</td>
-		<td>Allows using specific items in the world. See below</td>
-	</tr>
-	<tr>
-		<td>fe.protection.mobSpawn.natural</td>
-		<td>Allows the natural spawning of mobs in the world. See below</td>
-	</tr>
-	<tr>
-		<td>fe.protection.mobSpawn.forced</td>
-		<td>Allows the forced spawning of mobs in the world. See below</td>
-	</tr>
-</table>
 
 ## ItemUse permission
 ForgeEssentials uses an sophisticated algorithm to search for all existing items in Minecraft as of the start of the server. It compiles a list of all of these items, and converts them into permissions. To make the list of generated permissions more manageable, `fe.protection.itemUse.*` has been registerred than all the variations that have you will learn about below. The names are created in the following format: `[source].[block|item].[name|id]`
