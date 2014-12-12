@@ -4,24 +4,81 @@ There was no time to update this wiki page yet, so please bare with the quicksta
 
 Be sure to read the [**PERMISSION TUTORIAL**](Permissions-tutorial) first, or you won't know how to set up permissions, which control protection.
 
-- If you are working with protection-permissions and have trouble, always try `/protectdebug` first.
+- If you are working with protection-permissions and have trouble, always try `/protectdebug` first.  
+It shows you which permissions are checked when you do anything.
 
-  It shows you which permissions are checked when you do anything.
 - Look into `./ForgeEssentials/PermissionList.txt` to get help for permissions.
-- `/itemperm` shows you the item-permission for the item you are holding in your hand.
 
-  The permission-name it prints needs to be appended to the end of the general permission you want to modify.
-  
-  Example:  
-  You want to get the permission for breaking stone blocks. `/itemperm` with stone in hand shows `tile.stone.0`. The break-permission is `fe.protection.break`, so the full permission would be  
-  `fe.protection.break.tile.stone.0` or more generalized
-  `fe.protection.break.tile.stone.*`
+- `/itemperm` shows you the item-permission for the item you are holding in your hand.
+The permission-name it prints needs to be appended to the end of the general permission you want to modify.  
+Example:  
+You want to get the permission for breaking stone blocks. `/itemperm` with stone in hand shows `tile.stone.0`. The break-permission is `fe.protection.break`, so the full permission would be  
+`fe.protection.break.tile.stone.0` or more generalized
+`fe.protection.break.tile.stone.*`
 
 ---
 
+## Permissions
+
+### Block and item permissions
+<table><tr>
+	<th>Node</th>
+	<th>Description</th>
+	<th>Default</th>
+</tr><tr>
+	<td>fe.protection.place.[blockname].[meta]</td>
+	<td>Allows placing blocks</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.break.[blockname].[meta]</td>
+	<td>Allows breaking blocks</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.interact.[blockname].[meta]</td>
+	<td>Allows interacting with blocks (chests, levers, machines, etc.)</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.use.[itemname].[meta]</td>
+	<td>Allows using items</td>
+	<td>true</td>
+</tr>
+</table>
+
+### Entity permissions
+<table><tr>
+	<td>fe.protection.interact.entity.[entity-class]</td>
+	<td>Allows interacting with entities (villagers, dogs, etc.)</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.pvp</td>
+	<td>Allows PvP. __BOTH__ players fighting need to have this permission on true, to be able to fight each other.</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.damageto.[target]</td>
+	<td>Controls caused damage. Can be used to prevent players killing villagers for example.</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.damageby.[source]</td>
+	<td>Controls recieved damage. Can be used to prevent players getting damaged by mobs, pets, fire, drowning, hunger, etc.</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.mobSpawn.natural.[mob-class]</td>
+	<td>Allows natural spawning of mobs</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.mobSpawn.forced.[mob-class]</td>
+	<td>Allows forced spawning of mobs, for example spawn-eggs.</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.inventorygroup</td>
+	<td>Permission property: Allows separate inventories for different areas. Once this permission changes, because a player entered a new area, his inventory will be swapped with the stored one automatically.</td>
+	<td>default</td>
+</tr>
+</table>
+
+---
 # EVERYTHING OUTDATED BELOW
 
----
 
 **_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
 
