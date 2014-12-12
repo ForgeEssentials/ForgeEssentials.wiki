@@ -1,5 +1,8 @@
 * [Quickstart](#quickstart)
 * [Permissions](#permissions)
+  * [Block permissions](#Block-permissions)
+  * [Entity permissions](#Entity-permissions)
+  * [Zone permissions](#Zone-permissions)
 
 # Quickstart
 
@@ -45,6 +48,10 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 
 ## Entity permissions
 <table><tr>
+	<th>Node</th>
+	<th>Description</th>
+	<th>Default</th>
+</tr><tr>
 	<td>fe.protection.interact.entity.[entity-class]</td>
 	<td>Allows interacting with entities (villagers, dogs, etc.)</td>
 	<td>true</td>
@@ -72,6 +79,43 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 	<td>fe.protection.inventorygroup</td>
 	<td>Permission property: Allows separate inventories for different areas. Once this permission changes, because a player entered a new area, his inventory will be swapped with the stored one automatically.</td>
 	<td>default</td>
+</tr>
+</table>
+
+
+## Zone permissions
+<table><tr>
+	<th>Node</th>
+	<th>Description</th>
+	<th>Default</th>
+</tr><tr>
+	<td>fe.protection.zone.knockback</td>
+	<td>Kicks back players who try to enter the area / zone. Even if a player is teleported into the zone, he will be teleported back to his last position. By that you can even deny players entering a whole world.</td>
+	<td>false</td>
+</tr><tr>
+	<td>fe.protection.zone.damage</td>
+	<td>Players will recieve this amount of damage while they are in the zone.</td>
+	<td>&emdash;</td>
+</tr><tr>
+	<td>fe.protection.zone.damage.interval</td>
+	<td>Interval in which players will recieve damage. If set to zero, damage-effect will only be applied once.</td>
+	<td>1000</td>
+</tr><tr>
+	<td>fe.protection.zone.potion</td>
+	<td>Applies [potion effects](http://minecraft.gamepedia.com/Potion_effects) to players while they are in the zone. This permission-property is a comma separated list of entries in the format [effect-id]:[duration]:[meta]. For example "9:5:0" will make the player have nausea while he is in the zone.</td>
+	<td>&emdash;</td>
+</tr><tr>
+	<td>fe.protection.zone.potion.interval</td>
+	<td>Interval in which potion effects are applied to players. If set to zero, effects will only be applied once.</td>
+	<td>2000</td>
+</tr><tr>
+	<td>fe.protection.zone.command</td>
+	<td>Execute a command once a players enters / stays in a zone.</td>
+	<td>&emdash;</td>
+</tr><tr>
+	<td>fe.protection.zone.command.interval</td>
+	<td>Interval in which the command is executed. If set to zero, it will be only executed once, when the player enters the zone.</td>
+	<td>0</td>
 </tr>
 </table>
 
