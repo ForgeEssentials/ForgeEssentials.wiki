@@ -1,6 +1,5 @@
 * [Quickstart](#quickstart)
 * [Permissions](#permissions)
-* [Other Info](#other)
 
 # Quickstart
 
