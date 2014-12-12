@@ -1,8 +1,8 @@
 * [Quickstart](#quickstart)
 * [Permissions](#permissions)
-  * [Block permissions](#Block-permissions)
-  * [Entity permissions](#Entity-permissions)
-  * [Zone permissions](#Zone-permissions)
+  * [Block permissions](#block-permissions)
+  * [Entity permissions](#entity-permissions)
+  * [Zone permissions](#zone-permissions)
 
 # Quickstart
 
