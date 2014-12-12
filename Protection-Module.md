@@ -1,4 +1,6 @@
-There was no time to update this wiki page yet, so please bare with the quickstart guide only.
+* [Quickstart](#Quickstart guide)
+* [Permissions](#permissions)
+* [Other Info](#other)
 
 # Quickstart guide
 
@@ -16,11 +18,9 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 `fe.protection.break.tile.stone.0` or more generalized
 `fe.protection.break.tile.stone.*`
 
----
+# Permissions
 
-## Permissions
-
-### Block and item permissions
+## Block and item permissions
 <table><tr>
 	<th>Node</th>
 	<th>Description</th>
@@ -44,7 +44,7 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 </tr>
 </table>
 
-### Entity permissions
+## Entity permissions
 <table><tr>
 	<td>fe.protection.interact.entity.[entity-class]</td>
 	<td>Allows interacting with entities (villagers, dogs, etc.)</td>
@@ -82,9 +82,6 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 
 **_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
 
-* [Usage](#use)
-* [Permissions](#perm)
-* [Other Info](#other)
 
 # Note on block-place
 If you are working with all permissions denied by default (*=false permission) then you need to allow edits __AND__ usage of all block with the following permissions!
