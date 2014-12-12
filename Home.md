@@ -1,8 +1,8 @@
 The wiki is being rewritten, some information may be wrong or missing.
 
 ### Guides
-* [How to set spawn](Guide:-How-to-set-spawn)
-* [Protection (world guard)](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Guide:-Protection-%28world-guard%29)
+* [How to set spawn](Guide%3A-How-to-set-spawn)
+* [Protection (world guard)](Guide%3A-Protection-%28world-guard%29)
 
 ### Tutorials
 * __[Permissions tutorial](Permissions-tutorial)__
