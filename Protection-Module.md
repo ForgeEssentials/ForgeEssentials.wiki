@@ -1,6 +1,6 @@
 * [Quickstart](#quickstart)
 * [Permissions](#permissions)
-  * [Block permissions](#block-permissions)
+  * [Block and item permissions](#block-aand-item-permissions)
   * [Entity permissions](#entity-permissions)
   * [Zone permissions](#zone-permissions)
 
