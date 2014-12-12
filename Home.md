@@ -11,7 +11,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Core Features](Core-Features)
 
 ### Modules
-(bold ones have been updated - other ones can be outdated)
+(bold ones have been updated - other ones __can__ be outdated)
 * [**Protection**](Protection-%28world-guard%29)
 * [After-Life](Afterlife Module)
 * [Economy](Economy Module)
