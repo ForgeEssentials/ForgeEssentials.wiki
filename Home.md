@@ -5,7 +5,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Protection (world guard)](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Guide:-Protection-%28world-guard%29)
 
 ### Tutorials
-* __[Permissions tutorial / basics](Permissions-tutorial)__
+* __[Permissions tutorial](Permissions-tutorial)__
   * [Detailed explanation of the permission system](Permissions-System-and-Zones)
   * [Permission command-reference](Permission-Commands)
 * [Core Features](Core-Features)
