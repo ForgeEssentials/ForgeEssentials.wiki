@@ -119,8 +119,15 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 </tr>
 </table>
 
+
 ---
+
+
 # EVERYTHING OUTDATED BELOW
+
+
+---
+
 
 ## ItemUse permission
 ForgeEssentials uses an sophisticated algorithm to search for all existing items in Minecraft as of the start of the server. It compiles a list of all of these items, and converts them into permissions. To make the list of generated permissions more manageable, `fe.protection.itemUse.*` has been registerred than all the variations that have you will learn about below. The names are created in the following format: `[source].[block|item].[name|id]`
