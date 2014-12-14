@@ -25,7 +25,7 @@ Use the following commands to setup a members group and deny access to nearly al
 
 `/p group members create` and `/p group guests create` create our two server-groups.
 
-`/p group members prefix set &f[&2MEMBER&f]` sets the chat prefix for our group.
+`/p group members prefix set &f[&2MEMBER&f]` sets the chat prefix for our group with some color codes for formatting.
 
 `/p group _GUESTS_ include add guests` includes our `guests` group from the system-group `_GUESTS_`, which contains all players without any group.
 This basically means, that `guests` becomes the default group for all players.
