@@ -1,9 +1,9 @@
 **_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
 
-This module adds a DeathChest (in the form of a player Skull), Potion effects on respawn and adjustable health and hunger levels on respawn.
+This module adds a DeathChest (in the form of a player Skull), Potion effects on respawn and adjustable health and hunger levels on respawn. Please note this can conflict with other grave like mods and you may need to disable them to prevent any issues. 
 
 **CONFIGURATION**  
-The configuration file is split into multiple categories.
+The configuration file is split into multiple categories. Which can all be found in your Forge Essentials Directory created by the mod.
 
 _**DeathChest**_  
 `B:Enable=true` Enables the creation of DeathChests when a player dies  
