@@ -99,17 +99,19 @@ You can create new groups with `/p group <GROUPNAME> create`
 You can use `/p user <USER> group set|add|remove <group_name>` to add or remove players from groups.
 You can view a player's current groups with `/p user <USER> group`.
 
-## Group inheritance / default groups
+## Group perm inheritance / default groups
 
-You can include groups from other groups.  
+You can include one groups permissions into another group.  
 To do this, use the `/p group <GROUP> include add <GROUP>` command.
 
-If you include a group from another one, it's the same as if the player was added to the included group, too.
-That way you can also define a default group like `members`:
+If you include a group into another one, it's the same as if the player were added to the included group, too.
+That way you can also make any group the default group, for example `members`:
 
 ````
 /p group _GUESTS_ include add members
 ````
+
+That will make any permissions applied to `members` also apply to `_GUESTS_`.
 
 # Zones
 
