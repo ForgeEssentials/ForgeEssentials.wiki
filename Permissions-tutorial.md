@@ -19,6 +19,7 @@ Use the following commands to setup a members group and deny access to nearly al
 ````
 
 ### Color codes can be found here
+just replace § with &
 [colors](http://minecraft.gamepedia.com/Formatting_codes#Color_codes)
 ### Explanation:
 
