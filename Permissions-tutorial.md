@@ -17,6 +17,9 @@ Use the following commands to setup a members group and deny access to nearly al
 
 /p user MyTestUser group set members
 ````
+
+### Color codes can be found here
+[colors](http://minecraft.gamepedia.com/Formatting_codes#Color_codes)
 ### Explanation:
 
 `/p global spawn here` sets the global spawn.
