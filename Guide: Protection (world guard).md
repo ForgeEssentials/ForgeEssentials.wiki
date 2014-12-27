@@ -35,8 +35,13 @@ Bruce is scared of Members griefing his house, so he asks us to make a World Gua
 2. **Define the area**
 
   After you made your selection, you can define the area with
-  ```` /area define bruce_plot ````
-  If you want to change the area after you have defined it, you can do that with ```` /area redefine bruce_plot ````
+  ````
+/area define bruce_plot
+````
+  If you want to change the area after you have defined it, you can do that with
+  ````
+/area redefine bruce_plot
+````
   
 3. **Deny protection-permissions for other all players in _bruce_plot_**
   ````
