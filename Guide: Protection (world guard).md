@@ -39,14 +39,14 @@ Bruce is scared of Members griefing his house, so he asks us to make a World Gua
   
 3. **Deny protection-permissions for other all players in _bruce_plot_**
 
-  `/p group _ALL_ zone bruce_plot deny fe.protection.allowBlockInteractions fe.protection.allowEdits`
+  `/p group _ALL_ zone bruce_plot deny fe.protection.break.* fe.protection.place.*`
   
   You can change `_ALL_` to a default group if you have one.  
   Another possibility would be to use `_GUESTS_` as group, so that all players that have no group (i.e. guests) can't do anything there.
   
 4. **Allow protection-permissions for bruce in _bruce_plot_**
 
-  `/p user bruce zone bruce_plot allow fe.protection.allowBlockInteractions fe.protection.allowEdits`
+  `/p user bruce zone bruce_plot allow fe.protection.break.* fe.protection.place.*`
   
   This gives _bruce_ access to his own plot.
 
