@@ -187,5 +187,5 @@ The root permission for the Protection module is `fe.protection`, and there are 
 ````
 To set Default Group Use The include Function.
 
-/p group my_guest create
+/p group my_guest create<br>
 /p group _GUESTS_ include add my_guest
