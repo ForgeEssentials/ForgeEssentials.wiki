@@ -30,6 +30,5 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [About ForgeEssentials](About-ForgeEssentials)
 * [Minecraft Forums Post](http://www.minecraftforum.net/topic/1661157-)
 * [How to edit permissions in flatfile](Export-Import-permissions)
-* [Latest beta builds] (hhttp://bzeutzheim.de:8080/job/ForgeEssentials/) 
+* [Latest beta builds] (hhttp://bzeutzheim.de:8080/job/ForgeEssentials/) **WARNING! MAY NOT BE STABLE!**
 * [About performance improvements](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Tips-on-performance-improvements)
-**WARNING! MAY NOT BE STABLE!**
