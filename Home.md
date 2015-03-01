@@ -22,6 +22,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [PlayerLogger] (playerLogger)
 * [Questioner](Questioner Module)
 * [Snooper](Snooper Module)
+* [Teleport](Teleport Module)
 * [Ticket](Ticket Module)
 * [Vote](Voting Module)
 * [World-Control](World Control Module)
