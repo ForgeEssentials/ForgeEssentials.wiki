@@ -47,7 +47,7 @@ Removes an amount from a players wallet.
 Request a player to pay you a specified amount.
 
 **_SellCommand_**  
-`/sellcommand <playername> <['amount'x]item[:'meta']> <command [args]>` or `/sc` or `/scmd`  
+`/sellcommand <player> <item> [amount] [meta] <command [args]>` or `/sc` or `/scmd`  
 Intended for use in a commandblock. Takes one or more items from a player and executes a command.
 
 **_SetWallet_**  
