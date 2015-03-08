@@ -57,7 +57,8 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 	<td>true</td>
 </tr><tr>
 	<td>fe.protection.pvp</td>
-	<td>Allows PvP. __BOTH__ players fighting need to have this permission on true, to be able to fight each other.</td>
+	<td>If denied for at least one of two fighting players, PvP will be disabled (__BOTH__ players fighting need to have this permission on true).
+NOTE: PvP needs to be enabled in general on the server, too.</td>
 	<td>true</td>
 </tr><tr>
 	<td>fe.protection.damageto.[target]</td>
