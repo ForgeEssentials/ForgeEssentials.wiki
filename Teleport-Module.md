@@ -53,3 +53,10 @@ Permission node is ``fe.teleport.top.others``
 ## Tppos
 
 ## Warp
+
+``/warp`` to get a list of warppoints.  
+Permission node is ``fe.teleport.warp``.  
+``/warp <warpname>`` to teleport to a warppoint.  
+Permission node is ``fe.teleport.warp.<warpname>``.  
+``/warp <set|delete> <warpname>`` to add or remove a warppoint. Warp coordinates are set to where the player is standing.  
+Permission node is ``fe.teleport.warp.admin``.
