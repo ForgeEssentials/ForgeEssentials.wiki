@@ -63,7 +63,7 @@ Examples:
 ``/paidcommand @p 100 /give @p diamond 1`` Adds 1 diamond for 100 currency  
 ``/sellcommand @p 64x3:0 /give @p diamond 1`` Adds 1 diamond for a stack of dirt(itemid 3)  
 ``/sellcommand @p 17 32 0 addtowallet @p 1`` Adds 1 currency for 32 Oak Wood (itemid 17)
-               ``<id> <qty> <meta> (spaces in between.)  Confirmed 1.4.0-Beta6-Server
+``<id> <qty> <meta> (spaces in between.)  Confirmed 1.4.0-Beta6-Server
 
 **FOOTNOTE**  
 To enable commandblocks in the server, navigate to your server folder and open server.properties file with notepad. then find the line enable-command-block=false and change the false to true. save the file and enjoy!
