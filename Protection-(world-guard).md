@@ -2,6 +2,7 @@
 * [Permissions](#permissions)
   * [Block and item permissions](#block-and-item-permissions)
   * [Entity permissions](#entity-permissions)
+  * [Mob permissions](#mob-permissions)
   * [Zone permissions](#zone-permissions)
 
 # Quickstart
@@ -69,6 +70,19 @@ NOTE: PvP needs to be enabled in general on the server, too.</td>
 	<td>Controls recieved damage. Can be used to prevent players getting damaged by mobs, pets, fire, drowning, hunger, etc.</td>
 	<td>true</td>
 </tr><tr>
+	<td>fe.protection.inventorygroup</td>
+	<td>Permission property: Allows separate inventories for different areas. Once this permission changes, because a player entered a new area, his inventory will be swapped with the stored one automatically.</td>
+	<td>default</td>
+</tr>
+</table>
+
+
+## Mob permissions
+<table><tr>
+	<th>Node</th>
+	<th>Description</th>
+	<th>Default</th>
+</tr><tr>
 	<td>fe.protection.mobSpawn.natural.[mob-class]</td>
 	<td>Allows natural spawning of mobs</td>
 	<td>true</td>
@@ -76,13 +90,8 @@ NOTE: PvP needs to be enabled in general on the server, too.</td>
 	<td>fe.protection.mobSpawn.forced.[mob-class]</td>
 	<td>Allows forced spawning of mobs, for example spawn-eggs.</td>
 	<td>true</td>
-</tr><tr>
-	<td>fe.protection.inventorygroup</td>
-	<td>Permission property: Allows separate inventories for different areas. Once this permission changes, because a player entered a new area, his inventory will be swapped with the stored one automatically.</td>
-	<td>default</td>
 </tr>
 </table>
-
 
 ## Zone permissions
 <table><tr>
