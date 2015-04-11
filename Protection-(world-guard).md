@@ -78,6 +78,9 @@ NOTE: PvP needs to be enabled in general on the server, too.</td>
 
 
 ## Mob permissions
+
+These permissions need to be set globally (`/p global`) to work.
+
 <table><tr>
 	<th>Node</th>
 	<th>Description</th>
