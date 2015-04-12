@@ -22,10 +22,11 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [PlayerLogger] (playerLogger)
 * [Questioner](Questioner Module)
 * [Snooper](Snooper Module)
+* [SignTools](Sign Tools Module)
 * [Teleport](Teleport Module)
 * [Ticket](Ticket Module)
 * [Vote](Voting Module)
-* [World-Control](World Control Module)
+* [World-Control](World Control Module applicable to 1.6.4 and before only)
 
 ### Miscellaneous 
 * [About ForgeEssentials](About-ForgeEssentials)
