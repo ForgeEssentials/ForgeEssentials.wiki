@@ -1,6 +1,7 @@
 * [Quickstart](#quickstart)
 * [Permissions](#permissions)
-  * [Block and item permissions](#block-and-item-permissions)
+  * [Block permissions](#block-permissions)
+  * [Item permissions](#item-permissions)
   * [Entity permissions](#entity-permissions)
   * [Mob permissions](#mob-permissions)
   * [Zone permissions](#zone-permissions)
@@ -23,7 +24,7 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 
 # Permissions
 
-## Block and item permissions
+## Block permissions
 <table><tr>
 	<th>Node</th>
 	<th>Description</th>
@@ -40,9 +41,23 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 	<td>fe.protection.interact.[blockname].[meta]</td>
 	<td>Allows interacting with blocks (chests, levers, machines, etc.)</td>
 	<td>true</td>
+</tr>
+</table>
+
+
+## Item permissions
+<table><tr>
+	<th>Node</th>
+	<th>Description</th>
+	<th>Default</th>
 </tr><tr>
 	<td>fe.protection.use.[itemname].[meta]</td>
 	<td>Allows using items</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.inventory.[itemname].[meta]</td>
+	<td>Allow or ban certain items.
+	<br>Items will be automatically dropped from players if they enter a zone where they are banned.</td>
 	<td>true</td>
 </tr>
 </table>
