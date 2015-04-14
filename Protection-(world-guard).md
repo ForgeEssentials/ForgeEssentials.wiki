@@ -95,18 +95,26 @@ NOTE: PvP needs to be enabled in general on the server, too.</td>
 ## Mob permissions
 
 These permissions need to be set globally (`/p global`) to work.
+`mob-type` can be any of `boss,golem,hostile,passive,tamed,tamable,villager,unknown`.
+Unknown will include any mobs introduced by mods which do not extend any of the existing mob-types.
 
 <table><tr>
 	<th>Node</th>
 	<th>Description</th>
 	<th>Default</th>
 </tr><tr>
-	<td>fe.protection.mobSpawn.natural.[mob-class]</td>
+	<td>
+		fe.protection.mobSpawn.natural.[mob-class]<br>
+		fe.protection.mobSpawn.natural.type.[mob-type]
+	</td>
 	<td>Allows natural spawning of mobs</td>
 	<td>true</td>
 </tr><tr>
-	<td>fe.protection.mobSpawn.forced.[mob-class]</td>
-	<td>Allows forced spawning of mobs, for example spawn-eggs.</td>
+	<td>
+		fe.protection.mobSpawn.forced.[mob-class]<br>
+		fe.protection.mobSpawn.forced.type.[mob-type]
+	</td>
+	<td>Allows forced spawning of mobs (mob-spawners)</td>
 	<td>true</td>
 </tr>
 </table>
