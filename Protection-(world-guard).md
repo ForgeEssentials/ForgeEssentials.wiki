@@ -94,8 +94,16 @@ NOTE: PvP needs to be enabled in general on the server, too.</td>
 
 ## Mob permissions
 
-These permissions need to be set globally (`/p global`) to work.
-`mob-type` can be any of `boss,golem,hostile,passive,tamed,tamable,villager,unknown`.
+These permissions need to be set globally (`/p global`) to work. Possible mob-type values are:
+- boss
+- golem
+- hostile
+- passive
+- tamed
+- tamable
+- villager
+- unknown
+
 Unknown will include any mobs introduced by mods which do not extend any of the existing mob-types.
 
 <table><tr>
