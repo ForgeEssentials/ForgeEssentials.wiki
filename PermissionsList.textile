@@ -1,1 +1,0 @@
-Please refer to PermissionsList.txt in your ForgeEssentials/Permissions folder. It will be generated on startup.
