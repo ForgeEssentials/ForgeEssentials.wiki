@@ -4,6 +4,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * __[Permissions tutorial](Permissions-tutorial)__
   * [Detailed explanation of the permission system](Permissions-System-and-Zones)
   * [Permission command-reference](Permission-Commands)
+  * [PermissionList.txt](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/PermissionList.txt)
 * [Protection (world guard)](Guide%3A-Protection-%28world-guard%29)
 * [How to set spawn](Guide%3A-How-to-set-spawn)
 * [Core Features](Core-Features)
