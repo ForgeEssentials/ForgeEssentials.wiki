@@ -1,3 +1,5 @@
+## This is an example for the ./ForgeEssentials/PermissionList.txt file
+
 ````
 #// ------------ PERMISSIONS LIST ------------ \\#
 #// --------------- 2015-4-16 --------------- \\#
