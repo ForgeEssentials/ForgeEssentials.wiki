@@ -1,5 +1,6 @@
 ## This is an example for the ./ForgeEssentials/PermissionList.txt file
 
+### Your server may have a different one. If in doubt, please consult the one on your server. This is only provided as a reference and may not be updated.
 ````
 #// ------------ PERMISSIONS LIST ------------ \\#
 #// --------------- 2015-4-16 ---------------- \\#
