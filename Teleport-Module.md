@@ -18,9 +18,14 @@ Permission node is ``fe.teleport.bed.others``.
 
 ## Home
 
-``/home`` to teleport to your home warppoint.  
-``/home <here|x, y, z>`` to set your home warppoint to your current position or somewhere else with coordinates.  
-Permission node is ``fe.teleport.home.set``.
+Command `/home` with permission [`fe.teleport.home`]:  
+Teleport to your home location.
+
+Command `/home set` with permission [`fe.teleport.home.set`]:  
+Set to your home location.
+
+Command `/home set <playername>` with permission [`fe.teleport.home.other`]:  
+Set other players home location.
 
 ## PersonalWarp
 
