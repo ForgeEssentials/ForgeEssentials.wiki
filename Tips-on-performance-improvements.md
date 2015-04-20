@@ -2,7 +2,7 @@ If you're coming from Cauldron, you'll notice somewhat of a drop in performance 
 
 ### What you can do
 
-* Install Player's [FastCraft] (http://forum.industrial-craft.net/index.php?page=Thread&threadID=10820) (your mileage may vary)
+* ~~Install Player's [FastCraft] (http://forum.industrial-craft.net/index.php?page=Thread&threadID=10820) (your mileage may vary)~~ Fastcraft does not work with newer versions of FE.
 * Ban chunkloaders and whatever you think players can use to abuse server computing resources
 * Petition Spigot to support Minecraft Forge (you can try)
 
