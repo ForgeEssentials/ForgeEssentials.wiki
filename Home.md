@@ -2,18 +2,20 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 ### Tutorials / Guides / Examples
 * __[Permissions tutorial](Permissions-tutorial)__
-  * [Detailed explanation of the permission system](Permissions-System-and-Zones)
+  * [**Detailed explanation of the permission system**](Permissions-System-and-Zones)
   * [Permission schedules](Permission-schedules)
-  * [PermissionList.txt](PermissionList.txt)
+  * [**PermissionList.txt**](PermissionList.txt)
   * [Permission command-reference](Permission-Commands)
-* [Protection (world guard)](Guide%3A-Protection-%28world-guard%29)
+* [**Protection (world guard) guide**](Guide%3A-Protection-%28world-guard%29)
+  * [**Protection reference**](Protection-%28world-guard%29)
 * [How to set spawn](Guide%3A-How-to-set-spawn)
 * [Core Features](Core-Features)
 
-### Modules
-(bold ones have been updated - other ones __can__ be outdated)
-* [**Protection**](Protection-%28world-guard%29)
+### Feature references
 * [**Multiworld**](Multiworld)
+
+### Modules
+(Stuff below probably outdated)
 * [After-Life](Afterlife Module)
 * [Economy](Economy Module)
 * [World-Border](World-Border Module)
