@@ -1,10 +1,11 @@
 The wiki is being rewritten, some information may be wrong or missing.
 
 ### Tutorials / Guides / Examples
-* __[Permissions tutorial](Permissions-tutorial)__
-  * [Detailed explanation of the permission system](Permissions-System-and-Zones)
-  * [Permission command-reference](Permission-Commands)
+* __[Permissions tutorial](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-tutorial)__
+  * [Detailed explanation of the permission system](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permissions-System-and-Zones)
+  * [Permission schedules](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permission-schedules)
   * [PermissionList.txt](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/PermissionList.txt)
+  * [Permission command-reference](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Permission-Commands)
 * [Protection (world guard)](Guide%3A-Protection-%28world-guard%29)
 * [How to set spawn](Guide%3A-How-to-set-spawn)
 * [Core Features](Core-Features)
