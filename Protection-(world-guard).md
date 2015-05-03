@@ -139,7 +139,7 @@ Unknown will include any mobs introduced by mods which do not extend any of the 
 </tr><tr>
 	<td>fe.protection.zone.damage</td>
 	<td>Players will recieve this amount of damage while they are in the zone.</td>
-	<td>&emdash;</td>
+	<td>-</td>
 </tr><tr>
 	<td>fe.protection.zone.damage.interval</td>
 	<td>Interval in which players will recieve damage. If set to zero, damage-effect will only be applied once.</td>
@@ -147,15 +147,21 @@ Unknown will include any mobs introduced by mods which do not extend any of the 
 </tr><tr>
 	<td>fe.protection.zone.potion</td>
 	<td>Applies [potion effects](http://minecraft.gamepedia.com/Potion_effects) to players while they are in the zone. This permission-property is a comma separated list of entries in the format [effect-id]:[duration]:[meta]. For example "9:5:0" will make the player have nausea while he is in the zone.</td>
-	<td>&emdash;</td>
+	<td>-</td>
 </tr><tr>
 	<td>fe.protection.zone.potion.interval</td>
 	<td>Interval in which potion effects are applied to players. If set to zero, effects will only be applied once.</td>
 	<td>2000</td>
 </tr><tr>
 	<td>fe.protection.zone.command</td>
-	<td>Execute a command once a players enters / stays in a zone.</td>
-	<td>&emdash;</td>
+	<td>Execute a command once a players enters / stays in a zone.
+	<br> - %p: Player name
+	<br> - %u: Player uuid
+	<br> - %x: Player X
+	<br> - %y: Player Y
+	<br> - %z: Player Z
+	</td>
+	<td>-</td>
 </tr><tr>
 	<td>fe.protection.zone.command.interval</td>
 	<td>Interval in which the command is executed. If set to zero, it will be only executed once, when the player enters the zone.</td>
