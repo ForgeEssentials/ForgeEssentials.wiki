@@ -1,3 +1,9 @@
+## Reference
+
+For a reference of all available methods and arguments in scripting, look at the [Script arguments](Script-Arguments) and [Script methods](Script-Methods) pages in the wiki, or into the `./ForgeEssentials/Scripting` directory of your server installation.
+
+# Shortcut commands
+
 Shortcut commands are saved in the FE data folder.
 Each shortcut command has a command name and one or more matching patterns with assigned actions.
 
@@ -95,7 +101,7 @@ If a matched argument should be used, reference it with `@<ID>`. For example `@1
   * Some other player attributes
 * **More will come as you have ideas what we should add**
 
-## Scripting
+# Server scripts
 
 You can define scripts in `./ForgeEssentials/Scripting/<type>/` and do the same actions there, as in pattern commands. These script use the same parser as the pattern commands, so all you can do in pattern commands, can be done in scripting as well.
 
