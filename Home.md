@@ -14,6 +14,8 @@ The wiki is being rewritten, some information may be wrong or missing.
 ### Feature references
 * [Multiworld](Multiworld)
 * [Scripting](Scripting)
+  * [Script arguments](Script-Arguments)
+  * [Script methods](Script-Methods)
 
 ### Modules
 (Stuff below probably outdated)
