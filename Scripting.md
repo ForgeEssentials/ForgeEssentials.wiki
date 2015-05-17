@@ -1,6 +1,6 @@
 ## Reference
 
-For a reference of all available methods and arguments in scripting, look at the [Script arguments](Script-Arguments) and [Script methods](Script-Methods) pages in the wiki, or into the `./ForgeEssentials/Scripting` directory of your server installation.
+For a reference of all available methods and arguments in scripting, look at the **[Script arguments](Script-Arguments)** and **[Script methods](Script-Methods)** pages in the wiki, or into the `./ForgeEssentials/Scripting` directory of your server installation.
 
 # Shortcut commands
 
