@@ -1,62 +1,65 @@
-# @uniqueplayers
+# Script arguments
+
+## @uniqueplayers
 Number of unique players on the server at all time
 
-# @realtime
+## @realtime
 Current real time
 
-# @worldtime
+## @worldtime
 Current MC world time
 
-# @serveruptime
+## @serveruptime
 Time since server start
 
-# @dim
+## @dim
 Player dimension
 
-# @health
+## @health
 Player health
 
-# @zd
+## @zd
 Player Z position (as floating point number)
 
-# @yd
+## @yd
 Player Y position (as floating point number)
 
-# @xd
+## @xd
 Player X position (as floating point number)
 
-# @uuid
+## @uuid
 Player UUID
 
-# @onlineplayers
+## @onlineplayers
 Number of players that are online right now
 
-# @food
+## @food
 Player food level
 
-# @realdate
+## @realdate
 Current real date
 
-# @saturation
+## @saturation
 Player (food) saturation level
 
-# @p
+## @p
 Player name
 
-# @tps
+## @tps
 Ticks per second
 
-# @totalworldtime
+## @totalworldtime
 MC time passed since map creation
 
-# @x
+## @x
 Player X position (as integer)
 
-# @y
+## @y
 Player Y position (as integer)
 
-# @z
+## @z
 Player Z position (as integer)
 
-# @player
+## @player
 Player name
+
