@@ -12,7 +12,8 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Core Features](Core-Features)
 
 ### Feature references
-* [**Multiworld**](Multiworld)
+* [Multiworld](Multiworld)
+* [Scripting](Scripting)
 
 ### Modules
 (Stuff below probably outdated)
