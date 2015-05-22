@@ -12,6 +12,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Core Features](Core-Features)
 
 ### Feature references
+* [PlayerLogger] (playerLogger)
 * [Multiworld](Multiworld)
 * [Scripting](Scripting)
   * [Script arguments](Script-Arguments)
@@ -26,7 +27,6 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Commands](Commands Module)
 * [Authentication](Authentication Module)
 * [Chat](Chat Module)
-* [PlayerLogger] (playerLogger)
 * [Questioner](Questioner Module)
 * [Snooper](Snooper Module)
 * [SignTools](Sign Tools Module)
