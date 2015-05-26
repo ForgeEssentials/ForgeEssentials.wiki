@@ -52,12 +52,12 @@ Allows you to add capabilities to players.
 Lists all chunkloaders.
 
 **_Colorize_**  
-`colorize`  
+`/colorize`  
 `fe.commands.colorize`  
 On rightclick it takes written color codes on signs and changes the text color.
 
 **_Craft_**  
-`craft`  
+`/craft`  
 `fe.commands.craft`  
 Portable crafting table in command form.
 
