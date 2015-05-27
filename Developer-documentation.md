@@ -1,11 +1,22 @@
 The information here is mainly for developers.
 
-On the beta builds page [link](http://ci.forgeessentials.com) you will find 3 additional files, javadoc, source and deobf packages. For developing with FE you will need the deobf package. This deobf package consists of the full FE core, as well as the full FE API. Simply place this jar in your /libs folder.
+For developing with FE, you can get our deobf and API jars off the MinecraftForge repository.
 
-The source contains the API source, the javadocs contain HTML-generated FE javadocs. These can be optionally added to your development workspace. If you are running 1.6.4, you will also need to get [this file](https://github.com/ForgeEssentials/ForgeEssentialsMain/raw/master/lib/minecraftforge-9.11.1.965-permsAPIonly-deobf.jar) as well.
+Add the following to your build.gradle:
+
+`repositories {
+        maven {
+            name = "forge"
+            url = "http://files.minecraftforge.net/maven"
+        }
+}`
+
+(if you don't already have this for some other mod)
+
+`dependencies {
+    compile 'com.forgeessentials:forgeessentials:1.4.0-SNAPSHOT`
+}`
 
 Use com.forgeessentials.api.APIRegistry as the main entry point to FE functions.
 
-To register permissions (1.6.4, 1.3.0.1 and below only), you will need to have a method, annotated with the @PermRegister annotation, and taking com.forgeessentials.api.permissions.IPermRegisterEvent as the only argument. To do the actual registration, call event.registerPermissionLevel. You can see how this is done in the actual FE code.
-
-If you're using 1.3.0.2 simply call methods in APIRegistry.permReg.
+If you're using 1.3.0.2 or the 1.7.10 versions please use net.minecraftforge.permissions.PermissionsManager.registerPermission. More information can be found in the javadocs you can view when developing with FE in your IDE.
