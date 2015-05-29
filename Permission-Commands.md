@@ -102,6 +102,8 @@ would become
 	set permission property
 /p user <USER> prefix|suffix
 	show user prefix/suffix 
+/p user <USER> prefix|suffix clear
+	clear user prefix/suffix 
 /p user <USER> prefix|suffix <FIX>
 	change user prefix/suffix 
 /p user <USER> spawn here|clear|bed
@@ -133,6 +135,8 @@ would become
 	set permission property
 /p group <GROUP> prefix|suffix
 	show group prefix/suffix 
+/p user <USER> prefix|suffix clear
+	clear group prefix/suffix 
 /p group <GROUP> prefix|suffix <FIX>
 	change group prefix/suffix 
 /p group <GROUP> spawn here|clear|bed
