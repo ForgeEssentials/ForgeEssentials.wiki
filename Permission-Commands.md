@@ -16,6 +16,7 @@ would become
       * `<ZONE> <PERMISSION>` modify zone-specific user permissions
     * `value <ZONE> <PERMISSION> <VALUE>` set permission property
     * `prefix|suffix` show user prefix/suffix
+      * `clear` clear user prefix/suffix
       * `<FIX>` change user prefix/suffix
     * `spawn here|clear|bed` change user spawn
     * `perms` list user-specific permissions
@@ -35,6 +36,7 @@ would become
       * `<ZONE> <PERMISSION>` modify zone-specific group permissions
     * `value <ZONE> <PERMISSION> <VALUE>` set permission property
     * `prefix|suffix` show group prefix/suffix
+      * `clear` clear group prefix/suffix
       * `<FIX>` change group prefix/suffix
     * `spawn here|clear|bed` change user spawn
     * `perms` list group-specific permissions
