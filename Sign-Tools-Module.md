@@ -1,4 +1,4 @@
-How to use command signs
+# How to use command signs
 
 The first line of a command sign must always be [command].
 
@@ -9,3 +9,9 @@ Example sign, which runs the /help command for the user:
 `[command]`
 
 `help`
+
+# Permissions
+
+Permission                                             |Description
+-------------------------------------------------------|---
+`fe.signs.colourize` |  Players with this permission are allowed to use colour codes in signs.
