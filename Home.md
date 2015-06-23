@@ -12,6 +12,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Core Features](Core-Features)
 
 ### Feature references
+* [Client mod](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/FE-Client-mod)
 * [PlayerLogger] (playerLogger)
 * [Multiworld](Multiworld)
 * [Scripting](Scripting)
