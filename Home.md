@@ -1,5 +1,7 @@
 The wiki is being rewritten, some information may be wrong or missing.
 
+### [Getting started with FE](Getting_started)
+
 ### Tutorials / Guides / Examples
 * __[Permissions tutorial](Permissions-tutorial)__
   * [**Detailed explanation of the permission system**](Permissions-System-and-Zones)
