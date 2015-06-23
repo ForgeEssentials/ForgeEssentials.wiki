@@ -1,4 +1,4 @@
-**_Last updated for forgeessentials-1.7.10-1.4-beta**  
+**Last updated for forgeessentials-1.7.10-1.4-beta**  
 
 * [Configuration](#config)
 * [Usage](#use)
