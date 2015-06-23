@@ -1,6 +1,6 @@
 The wiki is being rewritten, some information may be wrong or missing.
 
-### [Getting started with FE](Getting_started)
+### [Getting started with FE](Getting-started)
 
 ### Tutorials / Guides / Examples
 * __[Permissions tutorial](Permissions-tutorial)__
