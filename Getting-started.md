@@ -8,7 +8,7 @@ If your server crashes after adding FE, please make sure you use the latest vers
 
 ## Client mod
 
-The ForgeEssentials client mod is an *optional* mod that can be added to the client to provide additional features. This is especially useful for server admins, because one of these features allows you to see selections in the world. See the [ForgeEssentials client mod page](ForgeEssentials-client) for more information.
+The ForgeEssentials client mod is an *optional* mod that can be added to the client to provide additional features. This is especially useful for server admins, because one of these features allows you to see selections in the world. See the [ForgeEssentials client mod page](FE-Client-mod) for more information.
 
 # 2) Basic configuration
 
