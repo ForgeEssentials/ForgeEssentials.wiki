@@ -40,3 +40,4 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Minecraft Forums Post](http://www.minecraftforum.net/topic/1661157-)
 * [Latest beta builds] (http://ci.forgeessentials.com/job/FE/) **WARNING! MAY NOT BE STABLE!**
 * [About performance improvements](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Tips-on-performance-improvements)
+* [Developer documentation](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Developer-documentation)
