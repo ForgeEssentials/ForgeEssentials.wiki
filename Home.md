@@ -17,6 +17,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Scripting](Scripting)
   * [Script arguments](Script-Arguments)
   * [Script methods](Script-Methods)
+* [SignTools](Sign Tools Module)
 
 ### Modules
 (Stuff below probably outdated)
@@ -29,7 +30,6 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Authentication](Authentication Module)
 * [Chat](Chat Module)
 * [Snooper](Snooper Module)
-* [SignTools](Sign Tools Module)
 * [Ticket](Ticket Module)
 * [Vote](Voting Module)
 
