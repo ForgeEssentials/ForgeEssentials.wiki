@@ -3,7 +3,7 @@
 **MODLIST**  
 When FE starts it writes out all the mods loaded to `./ForgeEssentials/modlist.txt`
 
-**COMMANDS**
+**COMMANDS (not available when WorldEdit is installed - please use the WorldEdit selection engine)**
 
 **_Wand_**  
 `//fewand [(rebind/unbind)]`  
