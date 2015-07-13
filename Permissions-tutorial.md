@@ -13,6 +13,7 @@ Use the following commands to setup a members group and deny access to nearly al
 
 /p group _GUESTS_ prefix set &f[&2GUEST&f]
 /p group _GUESTS_ deny *
+/p group _GUESTS_ allow fe.protection.inventory.* fe.protection.exist.*
 /p group _GUESTS_ allow fe.protection.interact.tile.button.* fe.protection.interact.tile.doorWood.* fe.protection.interact.tile.lever.* fe.protection.interact.tile.trapdoor.*
 
 /p user MyTestUser group set members
