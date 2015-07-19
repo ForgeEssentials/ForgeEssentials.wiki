@@ -7,16 +7,38 @@
 - [PermissionList_Items.txt](PermissionList_Items.txt)
 
 ````
-#// ---------- PERMISSIONS LIST ------------ \\#
-#// ---------------- 2015-5-25 ------------- \\#
-#// ----------- Total amount: 1350 --------- \\#
+#// ------------ PERMISSIONS LIST ---------- \\#
+#// --------------- 19.07 06:02 ------------ \\#
+#// ----------- Total amount: 1365 --------- \\#
 #// ---------------------------------------- \\#
-cmd.forge                                                          # (OP only: true) 
-cmd.god                                                            # (OP only: true) 
-cmd.help                                                           # (OP only: true) 
-cmd.paidcommand                                                    # (OP only: true) 
-cmd.reply                                                          # (OP only: true) 
-cmd.sellcommand                                                    # (OP only: true) 
+command.achievement                                                # (OP only: true) 
+command.clear                                                      # (OP only: true) 
+command.debug                                                      # (OP only: true) 
+command.defaultgamemode                                            # (OP only: true) 
+command.difficulty                                                 # (OP only: true) 
+command.effect                                                     # (OP only: true) 
+command.forge                                                      # (OP only: true) 
+command.gamerule                                                   # (OP only: true) 
+command.give                                                       # (OP only: true) 
+command.god                                                        # (default: true) 
+command.help                                                       # (default: true) 
+command.me                                                         # (default: true) 
+command.playsound                                                  # (OP only: true) 
+command.publish                                                    # (OP only: true) 
+command.say                                                        # (OP only: true) 
+command.scoreboard                                                 # (OP only: true) 
+command.seed                                                       # (OP only: true) 
+command.setblock                                                   # (OP only: true) 
+command.setworldspawn                                              # (OP only: true) 
+command.spawnpoint                                                 # (OP only: true) 
+command.spreadplayers                                              # (OP only: true) 
+command.summon                                                     # (OP only: true) 
+command.tell                                                       # (default: true) 
+command.tellraw                                                    # (OP only: true) 
+command.testfor                                                    # (OP only: true) 
+command.testforblock                                               # (OP only: true) 
+command.toggledownfall                                             # (OP only: true) 
+command.xp                                                         # (OP only: true) 
 fe.afterlife                                                       # Permissions for afterlife configuration
 fe.afterlife.deathchest                                            # (default: true) Allow creation of deathchests
 fe.afterlife.deathchest.bypass                                     # (OP only: true) Bypass grave protection
@@ -26,70 +48,90 @@ fe.afterlife.deathchest.xp                                         # (default: 0
 fe.afterlife.debuffs                                               # Potion effects to apply on respawn (comma separated list of id:duration:amplifier)
 fe.afterlife.food                                                  # Respawn food
 fe.afterlife.hp                                                    # Respawn HP
-fe.backup                                                          # (OP only: true) 
-fe.backup.msg                                                      # (default: true) 
+fe.backup.notify                                                   # (OP only: true) Backup notification permission
+fe.chat                                                            # Chat permissions
+fe.chat.chat                                                       # (default: true) Allow players to use the public chat
+fe.chat.irc                                                        # (default: true) 
+fe.chat.ircbot                                                     # (OP only: true) 
+fe.chat.ircpm                                                      # (default: true) 
+fe.chat.mail                                                       # (default: true) 
+fe.chat.mute                                                       # (OP only: true) 
 fe.chat.nickname                                                   # (default: true) 
+fe.chat.nickname.others                                            # (OP only: true) 
+fe.chat.playerformat                                               # (default: ) Text to show in front of the player name in chat messages
 fe.chat.pm                                                         # (default: true) 
+fe.chat.range                                                      # (default: ) Send chat messages only to players in this range of the sender
+fe.chat.reply                                                      # (default: true) 
+fe.chat.textformat                                                 # (default: ) Textformat colors. USE ONLY THE COLOR CHARACTERS AND NO &
 fe.chat.timedmessage                                               # (OP only: true) 
+fe.chat.usecolor                                                   # (default: true) Allow players to use the public chat
 fe.commands                                                        # Permission nodes for FE commands module
-fe.commands.*                                                      # (OP only: true) 
 fe.commands.admin                                                  # (OP only: true) 
-fe.commands.afk                                                    # (default: true) /afk Mark yourself as away.
-fe.commands.afk.notice                                             # (default: true) 
-fe.commands.bind                                                   # (OP only: true) /bind <left|right|clear> <command[args]> Bind a command to an object.
-fe.commands.bubble                                                 # (OP only: true) /bubble [on|off]
-fe.commands.burn                                                   # (OP only: true) /burn <player> Set a player on fire.
+fe.commands.afk                                                    # (default: true) 
+fe.commands.afk.announce                                           # (default: true) 
+fe.commands.afk.autokick                                           # (default: false) Automatically kick a player, when he is AFK
+fe.commands.afk.autotime                                           # (default: 480) Auto afk time in seconds. Set to 0 to disable.
+fe.commands.afk.warmup                                             # (default: 10) Time a player needs to wait before he can go afk with /afk
+fe.commands.bind                                                   # (OP only: true) 
+fe.commands.biome                                                  # (OP only: true) 
+fe.commands.bubble                                                 # (OP only: true) 
+fe.commands.burn                                                   # (OP only: true) 
 fe.commands.burn.others                                            # (OP only: true) 
-fe.commands.capabilities                                           # (OP only: true) /capabilities [player] [capability] [value|default] Allows you to modify player capabilities.
+fe.commands.capabilities                                           # (OP only: true) 
 fe.commands.capabilities.others                                    # (OP only: true) 
-fe.commands.craft                                                  # (OP only: true) /craft Open a crafting window.
-fe.commands.doas                                                   # (OP only: true) /doas <player> <command> Run a command as another player.
+fe.commands.craft                                                  # (OP only: true) 
+fe.commands.dechant                                                # (OP only: true) 
+fe.commands.doas                                                   # (OP only: true) 
 fe.commands.doas.console                                           # (OP only: true) 
-fe.commands.drop                                                   # (OP only: true) /drop <X> <Y> <Z> <ItemID> <Meta> <Qty>
-fe.commands.enchant                                                # (OP only: true) /enchant [enchantment name] [lvl] Enchants the item you are currently holding.
-fe.commands.enderchest                                             # (OP only: true) /enderchest Opens your enderchest.
-fe.commands.febutcher                                              # (OP only: true) /butcher [radius|-1|world] [type] [x, y, z] Kills the type of mobs within the specified radius around the specified point in the specified world.
-fe.commands.findblock                                              # (OP only: true) /fb <block> [max distance] [amount of blocks] [speed] Finds a block.
-fe.commands.gamemode                                               # (OP only: true) /gamemode [gamemode] <player(s)> Change a player's gamemode.
+fe.commands.drop                                                   # (OP only: true) 
+fe.commands.enchant                                                # (OP only: true) 
+fe.commands.enderchest                                             # (OP only: true) 
+fe.commands.febutcher                                              # (OP only: true) 
+fe.commands.findblock                                              # (OP only: true) 
+fe.commands.fly                                                    # (OP only: true) 
+fe.commands.gamemode                                               # (OP only: true) 
 fe.commands.gamemode.others                                        # (OP only: true) 
-fe.commands.getcommandbook                                         # (default: true) /getcommandbook Get a command book listing all commands.
-fe.commands.heal                                                   # (OP only: true) /heal <player> Heal a player.
+fe.commands.getcommandbook                                         # (default: true) 
+fe.commands.heal                                                   # (OP only: true) 
 fe.commands.heal.others                                            # (OP only: true) 
-fe.commands.invsee                                                 # (OP only: true) /invsee See a player's inventory.
-fe.commands.jump                                                   # (OP only: true) /jump Teleport to the location you are looking at.
-fe.commands.kill                                                   # (OP only: true) /kill <player> Commit suicide or kill other players (with special permission).
+fe.commands.help                                                   # (default: true) 
+fe.commands.invsee                                                 # (OP only: true) 
+fe.commands.kill                                                   # (OP only: true) 
 fe.commands.kill.others                                            # (OP only: true) 
-fe.commands.kit                                                    # (default: true) /kit [name] OR [name] [set|del] <cooldown> Allows you to receive free kits which are pre-defined by the server owner.
+fe.commands.kit                                                    # (default: true) 
 fe.commands.kit.bypasscooldown                                     # (OP only: true) 
-fe.commands.locate                                                 # (OP only: true) /locate <player> Locates a player.
-fe.commands.modlist                                                # (default: true) /modlist Get a list of all mods running on this server.
-fe.commands.motd                                                   # (default: true) /motd [reload|<message>] Get or set the server message of the day.
-fe.commands.motd.edit                                              # (OP only: true) 
-fe.commands.noclip                                                 # (OP only: true) /noclip [true/false]
-fe.commands.ping                                                   # (default: true) /ping Ping the server.
-fe.commands.potion                                                 # (OP only: true) /potion <player> <effect> <duration> [ampl] Give the specified player a potion effect.
+fe.commands.locate                                                 # (OP only: true) 
+fe.commands.modlist                                                # (default: true) 
+fe.commands.noclip                                                 # (OP only: true) 
+fe.commands.ping                                                   # (default: true) 
+fe.commands.potion                                                 # (OP only: true) 
 fe.commands.potion.others                                          # (OP only: true) 
-fe.commands.pulse                                                  # (default: true) /pulse <X> <Y> <Z> [Pulse Length]
-fe.commands.push                                                   # (default: true) /push <X> <Y> <Z>
-fe.commands.remove                                                 # (OP only: true) /remove <radius> <x, y, z> Removes all items within a specified radius from the given coordinates.
-fe.commands.rename                                                 # (OP only: true) /rename <new name> Renames the item you are currently holding.
-fe.commands.repair                                                 # (OP only: true) /repair <player> Repairs the item the player is holding.
+fe.commands.pregen                                                 # (OP only: true) 
+fe.commands.push                                                   # (default: true) 
+fe.commands.remove                                                 # (OP only: true) 
+fe.commands.rename                                                 # (OP only: true) 
+fe.commands.repair                                                 # (OP only: true) 
 fe.commands.repair.others                                          # (OP only: true) 
-fe.commands.rules                                                  # (default: true) /rules [#|add|remove|move|change|help] Gets or sets the rules of the server.
+fe.commands.rules                                                  # (default: true) 
 fe.commands.rules.edit                                             # (OP only: true) 
-fe.commands.serversettings                                         # (OP only: true) /serversettings [option] [value] View or change server settings (in server.properties).
-fe.commands.smite                                                  # (OP only: true) /smite <player> Smite someone.
-fe.commands.speed                                                  # (OP only: true) /speed <speed> Set or change the player's speed.
-fe.commands.time                                                   # (OP only: true) /time [dimID, none for all] <freeze|lock|set|add> <time (number)|day|night> Manipulate time.
+fe.commands.seen                                                   # (default: true) 
+fe.commands.serversettings                                         # (OP only: true) 
+fe.commands.smite                                                  # (OP only: true) 
+fe.commands.speed                                                  # (OP only: true) 
+fe.commands.tempban                                                # (OP only: true) 
+fe.commands.time                                                   # (OP only: true) 
 fe.commands.uuid                                                   # (OP only: true) 
-fe.commands.virtualchest                                           # (OP only: true) /vchest Open a virtual chest
-fe.commands.weather                                                # (OP only: true) /weather <rain|storm|default> [on|off] Allows for permanent manipulation of the weather.
+fe.commands.virtualchest                                           # (OP only: true) 
+fe.commands.weather                                                # (OP only: true) 
 fe.core.info                                                       # (OP only: true) 
 fe.core.memUsageMsg                                                # (OP only: true) 
 fe.core.pos.wand                                                   # (default: true) 
+fe.core.versioninfo                                                # (OP only: true) Shows notification to the player if FE version is outdated
 fe.economy.command.calcpricelist                                   # (OP only: true) 
+fe.economy.command.paidcommand                                     # (default: false) 
 fe.economy.command.pay                                             # (default: true) 
 fe.economy.command.sell                                            # (default: true) 
+fe.economy.command.soldcommand                                     # (default: false) 
 fe.economy.command.trade                                           # (default: true) 
 fe.economy.command.wallet                                          # (default: true) 
 fe.economy.currency                                                # (default: coins) Name of currency (plural)
@@ -145,9 +187,9 @@ fe.internal.suffix                                                 # Suffix prop
 fe.internal.zone.entry                                             # Zone entry message
 fe.internal.zone.exit                                              # Zone exit message
 fe.multiworld                                                      # (OP only: true) 
-fe.multiworld.create                                               # (OP only: true) 
 fe.multiworld.delete                                               # (OP only: true) 
 fe.multiworld.list                                                 # (default: true) 
+fe.multiworld.manage                                               # (OP only: true) 
 fe.multiworld.teleport                                             # (OP only: true) 
 fe.perftools.chunkloaderlist                                       # (OP only: true) 
 fe.perftools.perfstats                                             # (OP only: true) 
@@ -166,7 +208,7 @@ fe.perm.list.zones                                                 # (OP only: t
 fe.perm.promote                                                    # (OP only: true) 
 fe.perm.reload                                                     # (OP only: true) Allow reloading changed permission files
 fe.perm.save                                                       # (OP only: true) Allow force-saving permission files
-fe.perm.setspawn                                                   # (OP only: true) Command: /setspawn (here|x y z) | (bed enable|disable)
+fe.perm.setspawn                                                   # (OP only: true) 
 fe.perm.test                                                       # (default: true) Allow testing permission nodes
 fe.perm.user                                                       # (OP only: true) Allow basic access to users (displays infos)
 fe.perm.user.fix                                                   # (OP only: true) Allow setting user prefix / suffix
@@ -177,7 +219,8 @@ fe.perm.zone.*                                                     # (OP only: t
 fe.perm.zone.info                                                  # (default: true) 
 fe.perm.zone.list                                                  # (default: true) 
 fe.pl                                                              # (OP only: true) Player logger permisssions
-fe.pl.rollback                                                     # (OP only: true) 
+fe.pl.cmd.pl                                                       # (OP only: true) 
+fe.pl.cmd.rollback                                                 # (OP only: true) 
 fe.pl.wand                                                         # (OP only: true) Allow usage of player loggger wand (clock)
 fe.protection.cmd.itemperm                                         # (default: true) 
 fe.protection.cmd.protectdebug                                     # (default: true) 
@@ -343,6 +386,7 @@ fe.protection.mobspawn.natural.type.tamed                          # (default: t
 fe.protection.mobspawn.natural.type.unknown                        # (default: true) 
 fe.protection.mobspawn.natural.type.villager                       # (default: true) 
 fe.protection.pvp                                                  # (default: true) If denied for at least one of two fighting players, PvP will be disabled
+fe.protection.sleep                                                # (default: true) Allow players to sleep in beds
 fe.protection.zone                                                 # Worldborder permissions
 fe.protection.zone.command                                         # Execute this command if a player enters the area
 fe.protection.zone.command.interval                                # (default: 0) Time interval in milliseconds for executing command. Zero = once only.
@@ -352,49 +396,54 @@ fe.protection.zone.knockback                                       # (default: f
 fe.protection.zone.potion                                          # Apply potion effects to players who enter this area. Comma separated list of "ID:duration:amplifier" pairs. See http://www.minecraftwiki.net/wiki/Potion_effects#Parameters
 fe.protection.zone.potion.interval                                 # (default: 2000) Time interval in milliseconds for applying potion-effects. Zero = once only.
 fe.questioner                                                      # (default: true) 
+fe.reimm.compat                                                    # Rei's minimap permissions
 fe.reimm.compat.cavemap                                            # (default: true) 
-fe.reimm.compat.radarAnimal                                        # (default: true) 
-fe.reimm.compat.radarMod                                           # (default: true) 
-fe.reimm.compat.radarOther                                         # (default: true) 
-fe.reimm.compat.radarPlayer                                        # (default: true) 
-fe.reimm.compat.radarSlime                                         # (default: true) 
+fe.reimm.compat.radar.animal                                       # (default: true) 
+fe.reimm.compat.radar.mod                                          # (default: true) 
+fe.reimm.compat.radar.other                                        # (default: true) 
+fe.reimm.compat.radar.player                                       # (default: true) 
+fe.reimm.compat.radar.slime                                        # (default: true) 
 fe.remote                                                          # (OP only: true) Allows login to remote module
+fe.remote.chat.push                                                # (default: true) Allows requesting chat push messages
+fe.remote.chat.send                                                # (default: true) Allows to send chat messages
+fe.remote.command                                                  # (OP only: true) Allows to run commands remotely
 fe.remote.control                                                  # (OP only: true) Allows to start / stop remote server and control users (regen passkeys, kick, block)
-fe.remote.permission.set                                           # (OP only: true) Allows to change permissions through remote
-fe.remote.push.chat                                                # (default: true) Allows requesting chat push-messages
+fe.remote.permission.set                                           # (OP only: true) Allows to change permissions
 fe.remote.query.player                                             # (OP only: true) Allows querying player data
 fe.script.timedtask                                                # (OP only: true) 
+fe.settings                                                        # (OP only: true) 
 fe.signs.colourize                                                 # (default: true) 
-fe.teleport.back                                                   # (default: true) Command: /back: Teleport you to your last death or teleport location.
+fe.teleport.back                                                   # (default: true) 
 fe.teleport.back.ondeath                                           # (default: true) Allow returning to the last death location with back-command
 fe.teleport.back.ontp                                              # (default: true) Allow returning to the last location before teleport with back-command
-fe.teleport.bed                                                    # (default: true) Command: /bed [player] Teleport you or another player to the bed last used.
+fe.teleport.bed                                                    # (default: true) 
 fe.teleport.bed.others                                             # (OP only: true) Allow teleporting to other player's bed location
 fe.teleport.cooldown                                               # (OP only: 0) Allow bypassing teleport cooldown
-fe.teleport.from                                                   # (default: true) Allow bypassing teleport cooldown
-fe.teleport.home                                                   # (default: true) Command: null
+fe.teleport.from                                                   # (default: true) Allow being teleported from a certain location / dimension
+fe.teleport.home                                                   # (default: true) Allow usage of /home
 fe.teleport.home.other                                             # (OP only: true) Allow setting other players home location
 fe.teleport.home.set                                               # (default: true) Allow setting of home location
-fe.teleport.personalwarp                                           # (OP only: true) Command: /pwarp <name> [set|delete]: Set, delete or teleport to a personal warp.
+fe.teleport.jump                                                   # (OP only: true) 
+fe.teleport.personalwarp                                           # (OP only: true) 
 fe.teleport.personalwarp.delete                                    # (OP only: true) Allow deleting personal warps
 fe.teleport.personalwarp.max                                       # (OP only: false) Maximal personal warp count
 fe.teleport.personalwarp.set                                       # (OP only: true) Allow setting personal warps
-fe.teleport.portal                                                 # (OP only: true) Command: /portal delete|create|recreate|list [name] [x y z] [dim]
-fe.teleport.spawn                                                  # (default: true) Command: /spawn <player> Teleport a player to their spawn point.
+fe.teleport.portal                                                 # (OP only: true) 
+fe.teleport.spawn                                                  # (default: true) 
 fe.teleport.spawn.others                                           # (OP only: true) Allow setting other player's spawn
-fe.teleport.to                                                     # (default: true) Allow bypassing teleport warmup
-fe.teleport.top                                                    # (default: true) Command: /top <player> Teleport you or another player to the top of the world.
+fe.teleport.to                                                     # (default: true) Allow being teleported to a certain location / dimension
+fe.teleport.top                                                    # (default: true) 
 fe.teleport.top.others                                             # (OP only: true) 
-fe.teleport.tp                                                     # (OP only: true) Command: /tp [player] <player|<x> <y> <z>> Teleport to a location.
-fe.teleport.tpa                                                    # (default: true) Command: /tpa [player] <player|<x> <y> <z>|accept|decline> Request to teleport yourself or another player.
+fe.teleport.tp                                                     # (OP only: true) 
+fe.teleport.tpa                                                    # (default: true) 
 fe.teleport.tpa.here                                               # (default: true) Allow teleporting other players to your own location (inversed TPA)
 fe.teleport.tpa.loc                                                # (OP only: true) Allow teleporting other players to any location
 fe.teleport.tpa.sendrequest                                        # (default: true) Allow sending teleport-to requests
 fe.teleport.tpa.timeout                                            # (default: 20) Amount of sec a user has to accept a TPA request
 fe.teleport.tpahere.sendrequest                                    # (default: true) Allow sending teleport-here requests
-fe.teleport.tppos                                                  # (default: true) Command: /tppos <x y z> Teleport to a position.
+fe.teleport.tppos                                                  # (default: true) 
 fe.teleport.warmup                                                 # (OP only: 0) Allow bypassing teleport warmup
-fe.teleport.warp                                                   # (OP only: true) Command: /warp <name> [set|delete]: Set, delete or teleport to a warp point.
+fe.teleport.warp                                                   # (OP only: true) 
 fe.teleport.warp.admin                                             # (OP only: true) 
 fe.teleport.warp.delete                                            # (OP only: true) Allow deleting warps
 fe.teleport.warp.max                                               # (OP only: false) Maximal warp count
@@ -404,40 +453,9 @@ fe.tickets.command                                                 # (default: t
 fe.tickets.new                                                     # (default: true) 
 fe.tickets.tp                                                      # (default: true) 
 fe.tickets.view                                                    # (default: true) 
+fe.worldborder                                                     # Worldborder permissions
 fe.worldborder.admin                                               # (OP only: true) 
-fe.worldborder.filler                                              # (OP only: true) 
-mc.achievement                                                     # (OP only: true) 
-mc.clear                                                           # (OP only: true) 
-mc.debug                                                           # (OP only: true) 
-mc.defaultgamemode                                                 # (OP only: true) 
-mc.difficulty                                                      # (OP only: true) 
-mc.effect                                                          # (OP only: true) 
-mc.enchant                                                         # (OP only: true) 
-mc.gamemode                                                        # (OP only: true) 
-mc.gamerule                                                        # (OP only: true) 
-mc.give                                                            # (OP only: true) 
 mc.help                                                            # (default: true) Help command
-mc.kill                                                            # (default: true) 
-mc.me                                                              # (default: true) 
-mc.playsound                                                       # (OP only: true) 
-mc.publish                                                         # (OP only: true) 
-mc.say                                                             # (OP only: true) 
-mc.scoreboard                                                      # (OP only: true) 
-mc.seed                                                            # (OP only: true) 
-mc.setblock                                                        # (OP only: true) 
-mc.setworldspawn                                                   # (OP only: true) 
-mc.spawnpoint                                                      # (OP only: true) 
-mc.spreadplayers                                                   # (OP only: true) 
-mc.summon                                                          # (OP only: true) 
-mc.tell                                                            # (default: true) 
-mc.tellraw                                                         # (OP only: true) 
-mc.testfor                                                         # (OP only: true) 
-mc.testforblock                                                    # (OP only: true) 
-mc.time                                                            # (OP only: true) 
-mc.toggledownfall                                                  # (OP only: true) 
-mc.tp                                                              # (OP only: true) 
-mc.weather                                                         # (OP only: true) 
-mc.xp                                                              # (OP only: true) 
 worldedit.analysis.count                                           # (OP only: true) 
 worldedit.analysis.distr                                           # (OP only: true) 
 worldedit.biome.info                                               # (OP only: true) 
