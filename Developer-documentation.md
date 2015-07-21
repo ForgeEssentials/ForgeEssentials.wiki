@@ -21,7 +21,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compile 'com.forgeessentials:forgeessentials:1.4.0-SNAPSHOT`
+    compile 'com.forgeessentials:forgeessentials:1.4-SNAPSHOT`
 }
 ```
 
