@@ -70,7 +70,7 @@ We should also provide some modifiers / functions to allow modification of argum
 * `?/<cmd>`
     * Run a minecraft command and continue execution, even if it fails
 * `$/<cmd>`
-    * Run a minecraft command **as server** and stop execution, if it fails
+    * Run a minecraft command **as server (= all permissions granted)** and stop execution, if it fails
 * `permcheck <perm> [message]`
     * Checks a permission and fails execution with a message if the player does not have the permission
 * `permchecksilent <perm>`
