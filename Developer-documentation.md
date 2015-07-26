@@ -4,9 +4,9 @@ The information here is mainly for developers.
 
 ## Setting up the API
 
-For developing with FE, you can get our deobf and API jars off the MinecraftForge repository.
+For developing with FE, you can get our development builds from [MinecraftForge repository](http://files.minecraftforge.net/maven/com/forgeessentials/forgeessentials).
 
-Add the following to your build.gradle:
+Add / append the following options to your build.gradle:
 
 ```gradle
 repositories {
@@ -23,13 +23,9 @@ repositories {
 		url = "http://repo.spongepowered.org/maven/"
 	}
 }
-```
 
-(if you don't already have these for some other mod)
-
-```gradle
 dependencies {
-    compile 'com.forgeessentials:forgeessentials:1.4.1-SNAPSHOT`
+    compile 'com.forgeessentials:forgeessentials:1.4.1-SNAPSHOT:dev`
 }
 ```
 
