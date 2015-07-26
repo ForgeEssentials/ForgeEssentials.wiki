@@ -25,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    compile 'com.forgeessentials:forgeessentials:1.4.1-SNAPSHOT:dev`
+    compile "com.forgeessentials:forgeessentials:1.4.1-SNAPSHOT:dev"
 }
 ```
 
