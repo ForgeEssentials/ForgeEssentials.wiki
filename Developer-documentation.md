@@ -14,14 +14,22 @@ repositories {
             name = "forge"
             url = "http://files.minecraftforge.net/maven"
         }
+        maven {
+		name = "sk89q"
+		url = "http://maven.sk89q.com/repo/"
+	}
+	maven {
+		name = "sponge"
+		url = "http://repo.spongepowered.org/maven/"
+	}
 }
 ```
 
-(if you don't already have this for some other mod)
+(if you don't already have these for some other mod)
 
 ```gradle
 dependencies {
-    compile 'com.forgeessentials:forgeessentials:1.4-SNAPSHOT`
+    compile 'com.forgeessentials:forgeessentials:1.4.1-SNAPSHOT`
 }
 ```
 
