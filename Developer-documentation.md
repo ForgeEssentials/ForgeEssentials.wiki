@@ -4,9 +4,7 @@ The information here is mainly for developers.
 
 ## Setting up the API
 
-For developing with FE, you can get our development builds from [MinecraftForge repository](http://files.minecraftforge.net/maven/com/forgeessentials/forgeessentials).
-
-Add / append the following options to your build.gradle:
+Development builds of FE are on the [MinecraftForge repository](http://files.minecraftforge.net/maven/com/forgeessentials/forgeessentials). To use them during development, add / append the following options to your build.gradle:
 
 ```gradle
 repositories {
@@ -28,6 +26,8 @@ dependencies {
     compile "com.forgeessentials:forgeessentials:1.4.1-SNAPSHOT:dev"
 }
 ```
+
+To allow all features of FE to work correctly, you will also need to add `--tweakClass com.forgeessentials.core.preloader.FELaunchHandler` to the launch arugments.
 
 ## Using the API
 
