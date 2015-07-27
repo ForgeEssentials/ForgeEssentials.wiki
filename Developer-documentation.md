@@ -23,7 +23,7 @@ repositories {
 }
 
 dependencies {
-    compile "com.forgeessentials:forgeessentials:1.4.1-SNAPSHOT:dev"
+	compile group: "com.forgeessentials", name: "forgeessentials", version: "1.4.1-SNAPSHOT", classifier: "dev", changing: true
 }
 ```
 
