@@ -15,6 +15,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 ### Feature references
 * [Client mod](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/FE-Client-mod)
+* [Economy](Economy Module)
 * [PlayerLogger] (playerLogger)
 * [Multiworld](Multiworld)
 * [Scripting](Scripting)
@@ -26,7 +27,6 @@ The wiki is being rewritten, some information may be wrong or missing.
 ### Modules
 (Stuff below probably outdated)
 * [After-Life](Afterlife Module)
-* [Economy](Economy Module)
 * [Teleport](Teleport Module)
 * [World-Border](World-Border Module)
 * [Backup](Backup Module)
