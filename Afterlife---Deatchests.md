@@ -5,6 +5,7 @@ This module adds spawns graves in the world (in the form of a player skull) when
 For simple global configuration, edit the following settings in [Settings.cfg](Settings.cfg)
 - `respawn_hp`
 - `respawn_food`
+- `respawn_debuffs`
 - `grave_enable`
 - `grave_safetime`  
   This time after a player died, no other player can access his grave
