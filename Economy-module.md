@@ -49,5 +49,5 @@ Intended for use in a command blocks. Takes one or more items from a player and 
   Adds 1 diamond for 100 currency
 - `/sellcommand @p minecraft:coal /give @p diamond 1`  
   Adds 1 diamond for a stack of coal
-- `/sellcommand @p minecraft:cobblestone 64 0 wallet @p add 1`  
+- `/sellcommand @p minecraft:cobblestone 64 0 /wallet @p add 1`  
   Adds 1 currency for 64 cobblestone
