@@ -15,6 +15,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 ### Feature references
 * [Client mod](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/FE-Client-mod)
+* [Afterlife / Deathchests](Afterlife-\--Deathchests)
 * [Economy](Economy Module)
 * [PlayerLogger] (playerLogger)
 * [Multiworld](Multiworld)
@@ -26,7 +27,6 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 ### Modules
 (Stuff below probably outdated)
-* [After-Life](Afterlife Module)
 * [Teleport](Teleport Module)
 * [World-Border](World-Border Module)
 * [Backup](Backup Module)
