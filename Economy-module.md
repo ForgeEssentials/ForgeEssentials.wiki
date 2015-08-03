@@ -2,7 +2,7 @@
 The economy module provides the server with virtual currency, that can be used for many different transactions. Each player gets their own personal wallet which is stored on the server. This money can then be used to buy from shops, trade with other players or pay for usage of some commands.
 
 # Configuration
-To change the name of the currency (default is `coins`), go into `Settings.cfg` and change the `currency_name` and `currency_name_singular` settings.
+To change the name of the currency (default is `coins`), go into [Settings.cfg](Settings.cfg) and change the `currency_name` and `currency_name_singular` settings.
 
 Other economy settings you can configure globally:
 - `start_budget` is the amount of moneys new players start with
