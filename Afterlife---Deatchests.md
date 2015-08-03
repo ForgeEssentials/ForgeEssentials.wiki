@@ -3,14 +3,14 @@ This module adds spawns graves in the world (in the form of a player skull) when
 
 # Configuration
 For simple global configuration, edit the following settings in [Settings.cfg](Settings.cfg)
-- respawn_hp
-- respawn_food
-- grave_enable
-- grave_safetime  
+- `respawn_hp`
+- `respawn_food`
+- `grave_enable`
+- `grave_safetime`  
   This time after a player died, no other player can access his grave
-- grave_recoverable_xp
+- `grave_recoverable_xp`
   Factor of XP recoverable from the grave (default 0.25)
-- grave_fence
+- `grave_fence`
   Put the skull on a fence post
 
 # WIKI BELOW OUTDATED
