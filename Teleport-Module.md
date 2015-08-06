@@ -2,43 +2,58 @@
 
 # Commands
 
-## Back
+### ``/back``
+Teleports you back to where you came from
 
-``/back`` Teleports you back to where you came from.  
-Permission node is ``fe.teleport.back``.  
+It is possible to limit what players can teleport back from with ``fe.teleport.back.ondeath``<sup>†</sup> and ``fe.teleport.back.ontp``.
 
-It is possible to limit what players can teleport back from with ``fe.teleport.back.ondeath`` and ``fe.teleport.back.ontp``.
+<sub><sup>†</sup> - Note: known bug, this permission is ignored</sub>
 
-## Bed
+### ``/bed``
 
-``/bed`` to teleport to the bed you slept in latest.  
-Permission node is ``fe.teleport.bed``.  
-``/bed <player>`` to teleport to someone elses bed.  
-Permission node is ``fe.teleport.bed.others``.
+* ``/bed``  
+Teleport to the bed you slept in latest
+* ``/bed <player>``  
+Teleport ``<player>`` to their bed
 
-## Home
-
-Command `/home` with permission [`fe.teleport.home`]:  
-Teleport to your home location.
-
-Command `/home set` with permission [`fe.teleport.home.set`]:  
+### ``/home``
+* ``/home``  
+Teleport to your home location
+* ``/home set``  
 Set to your home location.
+* ``/home set <player>``  
+Set ``<player>``'s home location
 
-Command `/home set <playername>` with permission [`fe.teleport.home.other`]:  
-Set other players home location.
+### ``/pwarp`` PersonalWarp
 
-## PersonalWarp
+* ``/pwarp``  
+List your personal warppoints  
+* ``/pwarp <add|remove> <name>``  
+Add or remove, at the current position, a personal warp point  
+* ``/pwarp goto [name]``  
+Teleport to a defined personal warp point
 
-``/pwarp`` to list your personal warppoints.  
-``/pwarp <add|remove> <name>`` to add, at the current position, or remove a personal warppoint.  
-``/pwarp goto [name]`` to teleport to a defined personal warppoint.  
-Permission node is ``fe.teleport.personalwarp``.
+By default, each player is limited to 10 personal warp points.  
 
-By default it's limited to 10 personal warppoints per player.  
+### ``/setspawn``
 
-## SetSpawn
+* ``/setspawn here``  
+Set spawn to your current location  
+* ``/setspawn x y z dim``  
+Set spawn to specified location (dim = 0 is overworld)  
+* ``/setspawn clear``  
+Clear spawn point, defaults back to Minecraft created spawn point  
+* ``/setspawn bed enable|disable``  
+Allow or disallow bed spawning in the global zone
 
-## Spawn
+The ``/setspawn`` command is an alias for setting the global permission for ``fe.perm.setspawn``
+
+### ``/spawn``
+
+* ``/spawn`` 
+Teleport to the current spawn point  
+* ``/spawn <player>``  
+Teleport ``<player>`` to their spawn
 
 ## Top
 
