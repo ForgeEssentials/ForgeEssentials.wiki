@@ -6,6 +6,8 @@
 - [PermissionList_Blocks.txt](PermissionList_Blocks.txt)
 - [PermissionList_Items.txt](PermissionList_Items.txt)
 
+[raw version](https://raw.githubusercontent.com/wiki/ForgeEssentials/ForgeEssentialsMain/PermissionList.txt.md)
+
 ````
 #// ------------ PERMISSIONS LIST ---------- \\#
 #// --------------- 19.07 06:02 ------------ \\#
