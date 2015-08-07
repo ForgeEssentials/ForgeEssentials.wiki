@@ -1,31 +1,36 @@
-**Page is not even close to finished**
-
 # Commands
 
 ### ``/back``
-Teleports you back to where you came from
+Teleport back to where you came from
 
-It is possible to limit what players can teleport back from with ``fe.teleport.back.ondeath``<sup>†</sup> and ``fe.teleport.back.ontp``.
+It is possible to limit what players can teleport back from with ``fe.teleport.back.ondeath``<sup>†</sup> and ``fe.teleport.back.ontp`` permissions.
 
 <sub><sup>†</sup> - Note: known bug, this permission is ignored</sub>
 
 ### ``/bed``
-
 * ``/bed``  
-Teleport to the bed you slept in latest
+Teleport to the bed you slept in last
 * ``/bed <player>``  
-Teleport ``<player>`` to their bed
+Teleport player to their bed
 
 ### ``/home``
 * ``/home``  
 Teleport to your home location
 * ``/home set``  
-Set to your home location.
+Set your home location where you are standing
 * ``/home set <player>``  
-Set ``<player>``'s home location
+Set players's home location where you are standing
+
+### ``/jump``
+Teleport to the location you are looking at
+
+### <a name="mwtp"></a>``/mwtp``
+* ``/mwtp <world> x y z``  
+Teleport to a location in a different dimension
+* ``/mwtp <world> <player>``
+Teleport to a player in a different dimension  
 
 ### ``/pwarp`` PersonalWarp
-
 * ``/pwarp``  
 List your personal warppoints  
 * ``/pwarp <add|remove> <name>``  
@@ -36,7 +41,6 @@ Teleport to a defined personal warp point
 By default, each player is limited to 10 personal warp points.  
 
 ### ``/setspawn``
-
 * ``/setspawn here``  
 Set spawn to your current location  
 * ``/setspawn x y z dim``  
@@ -49,34 +53,35 @@ Allow or disallow bed spawning in the global zone
 The ``/setspawn`` command is an alias for setting the global permission for ``fe.perm.setspawn``
 
 ### ``/spawn``
-
-* ``/spawn`` 
+* ``/spawn``  
 Teleport to the current spawn point  
 * ``/spawn <player>``  
-Teleport ``<player>`` to their spawn
+Teleport player to their spawn
 
-## Top
+### ``/top``
+* ``/top``  
+Teleport to the topmost block above you
+* ``/top <player>``  
+Teleport someone else to the topmost block above them
 
-``/top`` to teleport to the topmost block.  
-Permission node is ``fe.teleport.top``.  
-``/top <player>`` to teleport someone else to the topmost block above them.  
-Permission node is ``fe.teleport.top.others``
+### ``/tp``
+* ``/tp <player>``  
+Teleport to a player
+* ``/tp <player> <target>``  
+Teleport player to target
 
-## Tp
+### ``/tpa``
 
-## TPA
+### ``/tppos``
+* ``/tppos x y z``  
+Teleport to a position
 
-## TPAhere
+For teleporting to a different dimension use [``/mwtp``](#mwtp)
 
-## Tphere
-
-## Tppos
-
-## Warp
-
-``/warp`` to get a list of warppoints.  
-Permission node is ``fe.teleport.warp``.  
-``/warp <warpname>`` to teleport to a warppoint.  
-Permission node is ``fe.teleport.warp.<warpname>``.  
-``/warp <set|delete> <warpname>`` to add or remove a warppoint. Warp coordinates are set to where the player is standing.  
-Permission node is ``fe.teleport.warp.admin``.
+### ``/warp``
+* ``/warp``  
+Retrieve a list of warppoints
+* ``/warp <warpname>``  
+Teleport to a warp point
+* ``/warp <set|delete> <warpname>``  
+Add or remove a warp point. Warp coordinates are set to where the player is standing
