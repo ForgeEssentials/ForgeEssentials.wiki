@@ -1,39 +1,52 @@
-**_Last updated for forgeessentials-1.7.10-1.4.0-beta1_**  
+#Commands
 
-**SYNTAX EXPLANATION**  
-  
-Anything surrounded by `[ ]` is optional and to be replaced.  
-Anything surrounded by `< >` is required and to be replaced.  
-Anything surrounded by `( )` are one or more alternatives separated by `/`, choose one.
+### ``/afk``  
+Marks you as away from keyboard. AFK behavior changes depending on permissions.
 
+Refer to [[Permissions|PermissionList.txt]]
 
-**COMMANDS**  
+### ``/bind``  
+You must be holding an item before running any of these commands
+* ``/bind left|right <command[args]>``  
+Binds a command to left/right-click with the object you are currently holding
+* ``/bind clear``  
+Clear command from left and right click of the object you are currently holding
 
-**_AFK_**  
-`/afk`  
-`fe.commands.afk`  
-Marks you as away from keyboard and makes you invulnerable.
+### ``/febiome``
+* ``/febiome``  
+Displays current biome info
+* ``/febiome list``  
+Lists registered biomes
+* ``/febiome dict``  
+Not yet implemented
 
-**_Bind_**  
-`/bind <(left/right/clear)> <command>`  
-`fe.commands.bind`  
-Binds a command to left/right-click with the object you are currently holding.
+### ``/bubble``
 
-**_Burn_**  
-`/burn [seconds]`  
-`fe.commands.burn`  
-Sets you on fire.  
-`/burn <playername> [seconds]`  
-`fe.commands.burn.others`  
-Sets a player on fire.
+### ``/burn``
+* ``/burn me``  
+You must have very good reason to do this (sets you on fire)
+* ``/burn <player>``  
+Sets player on fire
 
-**_Butcher_**  
-`/butcher`  
-`fe.commands.butcher`  
-Kills all hostile mobs within 10 blocks.  
-`/butcher <(<radius>/-1/world)> <type> <x>, <y>, <z> <dimID>`  
-`fe.commands.butcher`  
-Kill all mobs within a certain radius. Putting "world" instead of a numerical radius specifies the entire dimension.  The 6 types you can choose from are: passive (all non-hostile mobs except tamed animals), hostile (doesn't cover bosses), golem, villager, tamed, and all (everything but bosses and players).  
+### ``/febutcher``
+``/febutcher [radius] [type] [x, y, z]`` Note: all parameters are optional  
+**Parameters**
+* ``[radius]`` = Radius to butcher mobs; expected input: number or "world" | default is -1 (currently loaded mobs)
+* ``[type]`` = Mob type to butcher | default is HOSTILE
+* ``[x, y, z]`` = Location to start search | default is currently standing
+
+**Mob Types:**
+* ALL
+* HOSTILE
+* VILLAGER
+* TAMMABLE
+* TAMED
+* GOLEM
+* BOSS
+
+# Outdated
+
+Some commands are missing, been removed, been redefined, or been renamed
 
 **_Capabilities_**  
 `/capabilities`  
