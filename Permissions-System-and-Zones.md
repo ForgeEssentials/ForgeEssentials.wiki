@@ -24,16 +24,64 @@ Whenever zones are changed, the system will determine the order of priority for 
 
 The order of zones is determined in the following way (from lowest to highest priority):
 
-1. Global
-2. World
-3. World-Areas
-Sorted by:
-    1. Highest priority first - lowest last
-    2. Smallest first - bigest area last
+1. Global (server)
+2. World (dimension)
+3. Areas (in the following order)
+    1. Highest priority first - lowest priority last
+    2. Smallest area first - bigest area last
 
-Permissions are stored for each pair of either (GROUP | ZONE) or (PLAYER | ZONE) with a parameter that defines whether that permission is a negative or a positive permission.
 
-All pairs of (PLAYER | ZONE) have a higher priority than any (GROUP | ZONE) permissions.
+## How are permissions checked?
+
+When permissions are checked, the result is evaluated by the following pseudo-code:
+````
+for (zones as zone)
+        for (splitNodes(permission) as node)
+                if (zone.hasUserPermission(user, node))
+                        return zone.getUserPermission(user, node)
+for (groups as group)
+        for (zones as zone)
+                for (splitNodes(permission) as node)
+                        if (zone.hasGroupPermission(group, node))
+                                return zone.getGroupPermission(group, node)
+return true
+````
+The function `splitNodes(permission)` converts a single permission into a hierarchical list of nodes that cover the permission. For example the permission `a.b.c` would result in the following list of permissions:
+````
+a.b.c
+a.b.c.*
+a.b.*
+a.*
+*
+````
+
+So if the permission `a.b` is checked in a world for the group `member`, the following permissions would be checked until the first defined value is found:
+````
+USER    WORLD   a.b
+USER    WORLD   a.b.*
+USER    WORLD   a.*
+USER    WORLD   *
+USER    SERVER  a.b
+USER    SERVER  a.b.*
+USER    SERVER  a.*
+USER    SERVER  *
+member  WORLD   a.b
+member  WORLD   a.b.*
+member  WORLD   a.*
+member  WORLD   *
+member  SERVER  a.b
+member  SERVER  a.b.*
+member  SERVER  a.*
+member  SERVER  *
+_ALL_   WORLD   a.b
+_ALL_   WORLD   a.b.*
+_ALL_   WORLD   a.*
+_ALL_   WORLD   *
+_ALL_   SERVER  a.b
+_ALL_   SERVER  a.b.*
+_ALL_   SERVER  a.*
+_ALL_   SERVER  *
+````
 
 # Example configuration
 <table>
