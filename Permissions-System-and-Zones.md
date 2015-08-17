@@ -55,7 +55,7 @@ a.*
 *
 ````
 
-So if the permission `a.b` is checked in a world for the group `member`, the following permissions would be checked until the first defined value is found:
+So if the permission `a.b` is checked in a world for the group `members`, the following permissions would be checked until the first defined value is found:
 ````
 USER     WORLD   a.b
 USER     WORLD   a.b.*
