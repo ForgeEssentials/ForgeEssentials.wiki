@@ -57,30 +57,30 @@ a.*
 
 So if the permission `a.b` is checked in a world for the group `member`, the following permissions would be checked until the first defined value is found:
 ````
-USER    WORLD   a.b
-USER    WORLD   a.b.*
-USER    WORLD   a.*
-USER    WORLD   *
-USER    SERVER  a.b
-USER    SERVER  a.b.*
-USER    SERVER  a.*
-USER    SERVER  *
-member  WORLD   a.b
-member  WORLD   a.b.*
-member  WORLD   a.*
-member  WORLD   *
-member  SERVER  a.b
-member  SERVER  a.b.*
-member  SERVER  a.*
-member  SERVER  *
-_ALL_   WORLD   a.b
-_ALL_   WORLD   a.b.*
-_ALL_   WORLD   a.*
-_ALL_   WORLD   *
-_ALL_   SERVER  a.b
-_ALL_   SERVER  a.b.*
-_ALL_   SERVER  a.*
-_ALL_   SERVER  *
+USER     WORLD   a.b
+USER     WORLD   a.b.*
+USER     WORLD   a.*
+USER     WORLD   *
+USER     SERVER  a.b
+USER     SERVER  a.b.*
+USER     SERVER  a.*
+USER     SERVER  *
+members  WORLD   a.b
+members  WORLD   a.b.*
+members  WORLD   a.*
+members  WORLD   *
+members  SERVER  a.b
+members  SERVER  a.b.*
+members  SERVER  a.*
+members  SERVER  *
+_ALL_    WORLD   a.b
+_ALL_    WORLD   a.b.*
+_ALL_    WORLD   a.*
+_ALL_    WORLD   *
+_ALL_    SERVER  a.b
+_ALL_    SERVER  a.b.*
+_ALL_    SERVER  a.*
+_ALL_    SERVER  *
 ````
 
 
