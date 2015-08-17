@@ -83,68 +83,6 @@ _ALL_   SERVER  a.*
 _ALL_   SERVER  *
 ````
 
-# Example configuration
-<table>
-  <tr>
-    <td>Group</td>
-    <td>Zone</td>
-    <td>Permission</td>
-  </tr>
-  <tr>
-    <td>*</td>
-    <td>* = GLOBAL</td>
-    <td>+build and all default permissions</td>
-  </tr>
-  <tr>
-    <td>GUEST</td>
-    <td>* = GLOBAL</td>
-    <td>-build</td>
-  </tr>
-  <tr>
-    <td>MEMBER</td>
-    <td>* = GLOBAL</td>
-    <td>+build</td>
-  </tr>
-  <tr>
-    <td>* = DEFAULT</td>
-    <td>W: adventure</td>
-    <td>+gamemode.adventureonly</td>
-  </tr>
-  <tr>
-    <td>* = DEFAULT</td>
-    <td>A: city</td>
-    <td>-PVP</td>
-  </tr>
-  <tr>
-    <td>* = DEFAULT</td>
-    <td>A: arena</td>
-    <td>+PVP</td>
-  </tr>
-  <tr>
-    <td>KNIGHTS</td>
-    <td>A: city</td>
-    <td>+PVP
-(Knight of the city - can fight anywhere)</td>
-  </tr>
-  <tr>
-    <td>REFEREE</td>
-    <td>A: arena</td>
-    <td>-PVP, +invulnerable
-(he cannot be hurt while in arena to monitor matches)</td>
-  </tr>
-  <tr>
-    <td>MEDIC</td>
-    <td>A: infirmary</td>
-    <td>+heal.others</td>
-  </tr>
-  <tr>
-    <td>(player) PromotedPlayer</td>
-    <td>* = GLOBAL</td>
-    <td>+perm.givepumpkinhead
-(example for a per-player permission)</td>
-  </tr>
-</table>
-
 
 # Flatfile formats
 There are currently two proposals for flatfile format.
