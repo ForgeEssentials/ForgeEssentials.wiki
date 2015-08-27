@@ -4,16 +4,16 @@ See also: [Detailed explanation of the permission system](Permissions-System-and
 
 # Quickstart
 
-Use the following commands to setup a members group and deny access to nearly all features for guests:
+Use the following commands to setup a members group and deny access basic features for guests:
 ````
 /p global spawn here
 
 /p group members create
-/p group members prefix set &f[&2MEMBER&f]
+/p group members prefix set &r[&2MEMBER&r]
 
-/p group _GUESTS_ prefix set &f[&2GUEST&f]
-/p group _GUESTS_ deny *
-/p group _GUESTS_ allow fe.protection.inventory.* fe.protection.exist.*
+/p group _GUESTS_ prefix set &r[&2GUEST&r]
+/p group _GUESTS_ denydefault
+/p group _GUESTS_ deny fe.commands.* fe.protection.break.* fe.protection.place.* fe.protection.interact.*
 /p group _GUESTS_ allow fe.protection.interact.tile.button.* fe.protection.interact.tile.doorWood.* fe.protection.interact.tile.lever.* fe.protection.interact.tile.trapdoor.*
 
 /p user MyTestUser group set members
