@@ -17,6 +17,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Client mod](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/FE-Client-mod)
 * [Afterlife / Deathchests](Afterlife---Deathchests)
 * [Economy](Economy Module)
+  * [Plots](Plots)
 * [PlayerLogger] (playerLogger)
 * [Multiworld](Multiworld)
 * [Scripting](Scripting)
