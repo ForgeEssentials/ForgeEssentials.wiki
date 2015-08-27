@@ -166,6 +166,16 @@ Areas can be changed with `/area redefine <NAME>` or deleted with `/area delete 
 
 You can set messages that are displayed for players that are entering or leaving any area with `/area entry <AREA> <MESSAGE...>` or `/area exit <AREA> <MESSAGE...>`.
 
+# Deny-default
+It *is* possible to have FE deny all permissions by default by adding a rule `* = false`.
+However this **WILL** cause many other problems so we highly recommend you not to do that (and we will provide no support for people who do that).
+
+Instead there is a new command which allows to automatically configure a group / user to deny permissions by default. This can be done with `/p group _GUESTS_ denydefault` or `/p user dev denydefault` for example.
+
+This command will add the rule `* = false`, but at the same time adds all default granted permissions as well. This will prevent most possible problems and still provide the desired result.
+
+After using the command (and using `/p save`) you should take a look at the permission file (e.g., `world/FEData/permissions/groups/_GUESTS_.txt`) and remove all permissions you don't want players of the group to have access to. After adjusting the permissions, you can load the new permissions with `/p reload`.
+
 # Examples
 
 ## [OUTDATED] Create a "Members" group
