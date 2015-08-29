@@ -1,5 +1,16 @@
 # Commands
 
+* [/afk](#afk)
+* [/bind](#bind)
+* [/febiome](#febiome)
+* [/bubble](#bubble)
+* [/burn](#burn)
+* [/febutcher](#febutcher)
+* [/capabilities](#capabilities)
+* [/doas](#doas)
+* [/gamemode](#gamemode)
+
+----
 ### `/afk`
 Marks you as away from keyboard. AFK behavior changes depending on permissions.
 
