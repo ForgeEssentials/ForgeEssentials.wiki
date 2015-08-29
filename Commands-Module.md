@@ -1,6 +1,6 @@
 # Commands
 
-* [/afk](Command---afk)
+* [/afk](#afk)
 * [/bind](#bind)
 * [/febiome](#febiome)
 * [/bubble](#bubble)
