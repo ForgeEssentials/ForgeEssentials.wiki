@@ -1,39 +1,39 @@
-#Commands
+# Commands
 
-### ``/afk``  
+### `/afk`
 Marks you as away from keyboard. AFK behavior changes depending on permissions.
 
 Refer to [[Permissions|PermissionList.txt]]
 
-### ``/bind``  
+### `/bind`
 You must be holding an item before running any of these commands
-* ``/bind left|right <command[args]>``  
-Binds a command to left/right-click with the object you are currently holding
-* ``/bind clear``  
-Clear command from left and right click of the object you are currently holding
+* `/bind left|right <command[args]>`  
+  Binds a command to left/right-click with the object you are currently holding
+* `/bind clear`  
+  Clear command from left and right click of the object you are currently holding
 
-### ``/febiome``
-* ``/febiome``  
+### `/febiome`
+* `/febiome`  
 Displays current biome info
-* ``/febiome list``  
+* `/febiome list`  
 Lists registered biomes
-* ``/febiome dict``  
+* `/febiome dict`  
 Not yet implemented
 
-### ``/bubble``
+### `/bubble`
 
-### ``/burn``
-* ``/burn me``  
+### `/burn`
+* `/burn me`  
 You must have very good reason to do this (sets you on fire)
-* ``/burn <player>``  
+* `/burn <player>`  
 Sets player on fire
 
-### ``/febutcher``
-``/febutcher [radius] [type] [x, y, z]`` Note: all parameters are optional  
+### `/febutcher`
+`/febutcher [radius] [type] [x, y, z]` Note: all parameters are optional  
 **Parameters**
-* ``[radius]`` = Radius to butcher mobs; expected input: number or "world" | default is -1 (currently loaded mobs)
-* ``[type]`` = Mob type to butcher | default is HOSTILE
-* ``[x, y, z]`` = Location to start search | default is currently standing
+* `[radius]` = Radius to butcher mobs; expected input: number or "world" | default is -1 (currently loaded mobs)
+* `[type]` = Mob type to butcher | default is HOSTILE
+* `[x, y, z]` = Location to start search | default is currently standing
 
 **Mob Types:**
 * ALL
@@ -44,20 +44,26 @@ Sets player on fire
 * GOLEM
 * BOSS
 
+### `/capabilities`
+Change user capabilities like flight, creative etc. (`fe.commands.capabilities`)
+* `/capabilities <player>`  
+  List available capabilities
+* `/capabilities <player> <capability> true|false`  
+
+### `/doas`
+Run a command as another player (`fe.commands.doas`).
+* `/doas <playername> <command...>`
+
+### `/gamemode` (alias: `/gm`)
+Improved version of `/gamemode` (`fe.commands.gamemode`).
+* `/gm`  
+  Toggle gamemode of current player (creative > survival, survival/adventure > creative)
+* `/gm c|s|a|creative|survival|adventure [player]`  
+  Set gamemode of own / another player
+
 # Outdated
 
 Some commands are missing, been removed, been redefined, or been renamed
-
-**_Capabilities_**  
-`/capabilities`  
-`fe.commands.capabilities`  
-Lists possible capabilities.  
-`/capabilities <playername>`  
-`fe.commands.capabilities`  
-Lists the players capabilities.  
-`/capabilities <playername> <capability> <(true/false)>`  
-`fe.commands.capabilities`  
-Allows you to add capabilities to players.
 
 **_ChunkLoaderList_**  
 `/chunkloaderlist`  
@@ -73,11 +79,6 @@ On rightclick it takes written color codes on signs and changes the text color.
 `/craft`  
 `fe.commands.craft`  
 Portable crafting table in command form.
-
-**_DoAs_**  
-`/doas <playername> <command>`  
-`fe.commands.doas`  
-Does a command as another player.
 
 **_Drop_**  
 `/drop <X> <Y> <Z> <ItemID> <Meta> <Quantity>`  
@@ -98,14 +99,6 @@ Opens your vanilla enderchest inventory.
 `/findblock <blockname> [max distance] [amount of blocks] [speed]` or `/fb`  
 `fe.commands.findblock`  
 Finds where blocks are by name.
-
-**_GameMode_**  
-`/gamemode [type]` or `/gm`  
-`fe.commands.gamemode`  
-Changes your gamemode to the specified type (can be number or string).  If type is not specified, game mode is changed from survival/adventure to creative, or creative to survival.  
-`/gamemode [type] <playername>`  
-`fe.commands.gamemode.others`  
-Changes the specified player's gamemode to the specified type (can be number or string).  If type is not specified, game mode is changed from survival/adventure to creative, or creative to survival.
 
 **_GetCommandBook_**  
 `/getcommandbook` or `/cmb` or `/gcmb`  
