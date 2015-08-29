@@ -9,6 +9,7 @@
 * [/capabilities](#capabilities)
 * [/doas](#doas)
 * [/gamemode](#gamemode)
+* [/kit](#kit)
 
 ----
 ### `/afk`
@@ -80,6 +81,18 @@ Improved version of `/gamemode` (`fe.commands.gamemode`).
   Toggle gamemode of current player (creative > survival, survival/adventure > creative)
 * `/gm c|s|a|creative|survival|adventure [player]`  
   Set gamemode of own / another player
+
+----
+### `/kit`  
+Define and give item-kits (`fe.commands.kit`).
+* `/kit`  
+  List available kits
+* `/kit <name>`  
+  Give a kit (`fe.commands.kit.<kitname>`)
+* `/kit set <name> [timeout-seconds]`  
+  Define a kit from your current inventory (`fe.commands.kit.admin`)  
+* `/kit del <name>`  
+  Delete a kit.
 
 ----
 # Outdated
@@ -156,19 +169,6 @@ Kill yourself.
 `/kill <playername>`  
 `fe.commands.kill.others`  
 Kill the specified player.
-
-**_Kit_**  
-`/kit`  
-`fe.commands.kit`  
-Lists available kits.  
-`/kit <kitname>`  
-`fe.commands.kit.<kitname>`  
-Get a kit.  
-`/kit set <kitname> [timeout in seconds]`  
-`fe.commands.kit.admin`  
-Save your inventory as a kit.  
-`/kit del <kitname>`  
-Delete a kit.
 
 **_List_**  
 `/list` or `/who` or `/online` or `/players`  
