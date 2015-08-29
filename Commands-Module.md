@@ -85,6 +85,7 @@ Improved version of `/gamemode` (`fe.commands.gamemode`).
 ----
 ### `/kit`  
 Define and give item-kits (`fe.commands.kit`).
+You can set a kit to give players when joining the server the first time (welcome kit) in `Commands.cfg` by setting `kitForNewPlayers` to the name of a kit.
 * `/kit`  
   List available kits
 * `/kit <name>`  
