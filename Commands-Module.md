@@ -5,6 +5,7 @@ Marks you as away from keyboard. AFK behavior changes depending on permissions.
 
 Refer to [[Permissions|PermissionList.txt]]
 
+----
 ### `/bind`
 You must be holding an item before running any of these commands
 * `/bind left|right <command[args]>`  
@@ -12,6 +13,7 @@ You must be holding an item before running any of these commands
 * `/bind clear`  
   Clear command from left and right click of the object you are currently holding
 
+----
 ### `/febiome`
 * `/febiome`  
 Displays current biome info
@@ -20,14 +22,18 @@ Lists registered biomes
 * `/febiome dict`  
 Not yet implemented
 
+----
 ### `/bubble`
+Prevents all players from doing anything, until the command is used again.
 
+----
 ### `/burn`
 * `/burn me`  
 You must have very good reason to do this (sets you on fire)
 * `/burn <player>`  
 Sets player on fire
 
+----
 ### `/febutcher`
 `/febutcher [radius] [type] [x, y, z]` Note: all parameters are optional  
 **Parameters**
@@ -44,16 +50,19 @@ Sets player on fire
 * GOLEM
 * BOSS
 
+----
 ### `/capabilities`
 Change user capabilities like flight, creative etc. (`fe.commands.capabilities`)
 * `/capabilities <player>`  
   List available capabilities
 * `/capabilities <player> <capability> true|false`  
 
+----
 ### `/doas`
 Run a command as another player (`fe.commands.doas`).
 * `/doas <playername> <command...>`
 
+----
 ### `/gamemode` (alias: `/gm`)
 Improved version of `/gamemode` (`fe.commands.gamemode`).
 * `/gm`  
@@ -61,6 +70,7 @@ Improved version of `/gamemode` (`fe.commands.gamemode`).
 * `/gm c|s|a|creative|survival|adventure [player]`  
   Set gamemode of own / another player
 
+----
 # Outdated
 
 Some commands are missing, been removed, been redefined, or been renamed
