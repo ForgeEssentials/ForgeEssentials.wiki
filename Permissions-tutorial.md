@@ -14,7 +14,7 @@ Use the following commands to setup a members group and deny access basic featur
 /p group _GUESTS_ prefix set &r[&2GUEST&r]
 /p group _GUESTS_ denydefault
 /p group _GUESTS_ deny fe.commands.* fe.protection.break.* fe.protection.place.* fe.protection.interact.*
-/p group _GUESTS_ allow fe.protection.interact.tile.button.* fe.protection.interact.tile.doorWood.* fe.protection.interact.tile.lever.* fe.protection.interact.tile.trapdoor.*
+/p group _GUESTS_ allow fe.protection.interact.minecraft.stone_button.* fe.protection.interact.minecraft.wooden_button.* fe.protection.interact.minecraft.wooden_door.* fe.protection.interact.minecraft.lever.* fe.protection.interact.minecraft.trapdoor.*
 
 /p user MyTestUser group set members
 ````
