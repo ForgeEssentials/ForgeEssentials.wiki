@@ -58,39 +58,21 @@ If we manage to add a little bit of tab completion as well, these will come in h
 
 ## Actions
 
-In all actions the matched arguments from the pattern are usable.
-
-We should also provide some modifiers / functions to allow modification of arguments (e.g., "echo Your player ID is uuid(@1)" or something like that.
-
-* `echo <message...>`
-    * Prints a message
-    * Also available: `confirm, notify, warn, error, confirmall, notifyall, warnall, errorall`
+Script actions can be any command or a number of different built-in functions.
+There are different ways to call commands, depending on the desired effect:
 * `/<cmd>`
     * Run a minecraft command and stop execution, if it fails
 * `?/<cmd>`
     * Run a minecraft command and continue execution, even if it fails
 * `$/<cmd>`
     * Run a minecraft command **as server (= all permissions granted)** and stop execution, if it fails
-* `permcheck <perm> [message]`
-    * Checks a permission and fails execution with a message if the player does not have the permission
-* `permchecksilent <perm>`
-    * Same as permcheck, but without any message on fail
-* `!permcheck` and `!permchecksilent`
-    * Same as the other two permchecks, but negated
-* Permission modification (**WIP**)
-    * Either make a specialized action that acts the same as **/p**
-        * perm player @1 allow fe.protection.damageBy.*
-    * Or directly use **/p** but make sure **/p** does not check permissions
-* `timeout <name> [duration] [message]` (**WIP**)
-    * Check and start a PlayerInfo.timeout()
-    * Display message if failed
-* Maybe: Mathematical operations
-* Maybe: Conditionals
+
+A list of the built-in functions can be found [*here*](Script-Methods).
 
 ## Arguments
 
 Arguments in actions can either be the one parsed from the pattern, or a set of variables.
-If a matched argument should be used, reference it with `@<ID>`. For example `@1` for the first matched argument. The list of available arguments can be found [here](Script-Arguments).
+If a matched argument should be used, reference it with `@<ID>`. For example `@1` for the first matched argument. The list of available arguments can be found [*here*](Script-Arguments).
 
 # Server scripts
 
