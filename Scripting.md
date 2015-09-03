@@ -90,16 +90,7 @@ We should also provide some modifiers / functions to allow modification of argum
 ## Arguments
 
 Arguments in actions can either be the one parsed from the pattern, or a set of variables.
-If a matched argument should be used, reference it with `@<ID>`. For example `@1` for the first matched argument.
-* `@player`
-  * Inserts the playername
-* `@x`, `@y`, `@z`, `@dim`
-  * Inserts these player variables as integer
-* `@xd`, `@yd`, `@zd`
-  * Same as above as floating point values
-* `@health`, `@food`, `@saturation`
-  * Some other player attributes
-* **More will come as you have ideas what we should add**
+If a matched argument should be used, reference it with `@<ID>`. For example `@1` for the first matched argument. The list of available arguments can be found [here](Script-Arguments).
 
 # Server scripts
 
