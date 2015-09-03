@@ -1,3 +1,5 @@
+This page is only a **COPY** of the original, dynamically created file on your own server which can be found in `ForgeEssentials/Scripting/methods.txt`.
+
 # Script methods
 
 ## permchecksilent
