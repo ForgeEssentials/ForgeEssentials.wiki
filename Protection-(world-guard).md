@@ -10,8 +10,8 @@
 
 Be sure to read the [**PERMISSION TUTORIAL**](Permissions-tutorial) first, or you won't know how to set up permissions, which control protection.
 
-- If you are working with protection-permissions and have trouble, always try `/protectdebug` first.  
-It shows you which permissions are checked when you do anything.
+- **If you are working with protection-permissions and have trouble, always try `/protectdebug` first.  
+It shows you which permissions are checked when you do anything.**
 
 - Look into `./ForgeEssentials/PermissionList.txt` to get help for permissions.
 
