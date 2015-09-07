@@ -58,3 +58,6 @@ Send warning message to all players
 ## !permcheck
 `!permcheck <perm> [error message...]`  
 Negated permission check (with error message)
+
+## permset
+Modify permissions (like /p command)
