@@ -13,33 +13,37 @@ Each shortcut command has a command name and one or more matching patterns with 
 {
   "name": "god",
   "usage": "/god on|off [player]",
+  "extraPermissions": {
+    "fe.commands.god": "OP"
+  },
   "permissionLevel": "TRUE",
   "patterns": {
     "": [
       "echo Usage: /god on|off [player]"
     ],
     "off @p": [
-      "permcheck multicmd.god.others",
-      "/p user @1 clear fe.protection.damageby.*",
+      "permcheck fe.commands.god.others",
+      "permset user %@ clear fe.protection.damageby.*",
       "echo God mode turned OFF for @1"
     ],
     "off": [
-      "/p user @player clear fe.protection.damageby.*",
+      "permset user @player clear fe.protection.damageby.*",
       "echo God mode OFF"
     ],
     "on @p": [
-      "permcheck multicmd.god.others",
-      "/p user @1 deny fe.protection.damageby.*",
-      "/heal @player",
+      "permcheck fe.commands.god.others",
+      "permset user @1 deny fe.protection.damageby.*",
+      "$*/heal @player",
       "echo God mode turned ON for @1"
     ],
     "on": [
-      "permcheck multicmd.god.others",
-      "/p user @player deny fe.protection.damageby.*",
-      "/heal",
+      "permcheck fe.commands.god",
+      "permset user @player deny fe.protection.damageby.*",
+      "$*/heal",
       "echo God mode ON"
     ]
-  }
+  },
+  "aliases": []
 }
 ````
 
