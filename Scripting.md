@@ -39,7 +39,7 @@ Each shortcut command has a command name and one or more matching patterns with 
     "on": [
       "permcheck fe.commands.god",
       "permset user @player deny fe.protection.damageby.*",
-      "$*/heal",
+      "$*/heal @player",
       "echo God mode ON"
     ]
   },
