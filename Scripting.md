@@ -58,14 +58,17 @@ If we manage to add a little bit of tab completion as well, these will come in h
 
 ## Actions
 
-Script actions can be any command or a number of different built-in functions.
-There are different ways to call commands, depending on the desired effect:
+Script actions can be any command or a number of different built-in functions. There are different modifiers you can put before commands to change how they are executed. You can combine multiple modifiers:
 * `/<cmd>`
-    * Run a minecraft command and stop execution, if it fails
+    * Run a command and stop execution, if it fails
 * `?/<cmd>`
-    * Run a minecraft command and continue execution, even if it fails
+    * Run a command and continue execution, even if it fails
 * `$/<cmd>`
-    * Run a minecraft command **as server (= all permissions granted)** and stop execution, if it fails
+    * Run a command **as server (= all permissions granted)** and stop execution, if it fails
+* `*/<cmd>`
+    * Run a command and hide the chat output it generates
+* `$*/<cmd>`
+    * Run a command as server and hide the chat output it generates
 
 A list of the built-in functions can be found [*here*](Script-Methods).
 
