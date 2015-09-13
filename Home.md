@@ -8,7 +8,7 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [Permission schedules](Permission-schedules)
   * [**PermissionList.txt**](PermissionList.txt)
   * [Permission command-reference](Permission-Commands)
-* [**Protection (world guard) guide**](Guide%3A-Protection-%28world-guard%29)
+* [**Protection (world guard) guide**](Guide-%23-Protection-(world-guard))
   * [**Protection reference**](Protection-%28world-guard%29)
 * [How to set spawn](Guide%3A-How-to-set-spawn)
 * [Core Features](Core-Features)
