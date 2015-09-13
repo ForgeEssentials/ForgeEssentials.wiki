@@ -11,3 +11,22 @@ The plot features are available for normal players and no admin interaction is n
 
 Owners can put their own plots up for sale if they want by using `/plot sell [price]`.
 Other players can find those plots by using `/plot list sale`.
+
+# Commands
+
+## /plot
+
+The main command for plots. Does nothing on its own.
+
+## /plot claim
+
+Creates a plot from your current selection.
+
+## /plot mod add [user]
+
+Allows the named player to do the same things as the owner within the plot.
+
+## /plot perms <type> true|false
+
+Control what other players can do in a plot. Possible entries for <type>: 
+`"build", "interact", "use", "chest", "button", "lever", "door", "animal"`
