@@ -14,19 +14,19 @@ Other players can find those plots by using `/plot list sale`.
 
 # Commands
 
-## /plot
+### `/plot`
 
 The main command for plots. Does nothing on its own.
 
-## /plot claim
+### `/plot claim`
 
 Creates a plot from your current selection.
 
-## /plot mod add [user]
+### `/plot mod add [user]`
 
 Allows the named player to do the same things as the owner within the plot.
 
-## /plot perms <type> true|false
+### `/plot perms <type> true|false`
 
 Control what other players can do in a plot. Possible entries for <type>: 
 `"build", "interact", "use", "chest", "button", "lever", "door", "animal"`
