@@ -34,3 +34,4 @@ sell for 5
 buy for 10
 ````
 
+![Shop example](https://dl.dropboxusercontent.com/u/26603849/ForgeEssentials/shops.png).
