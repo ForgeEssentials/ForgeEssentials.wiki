@@ -22,7 +22,7 @@ The main command for plots. Does nothing on its own.
 
 Creates a plot from your current selection.
 
-### `/plot mod add [user]`
+### `/plot mods add [user]`
 
 Allows the named player to do the same things as the owner within the plot.
 
