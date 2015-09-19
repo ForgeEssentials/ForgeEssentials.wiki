@@ -35,3 +35,5 @@ buy for 10
 ````
 
 ![Shop example](https://dl.dropboxusercontent.com/u/26603849/ForgeEssentials/shops.png).
+
+After the shop has been correctly set up, an admin (player with the `fe.economy.shop.create` permission) needs to right-click the sign once. After that the item-frame and the sign should be protected from any changes by non-authorized players.
