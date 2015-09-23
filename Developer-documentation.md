@@ -27,7 +27,7 @@ dependencies {
 }
 ```
 
-To allow all features of FE to work correctly, you will also need to add `--tweakClass com.forgeessentials.core.preloader.FELaunchHandler` to the launch arugments.
+To allow all features of FE to work correctly, you will also need to add `--tweakClass com.forgeessentials.core.preloader.FELaunchHandler --mixin mixins.forgeessentials.json` to the launch arugments.
 
 ## Using the API
 
