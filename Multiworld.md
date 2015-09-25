@@ -8,7 +8,7 @@ Multiworld allows dynamic creation of new, individual dimensions in Minecraft.
 
 `/mw` is the central management command for multiworld and allows creation and deletion of worlds. It has a few sub-commands, which are explained in the following chapters:
 
-### /mw create &lt;name> [provider] [type]
+### /mw create &lt;name> [provider] [type] [seed]
 
 This command allows you to create a new multiworld. Multiworld are referenced by names instead of dimension-IDs, because the dimenion-IDs **can** change upon server restart.
 
