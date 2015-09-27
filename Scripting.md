@@ -4,7 +4,7 @@ For a reference of all available methods and arguments in scripting, look at the
 
 # Shortcut commands
 
-Shortcut commands are saved in the FE data folder.
+Shortcut commands are saved in `./ForgeEssentials/Scripting/commands` folder.
 Each shortcut command has a command name and one or more matching patterns with assigned actions.
 
 ## Sample /god command
