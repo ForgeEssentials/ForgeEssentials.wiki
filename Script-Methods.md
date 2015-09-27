@@ -2,6 +2,10 @@ This page is only a **COPY** of the original, dynamically created file on your o
 
 # Script methods
 
+## checktimeout
+`checkTimeout <id> [error msg...]`  
+Check, if a timeout finished. Use %s in error message to print the remaining time.
+
 ## permchecksilent
 `permchecksilent <perm>`  
 Permission check (without error message)
@@ -26,6 +30,10 @@ Send confirmation message to the player
 
 ## error
 Send error message to the player
+
+## starttimeout
+`startTimeout <id> <t>`  
+Start a timeout
 
 ## notify
 Send notification message to the player
