@@ -123,7 +123,7 @@ There exist three types of zones that can be used on a server:
 * Server zone:  
   The default zone that is used if no __[ZONE]__ parameter is specified.  
   Rules in this zone apply to all players on the whole server.
-* Wolrd zone:  
+* World zone:  
   World zones are automatically created for each world.  
   Rules in this zone apply to players that are in the specified world (dimension).
 * Area zone:  
