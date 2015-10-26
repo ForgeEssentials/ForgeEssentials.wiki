@@ -10,8 +10,8 @@
 
 ````
 #// ------------ PERMISSIONS LIST ---------- \\#
-#// --------------- 30.09 02:41 ------------ \\#
-#// ----------- Total amount: 1866 --------- \\#
+#// --------------- 27.10 00:35 ------------ \\#
+#// ----------- Total amount: 1868 --------- \\#
 #// ---------------------------------------- \\#
 can_claim_plot                                                     # (default: true) Permission for Pattern command /giveplot
 command..s                                                         # (default: true) 
@@ -118,6 +118,7 @@ command.god                                                        # (default: t
 command.info                                                       # (default: true) 
 command.jail                                                       # (OP only: true) 
 command.jumpto                                                     # (default: true) 
+command.kill                                                       # (default: true) 
 command.listchunks                                                 # (default: true) 
 command.lrbuild                                                    # (default: true) 
 command.mask                                                       # (default: true) 
@@ -210,6 +211,9 @@ fe.commands.duplicate                                              # (OP only: t
 fe.commands.enchant                                                # (OP only: true) 
 fe.commands.enderchest                                             # (OP only: true) 
 fe.commands.febutcher                                              # (OP only: true) 
+fe.commands.fekill                                                 # (OP only: true) 
+fe.commands.fekill.others                                          # (OP only: true) 
+fe.commands.feworldinfo                                            # (OP only: true) 
 fe.commands.findblock                                              # (OP only: true) 
 fe.commands.fly                                                    # (OP only: true) 
 fe.commands.gamemode                                               # (OP only: true) 
@@ -221,8 +225,6 @@ fe.commands.heal.others                                            # (OP only: t
 fe.commands.help                                                   # (default: true) 
 fe.commands.invsee                                                 # (OP only: true) 
 fe.commands.jump.tool                                              # (OP only: true) Allow jumping with a tool (default compass)
-fe.commands.kill                                                   # (OP only: true) 
-fe.commands.kill.others                                            # (OP only: true) 
 fe.commands.kit                                                    # (default: true) 
 fe.commands.kit.bypasscooldown                                     # (OP only: true) 
 fe.commands.locate                                                 # (OP only: true) 
@@ -271,7 +273,7 @@ fe.economy.plot.command                                            # (default: t
 fe.economy.plot.command.buy                                        # (default: true) Allows buying plots
 fe.economy.plot.command.claim                                      # (default: true) Allows to claim plots in exchange for money
 fe.economy.plot.command.define                                     # (OP only: true) Allows to define plots without paying
-fe.economy.plot.command.delete                                     # (OP only: true) Allows a player to delete plots.
+fe.economy.plot.command.delete                                     # (OP only: true) Allows a player to delete any plots, including plots not owned by him.
 fe.economy.plot.command.list                                       # (default: true) Allows listing plots
 fe.economy.plot.command.list.all                                   # (OP only: true) List all plots
 fe.economy.plot.command.list.own                                   # (default: true) List own plots
@@ -300,21 +302,6 @@ fe.economy.shop.create                                             # (OP only: t
 fe.economy.shop.destroy                                            # (OP only: true) Allow destroying shops
 fe.economy.shop.use                                                # (default: true) Allow usage of shops
 fe.economy.startbudget                                             # (default: 100) Starting amount of money for players
-fe.economy.xpmultiplier                                            # (default: 0) XP to currency conversion rate (integer, a zombie drops around 5 XP, 0 to disable)
-fe.faction                                                         # (default: true) Faction permissions
-fe.faction.ally                                                    # (OP only: true) Allows controlling faction allies
-fe.faction.bonus                                                   # (OP only: true) Allows controlling faction bonuses
-fe.faction.create                                                  # (default: true) Allows creating factions
-fe.faction.data.locked                                             # (default: false) Locks a faction so players can only join on invitation
-fe.faction.data.name                                               # Faction name (if this permission is set and the group name starts with "faction_", a group is considered a faction)
-fe.faction.delete                                                  # (OP only: true) Allows to delete a faction
-fe.faction.friendlyfire                                            # (OP only: true) Allows controlling friendly fire setting
-fe.faction.invite                                                  # (default: true) Allows inviting other players to a faction
-fe.faction.join                                                    # (default: true) Allows joining factions
-fe.faction.join.any                                                # (OP only: true) Allows joining even locked factions
-fe.faction.leave                                                   # (default: true) Allows to leave factions
-fe.faction.list                                                    # (default: true) List existing factions
-fe.faction.members.*                                               # (OP only: true) Control members
 fe.internal                                                        # Internal permissions - DO NOT TOUCH THESE UNLESS YOU KNOW WHAT YOU DO (WHICH YOU DON'T!)
 fe.internal.group                                                  # (optional) Permission to keep groups saved, even if they have no permissions set.
 fe.internal.group.includes                                         # Groups that are included using the included group's priority
@@ -373,178 +360,6 @@ fe.pl.cmd.rollback                                                 # (OP only: t
 fe.pl.wand                                                         # (OP only: true) Allow usage of player loggger wand (clock)
 fe.protection.cmd.itemperm                                         # (default: true) 
 fe.protection.cmd.protectdebug                                     # (default: true) 
-fe.protection.craft.*                                              # (default: true) Allow crafting of items. Not necessarily works with modded crafting tables
-fe.protection.craft.minecraft.apple.*                              # (default: true) CRAFT Apple
-fe.protection.craft.minecraft.arrow.*                              # (default: true) CRAFT Arrow
-fe.protection.craft.minecraft.baked_potato.*                       # (default: true) CRAFT Baked Potato
-fe.protection.craft.minecraft.bed.*                                # (default: true) CRAFT Bed
-fe.protection.craft.minecraft.beef.*                               # (default: true) CRAFT Raw Beef
-fe.protection.craft.minecraft.blaze_powder.*                       # (default: true) CRAFT Blaze Powder
-fe.protection.craft.minecraft.blaze_rod.*                          # (default: true) CRAFT Blaze Rod
-fe.protection.craft.minecraft.boat.*                               # (default: true) CRAFT Boat
-fe.protection.craft.minecraft.bone.*                               # (default: true) CRAFT Bone
-fe.protection.craft.minecraft.book.*                               # (default: true) CRAFT Book
-fe.protection.craft.minecraft.bow.*                                # (default: true) CRAFT Bow
-fe.protection.craft.minecraft.bowl.*                               # (default: true) CRAFT Bowl
-fe.protection.craft.minecraft.bread.*                              # (default: true) CRAFT Bread
-fe.protection.craft.minecraft.brewing_stand.*                      # (default: true) CRAFT Brewing Stand
-fe.protection.craft.minecraft.brick.*                              # (default: true) CRAFT Brick
-fe.protection.craft.minecraft.bucket.*                             # (default: true) CRAFT Bucket
-fe.protection.craft.minecraft.cake.*                               # (default: true) CRAFT Cake
-fe.protection.craft.minecraft.carrot.*                             # (default: true) CRAFT Carrot
-fe.protection.craft.minecraft.carrot_on_a_stick.*                  # (default: true) CRAFT Carrot on a Stick
-fe.protection.craft.minecraft.cauldron.*                           # (default: true) CRAFT Cauldron
-fe.protection.craft.minecraft.chainmail_boots.*                    # (default: true) CRAFT Chain Boots
-fe.protection.craft.minecraft.chainmail_chestplate.*               # (default: true) CRAFT Chain Chestplate
-fe.protection.craft.minecraft.chainmail_helmet.*                   # (default: true) CRAFT Chain Helmet
-fe.protection.craft.minecraft.chainmail_leggings.*                 # (default: true) CRAFT Chain Leggings
-fe.protection.craft.minecraft.chest_minecart.*                     # (default: true) CRAFT Minecart with Chest
-fe.protection.craft.minecraft.chicken.*                            # (default: true) CRAFT Raw Chicken
-fe.protection.craft.minecraft.clay_ball.*                          # (default: true) CRAFT Clay
-fe.protection.craft.minecraft.clock.*                              # (default: true) CRAFT Clock
-fe.protection.craft.minecraft.coal.*                               # (default: true) CRAFT Coal
-fe.protection.craft.minecraft.command_block_minecart.*             # (default: true) CRAFT Minecart with Command Block
-fe.protection.craft.minecraft.comparator.*                         # (default: true) CRAFT Redstone Comparator
-fe.protection.craft.minecraft.compass.*                            # (default: true) CRAFT Compass
-fe.protection.craft.minecraft.cooked_beef.*                        # (default: true) CRAFT Steak
-fe.protection.craft.minecraft.cooked_chicken.*                     # (default: true) CRAFT Cooked Chicken
-fe.protection.craft.minecraft.cooked_fished.*                      # (default: true) CRAFT Cooked Fish
-fe.protection.craft.minecraft.cooked_porkchop.*                    # (default: true) CRAFT Cooked Porkchop
-fe.protection.craft.minecraft.cookie.*                             # (default: true) CRAFT Cookie
-fe.protection.craft.minecraft.diamond.*                            # (default: true) CRAFT Diamond
-fe.protection.craft.minecraft.diamond_axe.*                        # (default: true) CRAFT Diamond Axe
-fe.protection.craft.minecraft.diamond_boots.*                      # (default: true) CRAFT Diamond Boots
-fe.protection.craft.minecraft.diamond_chestplate.*                 # (default: true) CRAFT Diamond Chestplate
-fe.protection.craft.minecraft.diamond_helmet.*                     # (default: true) CRAFT Diamond Helmet
-fe.protection.craft.minecraft.diamond_hoe.*                        # (default: true) CRAFT Diamond Hoe
-fe.protection.craft.minecraft.diamond_horse_armor.*                # (default: true) CRAFT Diamond Horse Armor
-fe.protection.craft.minecraft.diamond_leggings.*                   # (default: true) CRAFT Diamond Leggings
-fe.protection.craft.minecraft.diamond_pickaxe.*                    # (default: true) CRAFT Diamond Pickaxe
-fe.protection.craft.minecraft.diamond_shovel.*                     # (default: true) CRAFT Diamond Shovel
-fe.protection.craft.minecraft.diamond_sword.*                      # (default: true) CRAFT Diamond Sword
-fe.protection.craft.minecraft.dye.*                                # (default: true) CRAFT Ink Sac
-fe.protection.craft.minecraft.egg.*                                # (default: true) CRAFT Egg
-fe.protection.craft.minecraft.emerald.*                            # (default: true) CRAFT Emerald
-fe.protection.craft.minecraft.enchanted_book.*                     # (default: true) CRAFT Enchanted Book
-fe.protection.craft.minecraft.ender_eye.*                          # (default: true) CRAFT Eye of Ender
-fe.protection.craft.minecraft.ender_pearl.*                        # (default: true) CRAFT Ender Pearl
-fe.protection.craft.minecraft.experience_bottle.*                  # (default: true) CRAFT Bottle o' Enchanting
-fe.protection.craft.minecraft.feather.*                            # (default: true) CRAFT Feather
-fe.protection.craft.minecraft.fermented_spider_eye.*               # (default: true) CRAFT Fermented Spider Eye
-fe.protection.craft.minecraft.filled_map.*                         # (default: true) CRAFT Map
-fe.protection.craft.minecraft.fire_charge.*                        # (default: true) CRAFT Fire Charge
-fe.protection.craft.minecraft.firework_charge.*                    # (default: true) CRAFT Firework Star
-fe.protection.craft.minecraft.fireworks.*                          # (default: true) CRAFT Firework Rocket
-fe.protection.craft.minecraft.fish.*                               # (default: true) CRAFT Raw Fish
-fe.protection.craft.minecraft.fishing_rod.*                        # (default: true) CRAFT Fishing Rod
-fe.protection.craft.minecraft.flint.*                              # (default: true) CRAFT Flint
-fe.protection.craft.minecraft.flint_and_steel.*                    # (default: true) CRAFT Flint and Steel
-fe.protection.craft.minecraft.flower_pot.*                         # (default: true) CRAFT Flower Pot
-fe.protection.craft.minecraft.furnace_minecart.*                   # (default: true) CRAFT Minecart with Furnace
-fe.protection.craft.minecraft.ghast_tear.*                         # (default: true) CRAFT Ghast Tear
-fe.protection.craft.minecraft.glass_bottle.*                       # (default: true) CRAFT Glass Bottle
-fe.protection.craft.minecraft.glowstone_dust.*                     # (default: true) CRAFT Glowstone Dust
-fe.protection.craft.minecraft.gold_ingot.*                         # (default: true) CRAFT Gold Ingot
-fe.protection.craft.minecraft.gold_nugget.*                        # (default: true) CRAFT Gold Nugget
-fe.protection.craft.minecraft.golden_apple.*                       # (default: true) CRAFT Golden Apple
-fe.protection.craft.minecraft.golden_axe.*                         # (default: true) CRAFT Golden Axe
-fe.protection.craft.minecraft.golden_boots.*                       # (default: true) CRAFT Golden Boots
-fe.protection.craft.minecraft.golden_carrot.*                      # (default: true) CRAFT Golden Carrot
-fe.protection.craft.minecraft.golden_chestplate.*                  # (default: true) CRAFT Golden Chestplate
-fe.protection.craft.minecraft.golden_helmet.*                      # (default: true) CRAFT Golden Helmet
-fe.protection.craft.minecraft.golden_hoe.*                         # (default: true) CRAFT Golden Hoe
-fe.protection.craft.minecraft.golden_horse_armor.*                 # (default: true) CRAFT Gold Horse Armor
-fe.protection.craft.minecraft.golden_leggings.*                    # (default: true) CRAFT Golden Leggings
-fe.protection.craft.minecraft.golden_pickaxe.*                     # (default: true) CRAFT Golden Pickaxe
-fe.protection.craft.minecraft.golden_shovel.*                      # (default: true) CRAFT Golden Shovel
-fe.protection.craft.minecraft.golden_sword.*                       # (default: true) CRAFT Golden Sword
-fe.protection.craft.minecraft.gunpowder.*                          # (default: true) CRAFT Gunpowder
-fe.protection.craft.minecraft.hopper_minecart.*                    # (default: true) CRAFT Minecart with Hopper
-fe.protection.craft.minecraft.iron_axe.*                           # (default: true) CRAFT Iron Axe
-fe.protection.craft.minecraft.iron_boots.*                         # (default: true) CRAFT Iron Boots
-fe.protection.craft.minecraft.iron_chestplate.*                    # (default: true) CRAFT Iron Chestplate
-fe.protection.craft.minecraft.iron_door.*                          # (default: true) CRAFT Iron Door
-fe.protection.craft.minecraft.iron_helmet.*                        # (default: true) CRAFT Iron Helmet
-fe.protection.craft.minecraft.iron_hoe.*                           # (default: true) CRAFT Iron Hoe
-fe.protection.craft.minecraft.iron_horse_armor.*                   # (default: true) CRAFT Iron Horse Armor
-fe.protection.craft.minecraft.iron_ingot.*                         # (default: true) CRAFT Iron Ingot
-fe.protection.craft.minecraft.iron_leggings.*                      # (default: true) CRAFT Iron Leggings
-fe.protection.craft.minecraft.iron_pickaxe.*                       # (default: true) CRAFT Iron Pickaxe
-fe.protection.craft.minecraft.iron_shovel.*                        # (default: true) CRAFT Iron Shovel
-fe.protection.craft.minecraft.iron_sword.*                         # (default: true) CRAFT Iron Sword
-fe.protection.craft.minecraft.item_frame.*                         # (default: true) CRAFT Item Frame
-fe.protection.craft.minecraft.lava_bucket.*                        # (default: true) CRAFT Lava Bucket
-fe.protection.craft.minecraft.lead.*                               # (default: true) CRAFT Lead
-fe.protection.craft.minecraft.leather.*                            # (default: true) CRAFT Leather
-fe.protection.craft.minecraft.leather_boots.*                      # (default: true) CRAFT Leather Boots
-fe.protection.craft.minecraft.leather_chestplate.*                 # (default: true) CRAFT Leather Tunic
-fe.protection.craft.minecraft.leather_helmet.*                     # (default: true) CRAFT Leather Cap
-fe.protection.craft.minecraft.leather_leggings.*                   # (default: true) CRAFT Leather Pants
-fe.protection.craft.minecraft.magma_cream.*                        # (default: true) CRAFT Magma Cream
-fe.protection.craft.minecraft.map.*                                # (default: true) CRAFT Empty Map
-fe.protection.craft.minecraft.melon.*                              # (default: true) CRAFT Melon
-fe.protection.craft.minecraft.melon_seeds.*                        # (default: true) CRAFT Melon Seeds
-fe.protection.craft.minecraft.milk_bucket.*                        # (default: true) CRAFT Milk
-fe.protection.craft.minecraft.minecart.*                           # (default: true) CRAFT Minecart
-fe.protection.craft.minecraft.mushroom_stew.*                      # (default: true) CRAFT Mushroom Stew
-fe.protection.craft.minecraft.name_tag.*                           # (default: true) CRAFT Name Tag
-fe.protection.craft.minecraft.nether_star.*                        # (default: true) CRAFT Nether Star
-fe.protection.craft.minecraft.nether_wart.*                        # (default: true) CRAFT Nether Wart
-fe.protection.craft.minecraft.netherbrick.*                        # (default: true) CRAFT Nether Brick
-fe.protection.craft.minecraft.painting.*                           # (default: true) CRAFT Painting
-fe.protection.craft.minecraft.paper.*                              # (default: true) CRAFT Paper
-fe.protection.craft.minecraft.poisonous_potato.*                   # (default: true) CRAFT Poisonous Potato
-fe.protection.craft.minecraft.porkchop.*                           # (default: true) CRAFT Raw Porkchop
-fe.protection.craft.minecraft.potato.*                             # (default: true) CRAFT Potato
-fe.protection.craft.minecraft.potion.*                             # (default: true) CRAFT Water Bottle
-fe.protection.craft.minecraft.pumpkin_pie.*                        # (default: true) CRAFT Pumpkin Pie
-fe.protection.craft.minecraft.pumpkin_seeds.*                      # (default: true) CRAFT Pumpkin Seeds
-fe.protection.craft.minecraft.quartz.*                             # (default: true) CRAFT Nether Quartz
-fe.protection.craft.minecraft.record_11.*                          # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_13.*                          # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_blocks.*                      # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_cat.*                         # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_chirp.*                       # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_far.*                         # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_mall.*                        # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_mellohi.*                     # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_stal.*                        # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_strad.*                       # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_wait.*                        # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.record_ward.*                        # (default: true) CRAFT Music Disc
-fe.protection.craft.minecraft.redstone.*                           # (default: true) CRAFT Redstone
-fe.protection.craft.minecraft.reeds.*                              # (default: true) CRAFT Sugar Canes
-fe.protection.craft.minecraft.repeater.*                           # (default: true) CRAFT Redstone Repeater
-fe.protection.craft.minecraft.rotten_flesh.*                       # (default: true) CRAFT Rotten Flesh
-fe.protection.craft.minecraft.saddle.*                             # (default: true) CRAFT Saddle
-fe.protection.craft.minecraft.shears.*                             # (default: true) CRAFT Shears
-fe.protection.craft.minecraft.sign.*                               # (default: true) CRAFT Sign
-fe.protection.craft.minecraft.skull.*                              # (default: true) CRAFT Skeleton Skull
-fe.protection.craft.minecraft.slime_ball.*                         # (default: true) CRAFT Slimeball
-fe.protection.craft.minecraft.snowball.*                           # (default: true) CRAFT Snowball
-fe.protection.craft.minecraft.spawn_egg.*                          # (default: true) CRAFT Spawn
-fe.protection.craft.minecraft.speckled_melon.*                     # (default: true) CRAFT Glistering Melon
-fe.protection.craft.minecraft.spider_eye.*                         # (default: true) CRAFT Spider Eye
-fe.protection.craft.minecraft.stick.*                              # (default: true) CRAFT Stick
-fe.protection.craft.minecraft.stone_axe.*                          # (default: true) CRAFT Stone Axe
-fe.protection.craft.minecraft.stone_hoe.*                          # (default: true) CRAFT Stone Hoe
-fe.protection.craft.minecraft.stone_pickaxe.*                      # (default: true) CRAFT Stone Pickaxe
-fe.protection.craft.minecraft.stone_shovel.*                       # (default: true) CRAFT Stone Shovel
-fe.protection.craft.minecraft.stone_sword.*                        # (default: true) CRAFT Stone Sword
-fe.protection.craft.minecraft.string.*                             # (default: true) CRAFT String
-fe.protection.craft.minecraft.sugar.*                              # (default: true) CRAFT Sugar
-fe.protection.craft.minecraft.tnt_minecart.*                       # (default: true) CRAFT Minecart with TNT
-fe.protection.craft.minecraft.water_bucket.*                       # (default: true) CRAFT Water Bucket
-fe.protection.craft.minecraft.wheat.*                              # (default: true) CRAFT Wheat
-fe.protection.craft.minecraft.wheat_seeds.*                        # (default: true) CRAFT Seeds
-fe.protection.craft.minecraft.wooden_axe.*                         # (default: true) CRAFT Wooden Axe
-fe.protection.craft.minecraft.wooden_door.*                        # (default: true) CRAFT Wooden Door
-fe.protection.craft.minecraft.wooden_hoe.*                         # (default: true) CRAFT Wooden Hoe
-fe.protection.craft.minecraft.wooden_pickaxe.*                     # (default: true) CRAFT Wooden Pickaxe
-fe.protection.craft.minecraft.wooden_shovel.*                      # (default: true) CRAFT Wooden Shovel
-fe.protection.craft.minecraft.wooden_sword.*                       # (default: true) CRAFT Wooden Sword
-fe.protection.craft.minecraft.writable_book.*                      # (default: true) CRAFT Book and Quill
-fe.protection.craft.minecraft.written_book.*                       # (default: true) CRAFT Written Book
 fe.protection.damageby.*                                           # (default: true) Allow getting hurt by entities
 fe.protection.damageby.EntityBlaze                                 # (default: true) 
 fe.protection.damageby.EntityChicken                               # (default: true) 
