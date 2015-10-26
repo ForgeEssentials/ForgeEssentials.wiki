@@ -10,39 +10,157 @@
 
 ````
 #// ------------ PERMISSIONS LIST ---------- \\#
-#// --------------- 19.07 06:02 ------------ \\#
-#// ----------- Total amount: 1365 --------- \\#
+#// --------------- 30.09 02:41 ------------ \\#
+#// ----------- Total amount: 1866 --------- \\#
 #// ---------------------------------------- \\#
+can_claim_plot                                                     # (default: true) Permission for Pattern command /giveplot
+command..s                                                         # (default: true) 
+command./                                                          # (default: true) 
+command./calc                                                      # (default: true) 
+command./center                                                    # (default: true) 
+command./chunk                                                     # (default: true) 
+command./clearhistory                                              # (default: true) 
+command./contract                                                  # (default: true) 
+command./copy                                                      # (default: true) 
+command./count                                                     # (default: true) 
+command./curve                                                     # (default: true) 
+command./cut                                                       # (default: true) 
+command./cyl                                                       # (default: true) 
+command./deform                                                    # (default: true) 
+command./distr                                                     # (default: true) 
+command./drain                                                     # (default: true) 
+command./ex                                                        # (default: true) 
+command./expand                                                    # (default: true) 
+command./faces                                                     # (default: true) 
+command./fast                                                      # (default: true) 
+command./fill                                                      # (default: true) 
+command./fillr                                                     # (default: true) 
+command./fixlava                                                   # (default: true) 
+command./fixwater                                                  # (default: true) 
+command./flip                                                      # (default: true) 
+command./flora                                                     # (default: true) 
+command./forest                                                    # (default: true) 
+command./generate                                                  # (default: true) 
+command./generatebiome                                             # (default: true) 
+command./gmask                                                     # (default: true) 
+command./green                                                     # (default: true) 
+command./hcyl                                                      # (default: true) 
+command./help                                                      # (default: true) 
+command./hollow                                                    # (default: true) 
+command./hpos1                                                     # (default: true) 
+command./hpos2                                                     # (default: true) 
+command./hpyramid                                                  # (default: true) 
+command./hsphere                                                   # (default: true) 
+command./inset                                                     # (default: true) 
+command./limit                                                     # (default: true) 
+command./line                                                      # (default: true) 
+command./load                                                      # (default: true) 
+command./move                                                      # (default: true) 
+command./naturalize                                                # (default: true) 
+command./outset                                                    # (default: true) 
+command./overlay                                                   # (default: true) 
+command./paste                                                     # (default: true) 
+command./pos1                                                      # (default: true) 
+command./pos2                                                      # (default: true) 
+command./pyramid                                                   # (default: true) 
+command./redo                                                      # (default: true) 
+command./regen                                                     # (default: true) 
+command./removeabove                                               # (default: true) 
+command./removebelow                                               # (default: true) 
+command./removenear                                                # (default: true) 
+command./replace                                                   # (default: true) 
+command./replacenear                                               # (default: true) 
+command./rotate                                                    # (default: true) 
+command./save                                                      # (default: true) 
+command./searchitem                                                # (default: true) 
+command./sel                                                       # (default: true) 
+command./set                                                       # (default: true) 
+command./setbiome                                                  # (default: true) 
+command./shift                                                     # (default: true) 
+command./size                                                      # (default: true) 
+command./smooth                                                    # (default: true) 
+command./snow                                                      # (default: true) 
+command./sphere                                                    # (default: true) 
+command./stack                                                     # (default: true) 
+command./thaw                                                      # (default: true) 
+command./toggleplace                                               # (default: true) 
+command./undo                                                      # (default: true) 
+command./walls                                                     # (default: true) 
+command./wand                                                      # (default: true) 
 command.achievement                                                # (OP only: true) 
+command.ascend                                                     # (default: true) 
+command.biomeinfo                                                  # (default: true) 
+command.biomelist                                                  # (default: true) 
+command.brush                                                      # (default: true) 
+command.butcher                                                    # (default: true) 
+command.ceil                                                       # (default: true) 
+command.chunkinfo                                                  # (default: true) 
 command.clear                                                      # (OP only: true) 
+command.clearclipboard                                             # (default: true) 
+command.cs                                                         # (default: true) 
+command.cycler                                                     # (default: true) 
 command.debug                                                      # (OP only: true) 
 command.defaultgamemode                                            # (OP only: true) 
+command.delchunks                                                  # (default: true) 
+command.deltree                                                    # (default: true) 
+command.descend                                                    # (default: true) 
 command.difficulty                                                 # (OP only: true) 
 command.effect                                                     # (OP only: true) 
+command.farwand                                                    # (default: true) 
+command.floodfill                                                  # (default: true) 
+command.forestgen                                                  # (default: true) 
 command.forge                                                      # (OP only: true) 
+command.freeplot                                                   # (default: true) 
 command.gamerule                                                   # (OP only: true) 
 command.give                                                       # (OP only: true) 
+command.giveplot                                                   # (default: true) 
 command.god                                                        # (default: true) 
-command.help                                                       # (default: true) 
+command.info                                                       # (default: true) 
+command.jail                                                       # (OP only: true) 
+command.jumpto                                                     # (default: true) 
+command.listchunks                                                 # (default: true) 
+command.lrbuild                                                    # (default: true) 
+command.mask                                                       # (default: true) 
+command.mat                                                        # (default: true) 
 command.me                                                         # (default: true) 
+command.none                                                       # (default: true) 
 command.playsound                                                  # (OP only: true) 
 command.publish                                                    # (OP only: true) 
+command.pumpkins                                                   # (default: true) 
+command.range                                                      # (default: true) 
+command.remove                                                     # (default: true) 
+command.repl                                                       # (default: true) 
+command.restore                                                    # (default: true) 
 command.say                                                        # (OP only: true) 
+command.schematic                                                  # (default: true) 
 command.scoreboard                                                 # (OP only: true) 
 command.seed                                                       # (OP only: true) 
 command.setblock                                                   # (OP only: true) 
 command.setworldspawn                                              # (OP only: true) 
+command.size                                                       # (default: true) 
+command.snapshot                                                   # (default: true) 
 command.spawnpoint                                                 # (OP only: true) 
 command.spreadplayers                                              # (OP only: true) 
 command.summon                                                     # (OP only: true) 
+command.superpickaxe                                               # (default: true) 
 command.tell                                                       # (default: true) 
 command.tellraw                                                    # (OP only: true) 
+command.test                                                       # (OP only: true) 
 command.testfor                                                    # (OP only: true) 
 command.testforblock                                               # (OP only: true) 
+command.thru                                                       # (default: true) 
 command.toggledownfall                                             # (OP only: true) 
+command.toggleeditwand                                             # (default: true) 
+command.tool                                                       # (default: true) 
+command.tree                                                       # (default: true) 
+command.unstuck                                                    # (default: true) 
+command.up                                                         # (default: true) 
+command.worldedit                                                  # (default: true) 
 command.xp                                                         # (OP only: true) 
+commandblock                                                       # (OP only: true) 
 fe.afterlife                                                       # Permissions for afterlife configuration
 fe.afterlife.deathchest                                            # (default: true) Allow creation of deathchests
+fe.afterlife.deathchest.block                                      # (default: ) If set, use this block ID for graves
 fe.afterlife.deathchest.bypass                                     # (OP only: true) Bypass grave protection
 fe.afterlife.deathchest.fence                                      # (default: true) Put the skull on a spike
 fe.afterlife.deathchest.safetime                                   # (default: 300) Time in seconds a grave is protected. After this time anyone can take all stuff
@@ -50,9 +168,11 @@ fe.afterlife.deathchest.xp                                         # (default: 0
 fe.afterlife.debuffs                                               # Potion effects to apply on respawn (comma separated list of id:duration:amplifier)
 fe.afterlife.food                                                  # Respawn food
 fe.afterlife.hp                                                    # Respawn HP
+fe.backup.command                                                  # (OP only: true) 
 fe.backup.notify                                                   # (OP only: true) Backup notification permission
 fe.chat                                                            # Chat permissions
 fe.chat.chat                                                       # (default: true) Allow players to use the public chat
+fe.chat.groupmessage                                               # (default: true) 
 fe.chat.irc                                                        # (default: true) 
 fe.chat.ircbot                                                     # (OP only: true) 
 fe.chat.ircpm                                                      # (default: true) 
@@ -73,7 +193,7 @@ fe.commands.afk                                                    # (default: t
 fe.commands.afk.announce                                           # (default: true) 
 fe.commands.afk.autokick                                           # (default: false) Automatically kick a player, when he is AFK
 fe.commands.afk.autotime                                           # (default: 480) Auto afk time in seconds. Set to 0 to disable.
-fe.commands.afk.warmup                                             # (default: 10) Time a player needs to wait before he can go afk with /afk
+fe.commands.afk.warmup                                             # (default: 20) Time a player needs to wait before he can go afk with /afk
 fe.commands.bind                                                   # (OP only: true) 
 fe.commands.biome                                                  # (OP only: true) 
 fe.commands.bubble                                                 # (OP only: true) 
@@ -86,6 +206,7 @@ fe.commands.dechant                                                # (OP only: t
 fe.commands.doas                                                   # (OP only: true) 
 fe.commands.doas.console                                           # (OP only: true) 
 fe.commands.drop                                                   # (OP only: true) 
+fe.commands.duplicate                                              # (OP only: true) 
 fe.commands.enchant                                                # (OP only: true) 
 fe.commands.enderchest                                             # (OP only: true) 
 fe.commands.febutcher                                              # (OP only: true) 
@@ -94,10 +215,12 @@ fe.commands.fly                                                    # (OP only: t
 fe.commands.gamemode                                               # (OP only: true) 
 fe.commands.gamemode.others                                        # (OP only: true) 
 fe.commands.getcommandbook                                         # (default: true) 
+fe.commands.god                                                    # (OP only: true) Permission for Pattern command /god
 fe.commands.heal                                                   # (OP only: true) 
 fe.commands.heal.others                                            # (OP only: true) 
 fe.commands.help                                                   # (default: true) 
 fe.commands.invsee                                                 # (OP only: true) 
+fe.commands.jump.tool                                              # (OP only: true) Allow jumping with a tool (default compass)
 fe.commands.kill                                                   # (OP only: true) 
 fe.commands.kill.others                                            # (OP only: true) 
 fe.commands.kit                                                    # (default: true) 
@@ -110,7 +233,7 @@ fe.commands.potion                                                 # (OP only: t
 fe.commands.potion.others                                          # (OP only: true) 
 fe.commands.pregen                                                 # (OP only: true) 
 fe.commands.push                                                   # (default: true) 
-fe.commands.remove                                                 # (OP only: true) 
+fe.commands.reach                                                  # (OP only: true) 
 fe.commands.rename                                                 # (OP only: true) 
 fe.commands.repair                                                 # (OP only: true) 
 fe.commands.repair.others                                          # (OP only: true) 
@@ -123,19 +246,22 @@ fe.commands.speed                                                  # (OP only: t
 fe.commands.tempban                                                # (OP only: true) 
 fe.commands.time                                                   # (OP only: true) 
 fe.commands.uuid                                                   # (OP only: true) 
+fe.commands.vanish                                                 # (OP only: true) 
+fe.commands.vanish.others                                          # (OP only: true) Allow to vanish other players
 fe.commands.virtualchest                                           # (OP only: true) 
 fe.commands.weather                                                # (OP only: true) 
 fe.core.info                                                       # (OP only: true) 
 fe.core.memUsageMsg                                                # (OP only: true) 
 fe.core.pos.wand                                                   # (default: true) 
 fe.core.versioninfo                                                # (OP only: true) Shows notification to the player if FE version is outdated
-fe.economy.command.calcpricelist                                   # (OP only: true) 
 fe.economy.command.paidcommand                                     # (default: false) 
 fe.economy.command.pay                                             # (default: true) 
 fe.economy.command.sell                                            # (default: true) 
-fe.economy.command.soldcommand                                     # (default: false) 
+fe.economy.command.sellcommand                                     # (OP only: true) 
+fe.economy.command.sellprice                                       # (OP only: true) 
 fe.economy.command.trade                                           # (default: true) 
 fe.economy.command.wallet                                          # (default: true) 
+fe.economy.command.wallet.modify                                   # (OP only: true) Allows modifying wallets
 fe.economy.currency                                                # (default: coins) Name of currency (plural)
 fe.economy.currency.singular                                       # (default: coin) Name of currency (singular)
 fe.economy.deathtoll                                               # (default: ) Penalty for players to pay when they die. If set to lesser than 1, value is taken as a factor of the player's wallet balance.
@@ -145,6 +271,7 @@ fe.economy.plot.command                                            # (default: t
 fe.economy.plot.command.buy                                        # (default: true) Allows buying plots
 fe.economy.plot.command.claim                                      # (default: true) Allows to claim plots in exchange for money
 fe.economy.plot.command.define                                     # (OP only: true) Allows to define plots without paying
+fe.economy.plot.command.delete                                     # (OP only: true) Allows a player to delete plots.
 fe.economy.plot.command.list                                       # (default: true) Allows listing plots
 fe.economy.plot.command.list.all                                   # (OP only: true) List all plots
 fe.economy.plot.command.list.own                                   # (default: true) List own plots
@@ -152,7 +279,7 @@ fe.economy.plot.command.list.sale                                  # (default: t
 fe.economy.plot.command.mods                                       # (OP only: true) Allows managing plot administrators
 fe.economy.plot.command.perms                                      # (OP only: true) Control plot settings
 fe.economy.plot.command.sell                                       # (OP only: true) Allows selling plots
-fe.economy.plot.command.set                                        # (OP only: true) Control plot settings
+fe.economy.plot.command.set.*                                      # (OP only: true) Control plot settings
 fe.economy.plot.command.set.build                                  # (OP only: true) Control build permissions
 fe.economy.plot.command.set.chest                                  # (OP only: true) Control chest permissions
 fe.economy.plot.command.set.interact                               # (OP only: true) Control interaction permissions
@@ -164,16 +291,34 @@ fe.economy.plot.data.name                                          # (default: @
 fe.economy.plot.data.price                                         # Price that the plot can be bought for by other players (sell offer)
 fe.economy.plot.limit.count                                        # (default: 20) Maximum number of plots a player can claim
 fe.economy.plot.limit.size                                         # Maximum total size of all plots a player can claim
-fe.economy.plot.price                                              # (default: 1) Price multiplier for plots (plot size will be multiplied with this value)
+fe.economy.plot.price                                              # (default: 0) Price multiplier for plots (plot size will be multiplied with this value)
 fe.economy.plot.size.max                                           # Maximum size of one plot axis
 fe.economy.plot.size.min                                           # (default: 3) Minimum size of one plot axis
 fe.economy.price                                                   # Default prices for items in economy
+fe.economy.shop                                                    # Shop permissions
+fe.economy.shop.create                                             # (OP only: true) Allow creating shops
+fe.economy.shop.destroy                                            # (OP only: true) Allow destroying shops
+fe.economy.shop.use                                                # (default: true) Allow usage of shops
 fe.economy.startbudget                                             # (default: 100) Starting amount of money for players
-fe.economy.xpmultiplier                                            # (default: 1) XP to currency conversion rate (integer, a zombie drops around 5 XP, 0 to disable)
+fe.economy.xpmultiplier                                            # (default: 0) XP to currency conversion rate (integer, a zombie drops around 5 XP, 0 to disable)
+fe.faction                                                         # (default: true) Faction permissions
+fe.faction.ally                                                    # (OP only: true) Allows controlling faction allies
+fe.faction.bonus                                                   # (OP only: true) Allows controlling faction bonuses
+fe.faction.create                                                  # (default: true) Allows creating factions
+fe.faction.data.locked                                             # (default: false) Locks a faction so players can only join on invitation
+fe.faction.data.name                                               # Faction name (if this permission is set and the group name starts with "faction_", a group is considered a faction)
+fe.faction.delete                                                  # (OP only: true) Allows to delete a faction
+fe.faction.friendlyfire                                            # (OP only: true) Allows controlling friendly fire setting
+fe.faction.invite                                                  # (default: true) Allows inviting other players to a faction
+fe.faction.join                                                    # (default: true) Allows joining factions
+fe.faction.join.any                                                # (OP only: true) Allows joining even locked factions
+fe.faction.leave                                                   # (default: true) Allows to leave factions
+fe.faction.list                                                    # (default: true) List existing factions
+fe.faction.members.*                                               # (OP only: true) Control members
 fe.internal                                                        # Internal permissions - DO NOT TOUCH THESE UNLESS YOU KNOW WHAT YOU DO (WHICH YOU DON'T!)
 fe.internal.group                                                  # (optional) Permission to keep groups saved, even if they have no permissions set.
-fe.internal.group.id                                               # Group ID
 fe.internal.group.includes                                         # Groups that are included using the included group's priority
+fe.internal.group.name                                             # Group name for display purposes
 fe.internal.group.parents                                          # Groups that are included using the including group's priority
 fe.internal.group.priority                                         # Group priority
 fe.internal.group.promotion                                        # (default: false) Unlock this group for promotion with /promote
@@ -188,6 +333,7 @@ fe.internal.spawn.location                                         # Player spaw
 fe.internal.suffix                                                 # Suffix property node
 fe.internal.zone.entry                                             # Zone entry message
 fe.internal.zone.exit                                              # Zone exit message
+fe.mapper.command                                                  # (OP only: true) 
 fe.multiworld                                                      # (OP only: true) 
 fe.multiworld.delete                                               # (OP only: true) 
 fe.multiworld.list                                                 # (default: true) 
@@ -207,6 +353,7 @@ fe.perm.list.groups                                                # (OP only: t
 fe.perm.list.perms                                                 # (default: true) Allow listing all permissions affecting current user
 fe.perm.list.users                                                 # (OP only: true) Allow listing users
 fe.perm.list.zones                                                 # (OP only: true) Allow listing zones
+fe.perm.permitem                                                   # (OP only: true) 
 fe.perm.promote                                                    # (OP only: true) 
 fe.perm.reload                                                     # (OP only: true) Allow reloading changed permission files
 fe.perm.save                                                       # (OP only: true) Allow force-saving permission files
@@ -226,8 +373,179 @@ fe.pl.cmd.rollback                                                 # (OP only: t
 fe.pl.wand                                                         # (OP only: true) Allow usage of player loggger wand (clock)
 fe.protection.cmd.itemperm                                         # (default: true) 
 fe.protection.cmd.protectdebug                                     # (default: true) 
-fe.protection.cmd.upgradeoldpermissions                            # (OP only: true) 
-fe.protection.damageby                                             # (default: true) Allow getting hurt by entities
+fe.protection.craft.*                                              # (default: true) Allow crafting of items. Not necessarily works with modded crafting tables
+fe.protection.craft.minecraft.apple.*                              # (default: true) CRAFT Apple
+fe.protection.craft.minecraft.arrow.*                              # (default: true) CRAFT Arrow
+fe.protection.craft.minecraft.baked_potato.*                       # (default: true) CRAFT Baked Potato
+fe.protection.craft.minecraft.bed.*                                # (default: true) CRAFT Bed
+fe.protection.craft.minecraft.beef.*                               # (default: true) CRAFT Raw Beef
+fe.protection.craft.minecraft.blaze_powder.*                       # (default: true) CRAFT Blaze Powder
+fe.protection.craft.minecraft.blaze_rod.*                          # (default: true) CRAFT Blaze Rod
+fe.protection.craft.minecraft.boat.*                               # (default: true) CRAFT Boat
+fe.protection.craft.minecraft.bone.*                               # (default: true) CRAFT Bone
+fe.protection.craft.minecraft.book.*                               # (default: true) CRAFT Book
+fe.protection.craft.minecraft.bow.*                                # (default: true) CRAFT Bow
+fe.protection.craft.minecraft.bowl.*                               # (default: true) CRAFT Bowl
+fe.protection.craft.minecraft.bread.*                              # (default: true) CRAFT Bread
+fe.protection.craft.minecraft.brewing_stand.*                      # (default: true) CRAFT Brewing Stand
+fe.protection.craft.minecraft.brick.*                              # (default: true) CRAFT Brick
+fe.protection.craft.minecraft.bucket.*                             # (default: true) CRAFT Bucket
+fe.protection.craft.minecraft.cake.*                               # (default: true) CRAFT Cake
+fe.protection.craft.minecraft.carrot.*                             # (default: true) CRAFT Carrot
+fe.protection.craft.minecraft.carrot_on_a_stick.*                  # (default: true) CRAFT Carrot on a Stick
+fe.protection.craft.minecraft.cauldron.*                           # (default: true) CRAFT Cauldron
+fe.protection.craft.minecraft.chainmail_boots.*                    # (default: true) CRAFT Chain Boots
+fe.protection.craft.minecraft.chainmail_chestplate.*               # (default: true) CRAFT Chain Chestplate
+fe.protection.craft.minecraft.chainmail_helmet.*                   # (default: true) CRAFT Chain Helmet
+fe.protection.craft.minecraft.chainmail_leggings.*                 # (default: true) CRAFT Chain Leggings
+fe.protection.craft.minecraft.chest_minecart.*                     # (default: true) CRAFT Minecart with Chest
+fe.protection.craft.minecraft.chicken.*                            # (default: true) CRAFT Raw Chicken
+fe.protection.craft.minecraft.clay_ball.*                          # (default: true) CRAFT Clay
+fe.protection.craft.minecraft.clock.*                              # (default: true) CRAFT Clock
+fe.protection.craft.minecraft.coal.*                               # (default: true) CRAFT Coal
+fe.protection.craft.minecraft.command_block_minecart.*             # (default: true) CRAFT Minecart with Command Block
+fe.protection.craft.minecraft.comparator.*                         # (default: true) CRAFT Redstone Comparator
+fe.protection.craft.minecraft.compass.*                            # (default: true) CRAFT Compass
+fe.protection.craft.minecraft.cooked_beef.*                        # (default: true) CRAFT Steak
+fe.protection.craft.minecraft.cooked_chicken.*                     # (default: true) CRAFT Cooked Chicken
+fe.protection.craft.minecraft.cooked_fished.*                      # (default: true) CRAFT Cooked Fish
+fe.protection.craft.minecraft.cooked_porkchop.*                    # (default: true) CRAFT Cooked Porkchop
+fe.protection.craft.minecraft.cookie.*                             # (default: true) CRAFT Cookie
+fe.protection.craft.minecraft.diamond.*                            # (default: true) CRAFT Diamond
+fe.protection.craft.minecraft.diamond_axe.*                        # (default: true) CRAFT Diamond Axe
+fe.protection.craft.minecraft.diamond_boots.*                      # (default: true) CRAFT Diamond Boots
+fe.protection.craft.minecraft.diamond_chestplate.*                 # (default: true) CRAFT Diamond Chestplate
+fe.protection.craft.minecraft.diamond_helmet.*                     # (default: true) CRAFT Diamond Helmet
+fe.protection.craft.minecraft.diamond_hoe.*                        # (default: true) CRAFT Diamond Hoe
+fe.protection.craft.minecraft.diamond_horse_armor.*                # (default: true) CRAFT Diamond Horse Armor
+fe.protection.craft.minecraft.diamond_leggings.*                   # (default: true) CRAFT Diamond Leggings
+fe.protection.craft.minecraft.diamond_pickaxe.*                    # (default: true) CRAFT Diamond Pickaxe
+fe.protection.craft.minecraft.diamond_shovel.*                     # (default: true) CRAFT Diamond Shovel
+fe.protection.craft.minecraft.diamond_sword.*                      # (default: true) CRAFT Diamond Sword
+fe.protection.craft.minecraft.dye.*                                # (default: true) CRAFT Ink Sac
+fe.protection.craft.minecraft.egg.*                                # (default: true) CRAFT Egg
+fe.protection.craft.minecraft.emerald.*                            # (default: true) CRAFT Emerald
+fe.protection.craft.minecraft.enchanted_book.*                     # (default: true) CRAFT Enchanted Book
+fe.protection.craft.minecraft.ender_eye.*                          # (default: true) CRAFT Eye of Ender
+fe.protection.craft.minecraft.ender_pearl.*                        # (default: true) CRAFT Ender Pearl
+fe.protection.craft.minecraft.experience_bottle.*                  # (default: true) CRAFT Bottle o' Enchanting
+fe.protection.craft.minecraft.feather.*                            # (default: true) CRAFT Feather
+fe.protection.craft.minecraft.fermented_spider_eye.*               # (default: true) CRAFT Fermented Spider Eye
+fe.protection.craft.minecraft.filled_map.*                         # (default: true) CRAFT Map
+fe.protection.craft.minecraft.fire_charge.*                        # (default: true) CRAFT Fire Charge
+fe.protection.craft.minecraft.firework_charge.*                    # (default: true) CRAFT Firework Star
+fe.protection.craft.minecraft.fireworks.*                          # (default: true) CRAFT Firework Rocket
+fe.protection.craft.minecraft.fish.*                               # (default: true) CRAFT Raw Fish
+fe.protection.craft.minecraft.fishing_rod.*                        # (default: true) CRAFT Fishing Rod
+fe.protection.craft.minecraft.flint.*                              # (default: true) CRAFT Flint
+fe.protection.craft.minecraft.flint_and_steel.*                    # (default: true) CRAFT Flint and Steel
+fe.protection.craft.minecraft.flower_pot.*                         # (default: true) CRAFT Flower Pot
+fe.protection.craft.minecraft.furnace_minecart.*                   # (default: true) CRAFT Minecart with Furnace
+fe.protection.craft.minecraft.ghast_tear.*                         # (default: true) CRAFT Ghast Tear
+fe.protection.craft.minecraft.glass_bottle.*                       # (default: true) CRAFT Glass Bottle
+fe.protection.craft.minecraft.glowstone_dust.*                     # (default: true) CRAFT Glowstone Dust
+fe.protection.craft.minecraft.gold_ingot.*                         # (default: true) CRAFT Gold Ingot
+fe.protection.craft.minecraft.gold_nugget.*                        # (default: true) CRAFT Gold Nugget
+fe.protection.craft.minecraft.golden_apple.*                       # (default: true) CRAFT Golden Apple
+fe.protection.craft.minecraft.golden_axe.*                         # (default: true) CRAFT Golden Axe
+fe.protection.craft.minecraft.golden_boots.*                       # (default: true) CRAFT Golden Boots
+fe.protection.craft.minecraft.golden_carrot.*                      # (default: true) CRAFT Golden Carrot
+fe.protection.craft.minecraft.golden_chestplate.*                  # (default: true) CRAFT Golden Chestplate
+fe.protection.craft.minecraft.golden_helmet.*                      # (default: true) CRAFT Golden Helmet
+fe.protection.craft.minecraft.golden_hoe.*                         # (default: true) CRAFT Golden Hoe
+fe.protection.craft.minecraft.golden_horse_armor.*                 # (default: true) CRAFT Gold Horse Armor
+fe.protection.craft.minecraft.golden_leggings.*                    # (default: true) CRAFT Golden Leggings
+fe.protection.craft.minecraft.golden_pickaxe.*                     # (default: true) CRAFT Golden Pickaxe
+fe.protection.craft.minecraft.golden_shovel.*                      # (default: true) CRAFT Golden Shovel
+fe.protection.craft.minecraft.golden_sword.*                       # (default: true) CRAFT Golden Sword
+fe.protection.craft.minecraft.gunpowder.*                          # (default: true) CRAFT Gunpowder
+fe.protection.craft.minecraft.hopper_minecart.*                    # (default: true) CRAFT Minecart with Hopper
+fe.protection.craft.minecraft.iron_axe.*                           # (default: true) CRAFT Iron Axe
+fe.protection.craft.minecraft.iron_boots.*                         # (default: true) CRAFT Iron Boots
+fe.protection.craft.minecraft.iron_chestplate.*                    # (default: true) CRAFT Iron Chestplate
+fe.protection.craft.minecraft.iron_door.*                          # (default: true) CRAFT Iron Door
+fe.protection.craft.minecraft.iron_helmet.*                        # (default: true) CRAFT Iron Helmet
+fe.protection.craft.minecraft.iron_hoe.*                           # (default: true) CRAFT Iron Hoe
+fe.protection.craft.minecraft.iron_horse_armor.*                   # (default: true) CRAFT Iron Horse Armor
+fe.protection.craft.minecraft.iron_ingot.*                         # (default: true) CRAFT Iron Ingot
+fe.protection.craft.minecraft.iron_leggings.*                      # (default: true) CRAFT Iron Leggings
+fe.protection.craft.minecraft.iron_pickaxe.*                       # (default: true) CRAFT Iron Pickaxe
+fe.protection.craft.minecraft.iron_shovel.*                        # (default: true) CRAFT Iron Shovel
+fe.protection.craft.minecraft.iron_sword.*                         # (default: true) CRAFT Iron Sword
+fe.protection.craft.minecraft.item_frame.*                         # (default: true) CRAFT Item Frame
+fe.protection.craft.minecraft.lava_bucket.*                        # (default: true) CRAFT Lava Bucket
+fe.protection.craft.minecraft.lead.*                               # (default: true) CRAFT Lead
+fe.protection.craft.minecraft.leather.*                            # (default: true) CRAFT Leather
+fe.protection.craft.minecraft.leather_boots.*                      # (default: true) CRAFT Leather Boots
+fe.protection.craft.minecraft.leather_chestplate.*                 # (default: true) CRAFT Leather Tunic
+fe.protection.craft.minecraft.leather_helmet.*                     # (default: true) CRAFT Leather Cap
+fe.protection.craft.minecraft.leather_leggings.*                   # (default: true) CRAFT Leather Pants
+fe.protection.craft.minecraft.magma_cream.*                        # (default: true) CRAFT Magma Cream
+fe.protection.craft.minecraft.map.*                                # (default: true) CRAFT Empty Map
+fe.protection.craft.minecraft.melon.*                              # (default: true) CRAFT Melon
+fe.protection.craft.minecraft.melon_seeds.*                        # (default: true) CRAFT Melon Seeds
+fe.protection.craft.minecraft.milk_bucket.*                        # (default: true) CRAFT Milk
+fe.protection.craft.minecraft.minecart.*                           # (default: true) CRAFT Minecart
+fe.protection.craft.minecraft.mushroom_stew.*                      # (default: true) CRAFT Mushroom Stew
+fe.protection.craft.minecraft.name_tag.*                           # (default: true) CRAFT Name Tag
+fe.protection.craft.minecraft.nether_star.*                        # (default: true) CRAFT Nether Star
+fe.protection.craft.minecraft.nether_wart.*                        # (default: true) CRAFT Nether Wart
+fe.protection.craft.minecraft.netherbrick.*                        # (default: true) CRAFT Nether Brick
+fe.protection.craft.minecraft.painting.*                           # (default: true) CRAFT Painting
+fe.protection.craft.minecraft.paper.*                              # (default: true) CRAFT Paper
+fe.protection.craft.minecraft.poisonous_potato.*                   # (default: true) CRAFT Poisonous Potato
+fe.protection.craft.minecraft.porkchop.*                           # (default: true) CRAFT Raw Porkchop
+fe.protection.craft.minecraft.potato.*                             # (default: true) CRAFT Potato
+fe.protection.craft.minecraft.potion.*                             # (default: true) CRAFT Water Bottle
+fe.protection.craft.minecraft.pumpkin_pie.*                        # (default: true) CRAFT Pumpkin Pie
+fe.protection.craft.minecraft.pumpkin_seeds.*                      # (default: true) CRAFT Pumpkin Seeds
+fe.protection.craft.minecraft.quartz.*                             # (default: true) CRAFT Nether Quartz
+fe.protection.craft.minecraft.record_11.*                          # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_13.*                          # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_blocks.*                      # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_cat.*                         # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_chirp.*                       # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_far.*                         # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_mall.*                        # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_mellohi.*                     # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_stal.*                        # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_strad.*                       # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_wait.*                        # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.record_ward.*                        # (default: true) CRAFT Music Disc
+fe.protection.craft.minecraft.redstone.*                           # (default: true) CRAFT Redstone
+fe.protection.craft.minecraft.reeds.*                              # (default: true) CRAFT Sugar Canes
+fe.protection.craft.minecraft.repeater.*                           # (default: true) CRAFT Redstone Repeater
+fe.protection.craft.minecraft.rotten_flesh.*                       # (default: true) CRAFT Rotten Flesh
+fe.protection.craft.minecraft.saddle.*                             # (default: true) CRAFT Saddle
+fe.protection.craft.minecraft.shears.*                             # (default: true) CRAFT Shears
+fe.protection.craft.minecraft.sign.*                               # (default: true) CRAFT Sign
+fe.protection.craft.minecraft.skull.*                              # (default: true) CRAFT Skeleton Skull
+fe.protection.craft.minecraft.slime_ball.*                         # (default: true) CRAFT Slimeball
+fe.protection.craft.minecraft.snowball.*                           # (default: true) CRAFT Snowball
+fe.protection.craft.minecraft.spawn_egg.*                          # (default: true) CRAFT Spawn
+fe.protection.craft.minecraft.speckled_melon.*                     # (default: true) CRAFT Glistering Melon
+fe.protection.craft.minecraft.spider_eye.*                         # (default: true) CRAFT Spider Eye
+fe.protection.craft.minecraft.stick.*                              # (default: true) CRAFT Stick
+fe.protection.craft.minecraft.stone_axe.*                          # (default: true) CRAFT Stone Axe
+fe.protection.craft.minecraft.stone_hoe.*                          # (default: true) CRAFT Stone Hoe
+fe.protection.craft.minecraft.stone_pickaxe.*                      # (default: true) CRAFT Stone Pickaxe
+fe.protection.craft.minecraft.stone_shovel.*                       # (default: true) CRAFT Stone Shovel
+fe.protection.craft.minecraft.stone_sword.*                        # (default: true) CRAFT Stone Sword
+fe.protection.craft.minecraft.string.*                             # (default: true) CRAFT String
+fe.protection.craft.minecraft.sugar.*                              # (default: true) CRAFT Sugar
+fe.protection.craft.minecraft.tnt_minecart.*                       # (default: true) CRAFT Minecart with TNT
+fe.protection.craft.minecraft.water_bucket.*                       # (default: true) CRAFT Water Bucket
+fe.protection.craft.minecraft.wheat.*                              # (default: true) CRAFT Wheat
+fe.protection.craft.minecraft.wheat_seeds.*                        # (default: true) CRAFT Seeds
+fe.protection.craft.minecraft.wooden_axe.*                         # (default: true) CRAFT Wooden Axe
+fe.protection.craft.minecraft.wooden_door.*                        # (default: true) CRAFT Wooden Door
+fe.protection.craft.minecraft.wooden_hoe.*                         # (default: true) CRAFT Wooden Hoe
+fe.protection.craft.minecraft.wooden_pickaxe.*                     # (default: true) CRAFT Wooden Pickaxe
+fe.protection.craft.minecraft.wooden_shovel.*                      # (default: true) CRAFT Wooden Shovel
+fe.protection.craft.minecraft.wooden_sword.*                       # (default: true) CRAFT Wooden Sword
+fe.protection.craft.minecraft.writable_book.*                      # (default: true) CRAFT Book and Quill
+fe.protection.craft.minecraft.written_book.*                       # (default: true) CRAFT Written Book
+fe.protection.damageby.*                                           # (default: true) Allow getting hurt by entities
 fe.protection.damageby.EntityBlaze                                 # (default: true) 
 fe.protection.damageby.EntityChicken                               # (default: true) 
 fe.protection.damageby.EntityCow                                   # (default: true) 
@@ -272,7 +590,7 @@ fe.protection.damageby.tamed                                       # (default: t
 fe.protection.damageby.unknown                                     # (default: true) 
 fe.protection.damageby.villager                                    # (default: true) 
 fe.protection.damageby.wither                                      # (default: true) 
-fe.protection.damageto                                             # (default: true) Allow damaging entities
+fe.protection.damageto.*                                           # (default: true) Allow damaging entities
 fe.protection.damageto.EntityBlaze                                 # (default: true) 
 fe.protection.damageto.EntityChicken                               # (default: true) 
 fe.protection.damageto.EntityCow                                   # (default: true) 
@@ -303,7 +621,10 @@ fe.protection.damageto.tamable                                     # (default: t
 fe.protection.damageto.tamed                                       # (default: true) 
 fe.protection.damageto.unknown                                     # (default: true) 
 fe.protection.damageto.villager                                    # (default: true) 
-fe.protection.explosion                                            # (default: true) (global) Allows explosions.
+fe.protection.explosion                                            # (default: true) (global) Allows explosions
+fe.protection.explosion.blockdmg                                   # (default: true) (global) Allows explosions to damage blocks
+fe.protection.fire.destroy                                         # (default: true) Allow fire to destroy blocks
+fe.protection.fire.spread                                          # (default: true) Allow fire to spread
 fe.protection.gamemode                                             # (default: -1) Force gamemode (-1 = none / default, 0 = survival, 1 = creative, 2 = adventure)
 fe.protection.inventorygroup                                       # (default: default) Inventory group property - can be set to any identifier to separate inventories for certain regions
 fe.protection.mobspawn*                                            # (default: true) (global) Allow spawning of mobs
@@ -387,6 +708,8 @@ fe.protection.mobspawn.natural.type.tamable                        # (default: t
 fe.protection.mobspawn.natural.type.tamed                          # (default: true) 
 fe.protection.mobspawn.natural.type.unknown                        # (default: true) 
 fe.protection.mobspawn.natural.type.villager                       # (default: true) 
+fe.protection.needsfood                                            # (default: true) If denied to a player, their hunger bar will not deplete.
+fe.protection.pressureplate                                        # (default: true) Prevent players from triggering pressure plates
 fe.protection.pvp                                                  # (default: true) If denied for at least one of two fighting players, PvP will be disabled
 fe.protection.sleep                                                # (default: true) Allow players to sleep in beds
 fe.protection.zone                                                 # Worldborder permissions
@@ -407,11 +730,17 @@ fe.reimm.compat.radar.player                                       # (default: t
 fe.reimm.compat.radar.slime                                        # (default: true) 
 fe.remote                                                          # (OP only: true) Allows login to remote module
 fe.remote.chat.push                                                # (default: true) Allows requesting chat push messages
-fe.remote.chat.send                                                # (default: true) Allows to send chat messages
+fe.remote.chat.query                                               # (default: true) Allows querying chat messages
+fe.remote.chat.send                                                # (OP only: true) Allows to send chat messages
 fe.remote.command                                                  # (OP only: true) Allows to run commands remotely
 fe.remote.control                                                  # (OP only: true) Allows to start / stop remote server and control users (regen passkeys, kick, block)
+fe.remote.mapper.query.region                                      # (default: true) Allows querying region tiles
 fe.remote.permission.set                                           # (OP only: true) Allows to change permissions
-fe.remote.query.player                                             # (OP only: true) Allows querying player data
+fe.remote.player.query                                             # (OP only: true) Allows querying player data
+fe.remote.player.query.detail                                      # (OP only: true) View details (health, armor, etc.)
+fe.remote.player.query.location                                    # (OP only: true) View location
+fe.remote.server.log                                               # (OP only: true) Allows querying server log
+fe.remote.stats                                                    # (OP only: true) Allows querying server stats
 fe.script.timedtask                                                # (OP only: true) 
 fe.settings                                                        # (OP only: true) 
 fe.signs.colourize                                                 # (default: true) 
@@ -457,78 +786,81 @@ fe.tickets.tp                                                      # (default: t
 fe.tickets.view                                                    # (default: true) 
 fe.worldborder                                                     # Worldborder permissions
 fe.worldborder.admin                                               # (OP only: true) 
+fe.worldborder.bypass                                              # (default: false) Ignore worldborders if granted
 mc.help                                                            # (default: true) Help command
-worldedit.analysis.count                                           # (OP only: true) 
-worldedit.analysis.distr                                           # (OP only: true) 
-worldedit.biome.info                                               # (OP only: true) 
-worldedit.biome.list                                               # (OP only: true) 
-worldedit.biome.set                                                # (OP only: true) 
-worldedit.brush.options.mask                                       # (OP only: true) 
-worldedit.brush.options.material                                   # (OP only: true) 
-worldedit.brush.options.range                                      # (OP only: true) 
-worldedit.brush.options.size                                       # (OP only: true) 
-worldedit.butcher                                                  # (OP only: true) 
-worldedit.chunkinfo                                                # (OP only: true) 
-worldedit.clipboard.clear                                          # (OP only: true) 
-worldedit.clipboard.copy                                           # (OP only: true) 
-worldedit.clipboard.cut                                            # (OP only: true) 
-worldedit.clipboard.flip                                           # (OP only: true) 
-worldedit.clipboard.load                                           # (OP only: true) 
-worldedit.clipboard.paste                                          # (OP only: true) 
-worldedit.clipboard.rotate                                         # (OP only: true) 
-worldedit.clipboard.save                                           # (OP only: true) 
-worldedit.delchunks                                                # (OP only: true) 
-worldedit.drain                                                    # (OP only: true) 
-worldedit.extinguish                                               # (OP only: true) 
-worldedit.fast                                                     # (OP only: true) 
-worldedit.fill                                                     # (OP only: true) 
-worldedit.fill.recursive                                           # (OP only: true) 
-worldedit.fixlava                                                  # (OP only: true) 
-worldedit.fixwater                                                 # (OP only: true) 
-worldedit.generation.cylinder                                      # (OP only: true) 
-worldedit.generation.forest                                        # (OP only: true) 
-worldedit.generation.pumpkins                                      # (OP only: true) 
-worldedit.generation.pyramid                                       # (OP only: true) 
-worldedit.generation.shape                                         # (OP only: true) 
-worldedit.generation.sphere                                        # (OP only: true) 
-worldedit.global-mask                                              # (OP only: true) 
-worldedit.green                                                    # (OP only: true) 
-worldedit.help                                                     # (OP only: true) 
-worldedit.history.clear                                            # (OP only: true) 
-worldedit.history.redo                                             # (OP only: true) 
-worldedit.history.undo                                             # (OP only: true) 
-worldedit.limit                                                    # (OP only: true) 
-worldedit.listchunks                                               # (OP only: true) 
-worldedit.navigation.ascend                                        # (OP only: true) 
-worldedit.navigation.ceiling                                       # (OP only: true) 
-worldedit.navigation.descend                                       # (OP only: true) 
-worldedit.navigation.jumpto.command                                # (OP only: true) 
-worldedit.navigation.thru.command                                  # (OP only: true) 
-worldedit.navigation.unstuck                                       # (OP only: true) 
-worldedit.navigation.up                                            # (OP only: true) 
-worldedit.regen                                                    # (OP only: true) 
-worldedit.region.center                                            # (OP only: true) 
-worldedit.region.curve                                             # (OP only: true) 
-worldedit.region.deform                                            # (OP only: true) 
-worldedit.region.faces                                             # (OP only: true) 
-worldedit.region.flora                                             # (OP only: true) 
-worldedit.region.forest                                            # (OP only: true) 
-worldedit.region.hollow                                            # (OP only: true) 
-worldedit.region.line                                              # (OP only: true) 
-worldedit.region.move                                              # (OP only: true) 
-worldedit.region.naturalize                                        # (OP only: true) 
-worldedit.region.overlay                                           # (OP only: true) 
-worldedit.region.replace                                           # (OP only: true) 
-worldedit.region.set                                               # (OP only: true) 
-worldedit.region.smooth                                            # (OP only: true) 
-worldedit.region.stack                                             # (OP only: true) 
-worldedit.region.walls                                             # (OP only: true) 
-worldedit.remove                                                   # (OP only: true) 
-worldedit.removeabove                                              # (OP only: true) 
-worldedit.removebelow                                              # (OP only: true) 
-worldedit.removenear                                               # (OP only: true) 
-worldedit.replacenear                                              # (OP only: true) 
-worldedit.scripting.execute                                        # (OP only: true) 
+plot_free                                                          # (default: true) Permission for Pattern command /giveplot
+worldedit.analysis.count                                           # (default: true) 
+worldedit.analysis.distr                                           # (default: true) 
+worldedit.biome.info                                               # (default: true) 
+worldedit.biome.list                                               # (default: true) 
+worldedit.biome.set                                                # (default: true) 
+worldedit.brush.options.mask                                       # (default: true) 
+worldedit.brush.options.material                                   # (default: true) 
+worldedit.brush.options.range                                      # (default: true) 
+worldedit.brush.options.size                                       # (default: true) 
+worldedit.butcher                                                  # (default: true) 
+worldedit.chunkinfo                                                # (default: true) 
+worldedit.clipboard.clear                                          # (default: true) 
+worldedit.clipboard.copy                                           # (default: true) 
+worldedit.clipboard.cut                                            # (default: true) 
+worldedit.clipboard.flip                                           # (default: true) 
+worldedit.clipboard.load                                           # (default: true) 
+worldedit.clipboard.paste                                          # (default: true) 
+worldedit.clipboard.rotate                                         # (default: true) 
+worldedit.clipboard.save                                           # (default: true) 
+worldedit.delchunks                                                # (default: true) 
+worldedit.drain                                                    # (default: true) 
+worldedit.extinguish                                               # (default: true) 
+worldedit.fast                                                     # (default: true) 
+worldedit.fill                                                     # (default: true) 
+worldedit.fill.recursive                                           # (default: true) 
+worldedit.fixlava                                                  # (default: true) 
+worldedit.fixwater                                                 # (default: true) 
+worldedit.generation.cylinder                                      # (default: true) 
+worldedit.generation.forest                                        # (default: true) 
+worldedit.generation.pumpkins                                      # (default: true) 
+worldedit.generation.pyramid                                       # (default: true) 
+worldedit.generation.shape                                         # (default: true) 
+worldedit.generation.sphere                                        # (default: true) 
+worldedit.global-mask                                              # (default: true) 
+worldedit.green                                                    # (default: true) 
+worldedit.help                                                     # (default: true) 
+worldedit.history.clear                                            # (default: true) 
+worldedit.history.redo                                             # (default: true) 
+worldedit.history.undo                                             # (default: true) 
+worldedit.limit                                                    # (default: true) 
+worldedit.listchunks                                               # (default: true) 
+worldedit.navigation.ascend                                        # (default: true) 
+worldedit.navigation.ceiling                                       # (default: true) 
+worldedit.navigation.descend                                       # (default: true) 
+worldedit.navigation.jumpto.command                                # (default: true) 
+worldedit.navigation.thru.command                                  # (default: true) 
+worldedit.navigation.unstuck                                       # (default: true) 
+worldedit.navigation.up                                            # (default: true) 
+worldedit.regen                                                    # (default: true) 
+worldedit.region.center                                            # (default: true) 
+worldedit.region.curve                                             # (default: true) 
+worldedit.region.deform                                            # (default: true) 
+worldedit.region.faces                                             # (default: true) 
+worldedit.region.flora                                             # (default: true) 
+worldedit.region.forest                                            # (default: true) 
+worldedit.region.hollow                                            # (default: true) 
+worldedit.region.line                                              # (default: true) 
+worldedit.region.move                                              # (default: true) 
+worldedit.region.naturalize                                        # (default: true) 
+worldedit.region.overlay                                           # (default: true) 
+worldedit.region.replace                                           # (default: true) 
+worldedit.region.set                                               # (default: true) 
+worldedit.region.smooth                                            # (default: true) 
+worldedit.region.stack                                             # (default: true) 
+worldedit.region.walls                                             # (default: true) 
+worldedit.remove                                                   # (default: true) 
+worldedit.removeabove                                              # (default: true) 
+worldedit.removebelow                                              # (default: true) 
+worldedit.removenear                                               # (default: true) 
+worldedit.replacenear                                              # (default: true) 
+worldedit.scripting.execute                                        # (default: true) 
+worldedit.selection.*                                              # (default: true) 
 worldedit.selection.chunk                                          # (OP only: true) 
 worldedit.selection.contract                                       # (OP only: true) 
 worldedit.selection.expand                                         # (OP only: true) 
@@ -538,18 +870,18 @@ worldedit.selection.outset                                         # (OP only: t
 worldedit.selection.pos                                            # (OP only: true) 
 worldedit.selection.shift                                          # (OP only: true) 
 worldedit.selection.size                                           # (OP only: true) 
-worldedit.snapshots.restore                                        # (OP only: true) 
-worldedit.snow                                                     # (OP only: true) 
-worldedit.superpickaxe                                             # (OP only: true) 
-worldedit.thaw                                                     # (OP only: true) 
-worldedit.tool.data-cycler                                         # (OP only: true) 
-worldedit.tool.deltree                                             # (OP only: true) 
-worldedit.tool.farwand                                             # (OP only: true) 
-worldedit.tool.flood-fill                                          # (OP only: true) 
-worldedit.tool.info                                                # (OP only: true) 
-worldedit.tool.lrbuild                                             # (OP only: true) 
-worldedit.tool.replacer                                            # (OP only: true) 
-worldedit.tool.tree                                                # (OP only: true) 
-worldedit.wand                                                     # (OP only: true) 
-worldedit.wand.toggle                                              # (OP only: true) 
+worldedit.snapshots.restore                                        # (default: true) 
+worldedit.snow                                                     # (default: true) 
+worldedit.superpickaxe                                             # (default: true) 
+worldedit.thaw                                                     # (default: true) 
+worldedit.tool.data-cycler                                         # (default: true) 
+worldedit.tool.deltree                                             # (default: true) 
+worldedit.tool.farwand                                             # (default: true) 
+worldedit.tool.flood-fill                                          # (default: true) 
+worldedit.tool.info                                                # (default: true) 
+worldedit.tool.lrbuild                                             # (default: true) 
+worldedit.tool.replacer                                            # (default: true) 
+worldedit.tool.tree                                                # (default: true) 
+worldedit.wand                                                     # (default: true) 
+worldedit.wand.toggle                                              # (default: true) 
 ````
