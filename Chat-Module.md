@@ -66,5 +66,5 @@ Unmutes a player.
 `fe.chat.usecolor`  
 Controls if a & format tags will be replaced when the player chats.
 
-**IRC INTERGTATION**  
+**IRC INTEGRATION**  
 The chat module now contains integrated support for IRC courtesy of luacs1998. If you know what IRC is... then this feature is largely self-explanatory. Settings for IRC may be found in the chat config. 
