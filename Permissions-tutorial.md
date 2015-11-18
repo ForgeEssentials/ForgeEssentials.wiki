@@ -7,9 +7,9 @@ Use the following commands to setup a members group and deny access basic featur
 /p global spawn here
 
 /p group members create
-/p group members prefix set &r[&2MEMBER&r]
+/p group members prefix &r[&2MEMBER&r]
 
-/p group _GUESTS_ prefix set &r[&2GUEST&r]
+/p group _GUESTS_ prefix &r[&2GUEST&r]
 /p group _GUESTS_ denydefault
 /p group _GUESTS_ deny fe.commands.* fe.protection.break.* fe.protection.place.* fe.protection.interact.*
 /p group _GUESTS_ allow fe.protection.interact.minecraft.stone_button.* fe.protection.interact.minecraft.wooden_button.* fe.protection.interact.minecraft.wooden_door.* fe.protection.interact.minecraft.lever.* fe.protection.interact.minecraft.trapdoor.*
@@ -27,9 +27,9 @@ just replace § with &
 
 `/p group members create` and `/p group guests create` create our two server-groups.
 
-`/p group members prefix set &f[&2MEMBER&f]` sets the chat prefix for our group with some color codes for formatting.
+`/p group members prefix &f[&2MEMBER&f]` sets the chat prefix for our group with some color codes for formatting.
 
-`/p group _GUESTS_ prefix set &f[&2GUEST&f]` sets the chat prefix for the system-group `_GUESTS_`, which contains all players without any group.
+`/p group _GUESTS_ prefix &f[&2GUEST&f]` sets the chat prefix for the system-group `_GUESTS_`, which contains all players without any group.
 
 `/p group _GUESTS_ deny *` denies **all** permissions for guests and the next command only allows them to interact with some basic game-objects (doors, buttons, etc.).
 
