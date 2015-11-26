@@ -17,9 +17,9 @@ Be sure to read the [**PERMISSION TUTORIAL**](Permissions-tutorial) first, or yo
 - `/itemperm` shows you the item-permission for the item you are holding in your hand.
 The permission-name it prints needs to be appended to the end of the general permission you want to modify.  
 Example:  
-You want to get the permission for breaking stone blocks. `/itemperm` with stone in hand shows `tile.stone.0`. The break-permission is `fe.protection.break`, so the full permission would be  
-`fe.protection.break.tile.stone.0` or more generalized
-`fe.protection.break.tile.stone.*`
+You want to get the permission for breaking stone blocks. `/itemperm` with stone in hand shows `minecraft.stone.0`. The break-permission is `fe.protection.break`, so the full permission would be  
+`fe.protection.break.minecraft.stone.0` or more generalized
+`fe.protection.break.minecraft.stone.*`
 
 # Permissions
 
