@@ -98,7 +98,7 @@ NOTE: PvP needs to be enabled in general on the server, too.</td>
 
 ## Mob permissions
 
-These permissions need to be set globally (`/p global` or `/p global Zone <area>`) to work. Possible mob-type values are:
+These permissions need to be set globally (`/p global deny <perm>` or `/p global Zone <area> deny <perm>`) to work. Possible mob-type values are:
 - boss
 - golem
 - hostile
