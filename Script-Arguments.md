@@ -32,6 +32,9 @@ Get name of the zone the player is in
 ## @lastlogout
 Get the time a player logged out last time
 
+## @worldtimeclock
+Current MC world time formatted as H:MM
+
 ## @player
 Player name
 
