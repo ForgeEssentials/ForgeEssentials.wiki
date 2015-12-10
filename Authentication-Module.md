@@ -3,7 +3,7 @@
 The AuthModule is a module to provide security measures to a ForgeEssentials server. This module can force players to register on the server, login, and be unable to do ANYTHING until they do so. This module was designed with the fact that the Minecraft Authorization Services go offline quite often, and thus we have included a feature where the module can detect such a disturbance, and automatically switch the server to offline mode until the servers come back on.
 
 **CONFIGURATION**  
-The configuration file can be found in `./ForgeEssentials/AuthLogin/config.cfg`
+The configuration file can be found in `./ForgeEssentials/AuthLogin.cfg`
 
 When this Module is _**enabled**_ anyone logging in who has not registered or not logged in will be unable to do anything other then using the commands `/auth login` and `/auth register`.
 
