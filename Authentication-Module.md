@@ -35,6 +35,3 @@ Command Usage                         |Permission Node          |Description
 `/auth unregister <player>`           |`fe.auth.admin`          |Forces the named player to register again
 `/vip add <player>`                   |`fe.auth.vipcmd`         |Adds a player to the VIP list
 `/vip remove <player>`                |`fe.auth.vipcmd`         |Removes a player from the VIP list
-`/whitelist toggle`                   |`fe.auth.whitelist.admin`|Toggles whitelist on or off
-`/whitelist add <player>`             |`fe.auth.whitelist.admin`|Adds a player to the whitelist
-`/whitelist remove <player>`          |`fe.auth.whitelist.admin`|Removes a player from the whitelist
