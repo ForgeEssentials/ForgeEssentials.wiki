@@ -85,3 +85,7 @@ Retrieve a list of warppoints
 Teleport to a warp point
 * ``/warp <set|delete> <warpname>``  
 Add or remove a warp point. Warp coordinates are set to where the player is standing
+
+Note: To allow players to teleport to a warp point, the permission `fe.teleport.warp.<warpname>` must be given to them. Alternatively, to allow players to use all warps, give them the permission `fe.teleport.warp.*`.
+
+### Note: To allow players to teleport across dimensions, the `fe.teleport.crossdim` permission must be given to them.
