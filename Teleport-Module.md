@@ -83,7 +83,7 @@ For teleporting to a different dimension use [``/mwtp``](#mwtp)
 Retrieve a list of warppoints
 * ``/warp <warpname>``  
 Teleport to a warp point
-* ``/warp <set|delete> <warpname>``  
+* ``/warp <warpname> <set|delete>``  
 Add or remove a warp point. Warp coordinates are set to where the player is standing
 
 Note: To allow players to teleport to a warp point, the permission `fe.teleport.warp.<warpname>` must be given to them. Alternatively, to allow players to use all warps, give them the permission `fe.teleport.warp.*`.
