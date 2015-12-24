@@ -23,8 +23,8 @@ Each shortcut command has a command name and one or more matching patterns with 
     ],
     "off @p": [
       "permcheck fe.commands.god.others",
-      "permset user %@ clear fe.protection.damageby.*",
-      "echo God mode turned OFF for @1"
+      "permset user @0 clear fe.protection.damageby.*",
+      "echo God mode turned OFF for @0"
     ],
     "off": [
       "permset user @player clear fe.protection.damageby.*",
@@ -32,9 +32,9 @@ Each shortcut command has a command name and one or more matching patterns with 
     ],
     "on @p": [
       "permcheck fe.commands.god.others",
-      "permset user @1 deny fe.protection.damageby.*",
+      "permset user @0 deny fe.protection.damageby.*",
       "$*/heal @player",
-      "echo God mode turned ON for @1"
+      "echo God mode turned ON for @0"
     ],
     "on": [
       "permcheck fe.commands.god",
@@ -59,6 +59,7 @@ If we manage to add a little bit of tab completion as well, these will come in h
     * Maybe allow specifying value ranges after the modifier in some way
 * `f` → Match a float
     * See `d`
+* `*` → Match all remaining arguments as text arguments (there should be nothing else after this argument)
 
 ## Actions
 
@@ -79,7 +80,7 @@ A list of the built-in functions can be found [*here*](Script-Methods).
 ## Arguments
 
 Arguments in actions can either be the one parsed from the pattern, or a set of variables.
-If a matched argument should be used, reference it with `@<ID>`. For example `@1` for the first matched argument. The list of available arguments can be found [*here*](Script-Arguments).
+If a matched argument should be used, reference it with `@<ID>`. For example `@0` for the first and `@1` for the second matched argument. The list of available arguments can be found [*here*](Script-Arguments).
 
 # Server scripts
 
