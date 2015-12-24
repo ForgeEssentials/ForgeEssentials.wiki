@@ -60,6 +60,7 @@ If we manage to add a little bit of tab completion as well, these will come in h
 * `f` → Match a float
     * See `d`
 * `*` → Match all remaining arguments as text arguments (there should be nothing else after this argument)
+    * Use `@[start-index]*` for insertion (e.g., `@*` or `@1*`)
 
 ## Actions
 
