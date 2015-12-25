@@ -59,6 +59,11 @@ Permission check (without error message)
 ## permset
 Modify permissions (like /p command)
 
+## random
+`random <success-chance-in-percent>`  
+This method will randomly success or fail.  
+If it fails, the rest of the script will not be executed any more.
+
 ## starttimeout
 `startTimeout <id> <t>`  
 Start a timeout
@@ -69,7 +74,7 @@ Start a timeout
 
 ## timeout
 `timeout <delay> <command...>`  
-Make another command run after a delay (in ms).
+Make another command run after a delay (in ms).  
 Can be used with pattern commands to make more complex timed scripts.
 
 ## warn
