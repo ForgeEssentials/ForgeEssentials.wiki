@@ -26,7 +26,7 @@ Permission check (with error message)
 Make the player pay some amount of money and fail, if he can't afford it
 
 ## echo
-Send confirmation message to the player
+Send message without any special formatting to the player
 
 ## error
 Send error message to the player
@@ -38,8 +38,16 @@ Start a timeout
 ## notify
 Send notification message to the player
 
+## echoall
+Send message without any special formatting to all players
+
 ## errorall
 Send error message to all players
+
+## timeout
+`timeout <delay> <command...>`  
+Make another command run after a certain delay.
+Can be used with pattern commands to make more complex timed scripts.
 
 ## confirm
 Send confirmation message to the player
