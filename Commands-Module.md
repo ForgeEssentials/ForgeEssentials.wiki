@@ -90,9 +90,9 @@ You can set a kit to give players when joining the server the first time (welcom
   List available kits
 * `/kit <name>`  
   Give a kit (`fe.commands.kit.<kitname>`)
-* `/kit set <name> [timeout-seconds]`  
+* `/kit <name> set [timeout-seconds]`  
   Define a kit from your current inventory (`fe.commands.kit.admin`)  
-* `/kit del <name>`  
+* `/kit <name> del`  
   Delete a kit.
 
 ----
