@@ -10,6 +10,10 @@ Example sign, which runs the /help command for the user:
 
 `help`
 
+# Editing a sign (build 1112 and above)
+
+To edit a sign, right click the sign you want to edit, while sneaking and holding a sign item in your hand. This will open the regular sign editing window which will allow you to make the necessary changes.
+
 # Permissions
 
 Permission                                             |Description
