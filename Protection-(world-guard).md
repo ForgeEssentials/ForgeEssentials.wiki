@@ -159,11 +159,11 @@ Unknown will include any mobs introduced by mods which do not extend any of the 
 </tr><tr>
 	<td>fe.protection.zone.command</td>
 	<td>Execute a command once a players enters / stays in a zone.
-	<br> - %p: Player name
-	<br> - %u: Player uuid
-	<br> - %x: Player X
-	<br> - %y: Player Y
-	<br> - %z: Player Z
+	<br> - @p: Player name
+	<br> - @u: Player uuid
+	<br> - @x: Player X
+	<br> - @y: Player Y
+	<br> - @z: Player Z
 	</td>
 	<td>-</td>
 </tr><tr>
