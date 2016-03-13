@@ -25,7 +25,7 @@ just replace § with &
 
 `/p global spawn here` sets the global spawn.
 
-`/p group members create` and `/p group guests create` create our two server-groups.
+`/p group members create` creates a server-group.
 
 `/p group members prefix &f[&2MEMBER&f]` sets the chat prefix for our group with some color codes for formatting.
 
