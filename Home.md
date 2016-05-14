@@ -28,13 +28,13 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [SignTools](Sign Tools Module)
 * [Ticket](Ticket Module)
 * [Vote](Voting Module)
+* [Commands](Commands Module)
 
 ### Modules
 (Stuff below probably outdated)
 * [Teleport](Teleport Module)
 * [World-Border](World-Border Module)
 * [Backup](Backup Module)
-* [Commands](Commands Module)
 * [Authentication](Authentication Module)
 * [Chat](Chat Module)
 
