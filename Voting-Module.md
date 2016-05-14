@@ -1,17 +1,7 @@
-**_Last updated for forgeessentials-1.6.4-1.3.0.4_**  
+**_Last updated for forgeessentials-1.7.10-1.4.4.1174_**
 
-#Note: This is a placeholder!
-#Rewards
-If you are using the config:
+When the Voting module is enabled, scripts in the 'ForgeEssentials/scripts/servervote' folder will be executed when a player votes.
 
-Format: <code>[amount]x<id>[:meta]</code>
+To add a reward, simply create a script in that folder that runs a specified command or set of commands when the vote is issued.
 
-So for 64 stone with no meta-data it would be:
-
-<code>64x1</code>
-
-<code>64</code> is the amount and <code>1</code> is stone's id.
-
-If stone had a meta-data, lets say 1, for instance it would look like this.
-
-<code>64x1:1</code>
+For more information on scripting visit [Here](../Scripting)
