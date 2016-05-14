@@ -1,78 +1,24 @@
 This page is only a **COPY** of the original, dynamically created file on your own server which can be found in `ForgeEssentials/Scripting/arguments.txt`.
 
-# Script arguments
-
-## @healthcolor
-Insert color code based on player health
-
-## @serveruptime
-Time since server start
+# Script arguments (as of 1.7.10-1.4.4.1174)
 
 ## @dim
 Player dimension
 
-## @yd
-Player Y position (as floating point number)
-
-## @uuid
-Player UUID
-
-## @sincelastlogin
-Get the time since a player logged in last time
-
-## @realdate
-Current real date
-
-## @saturation
-Player (food) saturation level
-
-## @zone
-Get name of the zone the player is in
-
-## @lastlogout
-Get the time a player logged out last time
-
-## @worldtimeclock
-Current MC world time formatted as H:MM
-
-## @player
-Player name
-
-## @group
-Get name of the zone the player is in
-
-## @uniqueplayers
-Number of unique players on the server at all time
-
-## @realtime
-Current real time
-
-## @sincelastlogout
-Get the time since a player logged out last time
-
-## @worldtime
-Current MC world time
+## @exp
+Returns the expLevel of the command sender
 
 ## @gm
 Player gamemode
 
-## @lastlogin
-Get the time a player logged in last time
+## @group
+Get name of the zone the player is in
 
 ## @health
 Player health
 
-## @zd
-Player Z position (as floating point number)
-
-## @xd
-Player X position (as floating point number)
-
-## @timeplayed
-Get total time a player played on the server
-
-## @onlineplayers
-Number of players that are online right now
+## @healthcolor
+Insert color code based on player health
 
 ## @hunger
 Player hunger level
@@ -80,8 +26,29 @@ Player hunger level
 ## @hungercolor
 Insert color code based on player hunger level
 
+## @lastlogin
+Get the time a player logged in last time
+
+## @lastlogout
+Get the time a player logged out last time
+
+## @onlineplayers
+Number of players that are online right now
+
 ## @p
 Player name
+
+## @player
+Player name
+
+## @realdate
+Current real date
+
+## @realtime
+Current real time
+
+## @saturation
+Player (food) saturation level
 
 ## @saturationcolor
 Insert color code based on player saturation level
@@ -89,20 +56,56 @@ Insert color code based on player saturation level
 ## @sender
 Command sender name
 
-## @tps
-Ticks per second
+## @serveruptime
+Time since server start
+
+## @sincelastlogin
+Get the time since a player logged in last time
+
+## @sincelastlogout
+Get the time since a player logged out last time
+
+## @timeplayed
+Get total time a player played on the server
 
 ## @totalworldtime
 MC time passed since map creation
 
+## @tps
+Ticks per second
+
+## @uniqueplayers
+Number of unique players on the server at all time
+
+## @uuid
+Player UUID
+
+## @worldtime
+Current MC world time
+
+## @worldtimeclock
+Current MC world time formatted as H:MM
+
 ## @x
 Player X position (as integer)
+
+## @xd
+Player X position (as floating point number)
 
 ## @y
 Player Y position (as integer)
 
-## @zoneid
-Get ID of the zone the player is in
+## @yd
+Player Y position (as floating point number)
 
 ## @z
 Player Z position (as integer)
+
+## @zd
+Player Z position (as floating point number)
+
+## @zone
+Get name of the zone the player is in
+
+## @zoneid
+Get ID of the zone the player is in
