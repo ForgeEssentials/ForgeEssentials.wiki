@@ -1,6 +1,6 @@
 This page is only a **COPY** of the original, dynamically created file on your own server which can be found in `ForgeEssentials/Scripting/methods.txt`.
 
-# Script methods (as if 1.7.10-1.4.4.1174)
+# Script methods (as of 1.7.10-1.4.4.1174)
 
 ## checktimeout
 `checkTimeout <id> [error msg...]`  
