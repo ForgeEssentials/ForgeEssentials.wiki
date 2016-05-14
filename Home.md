@@ -27,6 +27,7 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [Script methods](Script-Methods)
 * [SignTools](Sign Tools Module)
 * [Ticket](Ticket Module)
+* [Vote](Voting Module)
 
 ### Modules
 (Stuff below probably outdated)
@@ -36,7 +37,6 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Commands](Commands Module)
 * [Authentication](Authentication Module)
 * [Chat](Chat Module)
-* [Vote](Voting Module)
 
 ### Miscellaneous 
 * [About ForgeEssentials](About-ForgeEssentials)
