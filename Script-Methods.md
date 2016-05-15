@@ -24,9 +24,15 @@ Send error message to the player
 ## errorall
 Send error message to all players
 
+## expadd
+`expAdd <expLevel>`  
+This method will add the specified signed value to the command sender's expLevel.
+
 ## expcheck
-`expCheck <expLevel> [operator -- LT, LTE, GT, GTE, or EQ]`  
-This method will check the expLevel of a player and compare it to a given value. If no operator is specified, EQ will be used as default
+`expCheck <expLevel> [operator -- LT, LTE, GT, GTE, or EQ -- case insensitive]`  
+This method will check the expLevel of a player and compare it to a given value, where LT refers to the player expLevel being less than the inputed value.
+If no operator is specified, equals (EQ) will be used as default.
+You can also use ==,<,<=,>,>= in place of EQ,LT,LTE,GT,GTE.
 
 ## expset
 `expSet <expLevel>`  
@@ -38,9 +44,37 @@ Send error message to the player and fail script execution
 ## failall
 Send error message to all players and fail script execution
 
+## gmcheck
+`gmCheck <gamemode>`  
+This method will check if the gamemode of the player is equal to the given value.
+
+## gmset
+`gmSet <gamemode>`  
+This method will set the command sender's gamemode to the specified value.
+
+## healthadd
+`healthAdd <health>`  
+This method will add the specified signed value to the command sender's health.
+
+## healthcheck
+`healthCheck <health> [operator -- LT, LTE, GT, GTE, or EQ -- case insensitive]`  
+This method will check the health of a player and compare it to a given value, where LT refers to the player health being less than the inputed value.
+If no operator is specified, equals (EQ) will be used as default.
+You can also use ==,<,<=,>,>= in place of EQ,LT,LTE,GT,GTE.
+
+## healthset
+`healthSet <health>`  
+This method will set the command sender's health to the specified value.
+
+## hungeradd
+`hungerAdd <hunger>`  
+This method will add the specified signed value to the command sender's hunger.
+
 ## hungercheck
-`hungerCheck <hunger> [operator -- LT, LTE, GT, GTE, or EQ]`  
-This method will check the hunger of a player and compare it to a given value. If no operator is specified, EQ will be used as default
+`hungerCheck <hunger> [operator -- LT, LTE, GT, GTE, or EQ -- case insensitive]`  
+This method will check the hunger of a player and compare it to a given value, where LT refers to the player hunger being less than the inputed value.
+If no operator is specified, equals (EQ) will be used as default.
+You can also use ==,<,<=,>,>= in place of EQ,LT,LTE,GT,GTE.
 
 ## hungerset
 `hungerSet <hunger>`  
@@ -72,9 +106,15 @@ Modify permissions (like /p command)
 This method will randomly success or fail.  
 If it fails, the rest of the script will not be executed any more.
 
+## saturationadd
+`saturationAdd <saturation>`  
+This method will add the specified signed value to the command sender's saturation.
+
 ## saturationcheck
-`saturationCheck <saturation> [operator -- LT, LTE, GT, GTE, or EQ]`  
-This method will check the saturation of a player and compare it to a given value. If no operator is specified, EQ will be used as default
+`saturationCheck <saturation> [operator -- LT, LTE, GT, GTE, or EQ -- case insensitive]`  
+This method will check the saturation of a player and compare it to a given value, where LT refers to the player saturation being less than the inputed value.
+If no operator is specified, equals (EQ) will be used as default.
+You can also use ==,<,<=,>,>= in place of EQ,LT,LTE,GT,GTE.
 
 ## saturationset
 `saturationSet <saturation>`  
