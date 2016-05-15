@@ -41,6 +41,9 @@ Player name
 ## @player
 Player name
 
+## @random
+Returns a random integer between -16777216 and 16777215 inclusive.
+
 ## @realdate
 Current real date
 
