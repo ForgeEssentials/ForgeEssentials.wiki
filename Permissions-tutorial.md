@@ -17,10 +17,8 @@ Use the following commands to setup a members group and deny access basic featur
 /p user MyTestUser group set members
 ````
 
-### Color codes can be found here
-just replace § with &
+You can use [minecraft formatting codes](http://minecraft.gamepedia.com/Formatting_codes#Color_codes), just replace § with &.
 
-[colors](http://minecraft.gamepedia.com/Formatting_codes#Color_codes)
 ### Explanation:
 
 `/p global spawn here` sets the global spawn.
