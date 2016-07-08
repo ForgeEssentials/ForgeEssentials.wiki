@@ -4,7 +4,7 @@
 Do NOT change anything in the backup folder. Only copy out of the folder and change there. If you make changes to the folder structure, if WILL mess up the AutoRemove system. Also note that all backup's are made individually per world/Dim. You need to get each recent backup to create your full world again. Server may also seem to take more time when shutting down due to a backup being created when server is shutting down. You can change this in your settings located in your Forge Essentials directory. 
 
 **CONFIGURATION**  
-The configuration file for this module can be found in `./ForgeEssentials/Backup/config.cfg`
+The configuration file for this module can be found in `./ForgeEssentials/Backups.cfg`
 The configuration file is well documented.
 
 **USAGE**  
