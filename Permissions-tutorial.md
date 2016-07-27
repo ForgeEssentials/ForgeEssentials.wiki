@@ -29,7 +29,11 @@ You can use [minecraft formatting codes](http://minecraft.gamepedia.com/Formatti
 
 `/p group _GUESTS_ prefix &f[&2GUEST&f]` sets the chat prefix for the system-group `_GUESTS_`, which contains all players without any group.
 
-`/p group _GUESTS_ deny *` denies **all** permissions for guests and the next command only allows them to interact with some basic game-objects (doors, buttons, etc.).
+`/p group _GUESTS_ denydefault` explicitly sets all default permissions for a _GUESTS_ group. In detail, it means this: Every allowed active permission, inherited or othervise applicable, is explicitly allowed for the group. Every equally denied permission is explicitly denied. Everything else is denied. The permissions will be saved to the group config, i.e. after `/feperm save` or a server shutdown, and you will be able to edit them by hands. Do note that manual editing is not recommended, but sometimes necessary, when you make bulk changes. Don't forget to ensure that your backups are complete and ready to deploy.
+
+`/p group _GUESTS_ deny fe.commands.* fe.protection.break.* fe.protection.place.* fe.protection.interact.*` denies default access to most destructive permissions to a group.
+
+`/p group _GUESTS_ allow fe.protection.interact.minecraft.stone_button.* fe.protection.interact.minecraft.wooden_button.* fe.protection.interact.minecraft.wooden_door.* fe.protection.interact.minecraft.lever.* fe.protection.interact.minecraft.trapdoor.*` allows group interaction with buttons, levers and doors.
 
 `/p user MyTestUser group set members` sets _MyTestUser_'s group to `members`
 
