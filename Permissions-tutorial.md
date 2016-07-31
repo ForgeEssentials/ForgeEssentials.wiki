@@ -54,11 +54,16 @@ Another way is to use the asterix wildcard on any parent node to control access 
 
 To allow access to `fe.perm.group`, `fe.perm.group.fix`, `fe.perm.group.perms` and `fe.perm.group.spawn` you can use the permission  `fe.perm.group.*`.
 
-## Permission list
+## Lists of known Permissions
 
-After starting the server, you can find a list of all known permissions in `./ForgeEssentials/PermissionsList.txt`.  
-This file gets updated each time the server restarts and contains comments describing some permissions.  
-If you have any problems providing or denying access to particular functions, first take a look at that file and see if you can find the permission you want to use there.  
+After starting the server, all known permissions are saved in the `./ForgeEssentials/` directory.
+
+1. `PermissionsList.txt` contains all non-item, non-block permissions, such as those controlling access to various commands, server and mod facilities, as well as those affecting server behavior, such as mob spawn rules.
+2. `PermissionList_Items.txt` contains all item-related pemissions, such as crafting, using, obtaining and the very existence of the items.
+3. `PermissionList_Blocks.txt` is very much identical to `PermissionList_Items.txt` but contains block-related permissions, such as break, place and interact.
+
+These files are updated each time the server starts and contain comments describing some of the permissions.
+If you have trouble providing or denying access to a particular function, first take a look at these files and see if you can find the permission you want to use there.
 #### Example [PermissionList.txt](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/PermissionList.txt)
 
 # Permission commands
