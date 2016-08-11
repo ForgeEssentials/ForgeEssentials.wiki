@@ -1,51 +1,55 @@
-**_Last updated for forgeessentials-1.7.10-1.4.0-beta2_**  
+**_Last updated for forgeessentials-1.7.10-1.4.4.1195_**  
 
 # Forge Essentials Permission System
 
 The permission system uses a zone based allocation of rights.
 Zones can be of one of the following three types:
 
-1. Server
-There exists exactly **one** zone of this type.
+1. **Server** -
+There exists _exactly one_ zone of this type.
 Every player belongs to that zone at all times.
-This zone is identified by passing a * as zone parameter.
+This zone is identified by passing a * as zone name, or omitting the zone specification altogether.
 
-2. World
-This kind of zone has no other parameters than the world it belongs to
+2. **World** -
+This kind of zone, or "dimension" in Minecraft terms, has no other parameters than the world it belongs to.
 Every player who is in that world belongs to that zone.
 
-3. Area
-World specific zone that covers a defined area (XYZ).
-Only players that are currently inside that area belong to that zone.
+3. **Area** -
+World specific zone that covers a defined area (XYZ/WHL).
+Only players currently inside the specified area belong to that zone.
 
-Zones have priorities which should be managed automatically.
+Zones have priorities which are managed automatically.
 
-Whenever zones are changed, the system will determine the order of priority for all zones with a little algorithm and cache these values for quick access (or just store zones in an ordered list).
+Whenever zones are changed, the system will determine the order of priority for all zones with a little algorithm and cache these values for quick access (in other words, it just store zones in an ordered list).
 
 The order of zones is determined in the following way (from lowest to highest priority):
 
-1. Global (server)
-2. World (dimension)
-3. Areas (in the following order)
-    1. Highest priority first - lowest priority last
-    2. Smallest area first - bigest area last
+1. **Server** (global zone)
+2. **World** (dimension)
+3. Manually defined **Areas**, in the following order for overlapping zones:
+    1. Highest priority first - lowest priority last (for zones with explicit priority set)
+    2. Smallest area first - biggest area last
 
+You can see the list of defined zones, sorted by their priority (highest to lowest), ingame at your location using `/feperm list zones`.
 
 ## How are permissions checked?
 
 When permissions are checked, the result is evaluated by the following pseudo-code:
 ````
 for (zones as zone)
-        for (splitNodes(permission) as node)
-                if (zone.hasUserPermission(user, node))
-                        return zone.getUserPermission(user, node)
+    for (splitNodes(permission) as node)
+        if (zone.hasUserPermission(user, node))
+            return zone.getUserPermission(user, node)
+
 for (groups as group)
-        for (zones as zone)
-                for (splitNodes(permission) as node)
-                        if (zone.hasGroupPermission(group, node))
-                                return zone.getGroupPermission(group, node)
+    for (zones as zone)
+        for (splitNodes(permission) as node)
+            if (zone.hasGroupPermission(group, node))
+                return zone.getGroupPermission(group, node)
+
 return true
 ````
+
 The function `splitNodes(permission)` converts a single permission into a hierarchical list of nodes that cover the permission. For example the permission `a.b.c` would result in the following list of permissions:
 ````
 a.b.c
@@ -83,18 +87,9 @@ _ALL_    SERVER  a.*
 _ALL_    SERVER  *
 ````
 
+## Permissions storage
 
-# Flatfile formats
-There are currently two proposals for flatfile format.
-
-````
-<group>		Name of the group
-<player>	Name of the player
-<world>		Name of the world
-<area>		Name of the area
-````
-
-Permissions are stored in `<world-dir>/FEData/permissions` directory  
+Permissions are stored in `~/<world-dir>/FEData/permissions` directory  
 (indicated below as `./`).
 
 ## Full flatfile format (default permission storage)
@@ -148,4 +143,3 @@ permissions/<world>/zones.json		zone definitions
 ````
 
 It is important, that the name "zones" is not allowed for zone-names.
-
