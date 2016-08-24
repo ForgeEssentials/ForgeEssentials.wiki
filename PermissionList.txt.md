@@ -10,8 +10,8 @@
 
 ````
 #// ------------ PERMISSIONS LIST ---------- \\#
-#// --------------- 24.08 23:04 ------------ \\#
-#// ----------- Total amount: 1976 --------- \\#
+#// --------------- 25.08 00:58 ------------ \\#
+#// ----------- Total amount: 2148 --------- \\#
 #// ---------------------------------------- \\#
 can_claim_plot                                                     # (default: true) Permission for Pattern command /giveplot
 command./calc                                                      # (default: true) 
