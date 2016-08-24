@@ -40,6 +40,14 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 	<td>fe.protection.interact.[blockname].[meta]</td>
 	<td>Allows interacting with blocks (chests, levers, machines, etc.)</td>
 	<td>true</td>
+</tr><tr>
+	<td>fe.protection.explode.[blockname].[meta]</td>
+	<td>Allows blocks to be destroyed by explosions</td>
+	<td>true</td>
+</tr><tr>
+	<td>fe.protection.trample.[blockname].[meta]</td>
+	<td>Allows falling upon blocks (e.g. farmland)</td>
+	<td>true</td>
 </tr>
 </table>
 
