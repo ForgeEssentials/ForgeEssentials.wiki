@@ -4,8 +4,8 @@
 
 ````
 #// -------- PERMISSIONS LIST BLOCKS ------- \\#
-#// --------------- 24.08 23:07 ------------ \\#
-#// ----------- Total amount: 1976 --------- \\#
+#// --------------- 25.08 00:58 ------------ \\#
+#// ----------- Total amount: 2148 --------- \\#
 #// ---------------------------------------- \\#
 fe.protection.break.*                                              # (default: true) Allow breaking blocks
 fe.protection.break.minecraft.acacia_stairs.*                      # (default: true) BREAK Acacia Wood Stairs
@@ -696,4 +696,176 @@ fe.protection.place.minecraft.wooden_pressure_plate.*              # (default: t
 fe.protection.place.minecraft.wooden_slab.*                        # (default: true) PLACE tile.woodSlab.name
 fe.protection.place.minecraft.wool.*                               # (default: true) PLACE Wool
 fe.protection.place.minecraft.yellow_flower.*                      # (default: true) PLACE tile.flower1.name
+fe.protection.trample.*                                            # (default: true) Allow trampling on blocks
+fe.protection.trample.minecraft.acacia_stairs.*                    # (default: true) PLACE Acacia Wood Stairs
+fe.protection.trample.minecraft.activator_rail.*                   # (default: true) PLACE Activator Rail
+fe.protection.trample.minecraft.air.*                              # (default: true) PLACE tile.air.name
+fe.protection.trample.minecraft.anvil.*                            # (default: true) PLACE Anvil
+fe.protection.trample.minecraft.beacon.*                           # (default: true) PLACE Beacon
+fe.protection.trample.minecraft.bed.*                              # (default: true) PLACE Bed
+fe.protection.trample.minecraft.bedrock.*                          # (default: true) PLACE Bedrock
+fe.protection.trample.minecraft.birch_stairs.*                     # (default: true) PLACE Birch Wood Stairs
+fe.protection.trample.minecraft.bookshelf.*                        # (default: true) PLACE Bookshelf
+fe.protection.trample.minecraft.brewing_stand.*                    # (default: true) PLACE tile.brewingStand.name
+fe.protection.trample.minecraft.brick_block.*                      # (default: true) PLACE Bricks
+fe.protection.trample.minecraft.brick_stairs.*                     # (default: true) PLACE Brick Stairs
+fe.protection.trample.minecraft.brown_mushroom.*                   # (default: true) PLACE Mushroom
+fe.protection.trample.minecraft.brown_mushroom_block.*             # (default: true) PLACE Mushroom
+fe.protection.trample.minecraft.cactus.*                           # (default: true) PLACE Cactus
+fe.protection.trample.minecraft.cake.*                             # (default: true) PLACE Cake
+fe.protection.trample.minecraft.carpet.*                           # (default: true) PLACE tile.woolCarpet.name
+fe.protection.trample.minecraft.carrots.*                          # (default: true) PLACE Carrots
+fe.protection.trample.minecraft.cauldron.*                         # (default: true) PLACE Cauldron
+fe.protection.trample.minecraft.chest.*                            # (default: true) PLACE Chest
+fe.protection.trample.minecraft.clay.*                             # (default: true) PLACE Clay
+fe.protection.trample.minecraft.coal_block.*                       # (default: true) PLACE Block of Coal
+fe.protection.trample.minecraft.coal_ore.*                         # (default: true) PLACE Coal Ore
+fe.protection.trample.minecraft.cobblestone.*                      # (default: true) PLACE Cobblestone
+fe.protection.trample.minecraft.cobblestone_wall.*                 # (default: true) PLACE tile.cobbleWall.name
+fe.protection.trample.minecraft.cocoa.*                            # (default: true) PLACE Cocoa
+fe.protection.trample.minecraft.command_block.*                    # (default: true) PLACE Command Block
+fe.protection.trample.minecraft.crafting_table.*                   # (default: true) PLACE Crafting Table
+fe.protection.trample.minecraft.dark_oak_stairs.*                  # (default: true) PLACE Dark Oak Wood Stairs
+fe.protection.trample.minecraft.daylight_detector.*                # (default: true) PLACE Daylight Sensor
+fe.protection.trample.minecraft.deadbush.*                         # (default: true) PLACE Dead Bush
+fe.protection.trample.minecraft.detector_rail.*                    # (default: true) PLACE Detector Rail
+fe.protection.trample.minecraft.diamond_block.*                    # (default: true) PLACE Block of Diamond
+fe.protection.trample.minecraft.diamond_ore.*                      # (default: true) PLACE Diamond Ore
+fe.protection.trample.minecraft.dirt.*                             # (default: true) PLACE tile.dirt.name
+fe.protection.trample.minecraft.dispenser.*                        # (default: true) PLACE Dispenser
+fe.protection.trample.minecraft.double_plant.*                     # (default: true) PLACE tile.doublePlant.name
+fe.protection.trample.minecraft.double_stone_slab.*                # (default: true) PLACE tile.stoneSlab.name
+fe.protection.trample.minecraft.double_wooden_slab.*               # (default: true) PLACE tile.woodSlab.name
+fe.protection.trample.minecraft.dragon_egg.*                       # (default: true) PLACE Dragon Egg
+fe.protection.trample.minecraft.dropper.*                          # (default: true) PLACE Dropper
+fe.protection.trample.minecraft.emerald_block.*                    # (default: true) PLACE Block of Emerald
+fe.protection.trample.minecraft.emerald_ore.*                      # (default: true) PLACE Emerald Ore
+fe.protection.trample.minecraft.enchanting_table.*                 # (default: true) PLACE Enchantment Table
+fe.protection.trample.minecraft.end_portal.*                       # (default: true) PLACE tile.null.name
+fe.protection.trample.minecraft.end_portal_frame.*                 # (default: true) PLACE End Portal
+fe.protection.trample.minecraft.end_stone.*                        # (default: true) PLACE End Stone
+fe.protection.trample.minecraft.ender_chest.*                      # (default: true) PLACE Ender Chest
+fe.protection.trample.minecraft.farmland.*                         # (default: true) PLACE Farmland
+fe.protection.trample.minecraft.fence.*                            # (default: true) PLACE Fence
+fe.protection.trample.minecraft.fence_gate.*                       # (default: true) PLACE Fence Gate
+fe.protection.trample.minecraft.fire.*                             # (default: true) PLACE Fire
+fe.protection.trample.minecraft.flower_pot.*                       # (default: true) PLACE tile.flowerPot.name
+fe.protection.trample.minecraft.flowing_lava.*                     # (default: true) PLACE Lava
+fe.protection.trample.minecraft.flowing_water.*                    # (default: true) PLACE Water
+fe.protection.trample.minecraft.furnace.*                          # (default: true) PLACE Furnace
+fe.protection.trample.minecraft.glass.*                            # (default: true) PLACE Glass
+fe.protection.trample.minecraft.glass_pane.*                       # (default: true) PLACE Glass Pane
+fe.protection.trample.minecraft.glowstone.*                        # (default: true) PLACE Glowstone
+fe.protection.trample.minecraft.gold_block.*                       # (default: true) PLACE Block of Gold
+fe.protection.trample.minecraft.gold_ore.*                         # (default: true) PLACE Gold Ore
+fe.protection.trample.minecraft.golden_rail.*                      # (default: true) PLACE Powered Rail
+fe.protection.trample.minecraft.grass.*                            # (default: true) PLACE Grass Block
+fe.protection.trample.minecraft.gravel.*                           # (default: true) PLACE Gravel
+fe.protection.trample.minecraft.hardened_clay.*                    # (default: true) PLACE Hardened Clay
+fe.protection.trample.minecraft.hay_block.*                        # (default: true) PLACE Hay Bale
+fe.protection.trample.minecraft.heavy_weighted_pressure_plate.*    # (default: true) PLACE Weighted Pressure Plate (Heavy)
+fe.protection.trample.minecraft.hopper.*                           # (default: true) PLACE Hopper
+fe.protection.trample.minecraft.ice.*                              # (default: true) PLACE Ice
+fe.protection.trample.minecraft.iron_bars.*                        # (default: true) PLACE Iron Bars
+fe.protection.trample.minecraft.iron_block.*                       # (default: true) PLACE Block of Iron
+fe.protection.trample.minecraft.iron_door.*                        # (default: true) PLACE Iron Door
+fe.protection.trample.minecraft.iron_ore.*                         # (default: true) PLACE Iron Ore
+fe.protection.trample.minecraft.jukebox.*                          # (default: true) PLACE Jukebox
+fe.protection.trample.minecraft.jungle_stairs.*                    # (default: true) PLACE Jungle Wood Stairs
+fe.protection.trample.minecraft.ladder.*                           # (default: true) PLACE Ladder
+fe.protection.trample.minecraft.lapis_block.*                      # (default: true) PLACE Lapis Lazuli Block
+fe.protection.trample.minecraft.lapis_ore.*                        # (default: true) PLACE Lapis Lazuli Ore
+fe.protection.trample.minecraft.lava.*                             # (default: true) PLACE Lava
+fe.protection.trample.minecraft.leaves.*                           # (default: true) PLACE Leaves
+fe.protection.trample.minecraft.leaves2.*                          # (default: true) PLACE Leaves
+fe.protection.trample.minecraft.lever.*                            # (default: true) PLACE Lever
+fe.protection.trample.minecraft.light_weighted_pressure_plate.*    # (default: true) PLACE Weighted Pressure Plate (Light)
+fe.protection.trample.minecraft.lit_furnace.*                      # (default: true) PLACE Furnace
+fe.protection.trample.minecraft.lit_pumpkin.*                      # (default: true) PLACE Jack o'Lantern
+fe.protection.trample.minecraft.lit_redstone_lamp.*                # (default: true) PLACE Redstone Lamp
+fe.protection.trample.minecraft.lit_redstone_ore.*                 # (default: true) PLACE Redstone Ore
+fe.protection.trample.minecraft.log.*                              # (default: true) PLACE Wood
+fe.protection.trample.minecraft.log2.*                             # (default: true) PLACE Wood
+fe.protection.trample.minecraft.melon_block.*                      # (default: true) PLACE Melon
+fe.protection.trample.minecraft.melon_stem.*                       # (default: true) PLACE tile.pumpkinStem.name
+fe.protection.trample.minecraft.mob_spawner.*                      # (default: true) PLACE Monster Spawner
+fe.protection.trample.minecraft.monster_egg.*                      # (default: true) PLACE tile.monsterStoneEgg.name
+fe.protection.trample.minecraft.mossy_cobblestone.*                # (default: true) PLACE Moss Stone
+fe.protection.trample.minecraft.mycelium.*                         # (default: true) PLACE Mycelium
+fe.protection.trample.minecraft.nether_brick.*                     # (default: true) PLACE Nether Brick
+fe.protection.trample.minecraft.nether_brick_fence.*               # (default: true) PLACE Nether Brick Fence
+fe.protection.trample.minecraft.nether_brick_stairs.*              # (default: true) PLACE Nether Brick Stairs
+fe.protection.trample.minecraft.nether_wart.*                      # (default: true) PLACE Nether Wart
+fe.protection.trample.minecraft.netherrack.*                       # (default: true) PLACE Netherrack
+fe.protection.trample.minecraft.noteblock.*                        # (default: true) PLACE Note Block
+fe.protection.trample.minecraft.oak_stairs.*                       # (default: true) PLACE Oak Wood Stairs
+fe.protection.trample.minecraft.obsidian.*                         # (default: true) PLACE Obsidian
+fe.protection.trample.minecraft.packed_ice.*                       # (default: true) PLACE Packed Ice
+fe.protection.trample.minecraft.piston.*                           # (default: true) PLACE Piston
+fe.protection.trample.minecraft.piston_extension.*                 # (default: true) PLACE tile.null.name
+fe.protection.trample.minecraft.piston_head.*                      # (default: true) PLACE tile.null.name
+fe.protection.trample.minecraft.planks.*                           # (default: true) PLACE Wooden Planks
+fe.protection.trample.minecraft.portal.*                           # (default: true) PLACE Portal
+fe.protection.trample.minecraft.potatoes.*                         # (default: true) PLACE Potatoes
+fe.protection.trample.minecraft.powered_comparator.*               # (default: true) PLACE tile.comparator.name
+fe.protection.trample.minecraft.powered_repeater.*                 # (default: true) PLACE tile.diode.name
+fe.protection.trample.minecraft.pumpkin.*                          # (default: true) PLACE Pumpkin
+fe.protection.trample.minecraft.pumpkin_stem.*                     # (default: true) PLACE tile.pumpkinStem.name
+fe.protection.trample.minecraft.quartz_block.*                     # (default: true) PLACE tile.quartzBlock.name
+fe.protection.trample.minecraft.quartz_ore.*                       # (default: true) PLACE Nether Quartz Ore
+fe.protection.trample.minecraft.quartz_stairs.*                    # (default: true) PLACE Quartz Stairs
+fe.protection.trample.minecraft.rail.*                             # (default: true) PLACE Rail
+fe.protection.trample.minecraft.red_flower.*                       # (default: true) PLACE tile.flower2.name
+fe.protection.trample.minecraft.red_mushroom.*                     # (default: true) PLACE Mushroom
+fe.protection.trample.minecraft.red_mushroom_block.*               # (default: true) PLACE Mushroom
+fe.protection.trample.minecraft.redstone_block.*                   # (default: true) PLACE Block of Redstone
+fe.protection.trample.minecraft.redstone_lamp.*                    # (default: true) PLACE Redstone Lamp
+fe.protection.trample.minecraft.redstone_ore.*                     # (default: true) PLACE Redstone Ore
+fe.protection.trample.minecraft.redstone_torch.*                   # (default: true) PLACE Redstone Torch
+fe.protection.trample.minecraft.redstone_wire.*                    # (default: true) PLACE Redstone Dust
+fe.protection.trample.minecraft.reeds.*                            # (default: true) PLACE Sugar cane
+fe.protection.trample.minecraft.sand.*                             # (default: true) PLACE tile.sand.name
+fe.protection.trample.minecraft.sandstone.*                        # (default: true) PLACE Sandstone
+fe.protection.trample.minecraft.sandstone_stairs.*                 # (default: true) PLACE Sandstone Stairs
+fe.protection.trample.minecraft.sapling.*                          # (default: true) PLACE tile.sapling.name
+fe.protection.trample.minecraft.skull.*                            # (default: true) PLACE tile.skull.name
+fe.protection.trample.minecraft.snow.*                             # (default: true) PLACE Snow
+fe.protection.trample.minecraft.snow_layer.*                       # (default: true) PLACE Snow
+fe.protection.trample.minecraft.soul_sand.*                        # (default: true) PLACE Soul Sand
+fe.protection.trample.minecraft.sponge.*                           # (default: true) PLACE Sponge
+fe.protection.trample.minecraft.spruce_stairs.*                    # (default: true) PLACE Spruce Wood Stairs
+fe.protection.trample.minecraft.stained_glass.*                    # (default: true) PLACE Stained Glass
+fe.protection.trample.minecraft.stained_glass_pane.*               # (default: true) PLACE Stained Glass Pane
+fe.protection.trample.minecraft.stained_hardened_clay.*            # (default: true) PLACE tile.clayHardenedStained.name
+fe.protection.trample.minecraft.standing_sign.*                    # (default: true) PLACE Sign
+fe.protection.trample.minecraft.sticky_piston.*                    # (default: true) PLACE Sticky Piston
+fe.protection.trample.minecraft.stone.*                            # (default: true) PLACE Stone
+fe.protection.trample.minecraft.stone_brick_stairs.*               # (default: true) PLACE Stone Brick Stairs
+fe.protection.trample.minecraft.stone_button.*                     # (default: true) PLACE Button
+fe.protection.trample.minecraft.stone_pressure_plate.*             # (default: true) PLACE Pressure Plate
+fe.protection.trample.minecraft.stone_slab.*                       # (default: true) PLACE tile.stoneSlab.name
+fe.protection.trample.minecraft.stone_stairs.*                     # (default: true) PLACE Stone Stairs
+fe.protection.trample.minecraft.stonebrick.*                       # (default: true) PLACE Stone Bricks
+fe.protection.trample.minecraft.tallgrass.*                        # (default: true) PLACE Grass
+fe.protection.trample.minecraft.tnt.*                              # (default: true) PLACE TNT
+fe.protection.trample.minecraft.torch.*                            # (default: true) PLACE Torch
+fe.protection.trample.minecraft.trapdoor.*                         # (default: true) PLACE Trapdoor
+fe.protection.trample.minecraft.trapped_chest.*                    # (default: true) PLACE Trapped Chest
+fe.protection.trample.minecraft.tripwire.*                         # (default: true) PLACE Tripwire
+fe.protection.trample.minecraft.tripwire_hook.*                    # (default: true) PLACE Tripwire Hook
+fe.protection.trample.minecraft.unlit_redstone_torch.*             # (default: true) PLACE Redstone Torch
+fe.protection.trample.minecraft.unpowered_comparator.*             # (default: true) PLACE tile.comparator.name
+fe.protection.trample.minecraft.unpowered_repeater.*               # (default: true) PLACE tile.diode.name
+fe.protection.trample.minecraft.vine.*                             # (default: true) PLACE Vines
+fe.protection.trample.minecraft.wall_sign.*                        # (default: true) PLACE Sign
+fe.protection.trample.minecraft.water.*                            # (default: true) PLACE Water
+fe.protection.trample.minecraft.waterlily.*                        # (default: true) PLACE Lily Pad
+fe.protection.trample.minecraft.web.*                              # (default: true) PLACE Cobweb
+fe.protection.trample.minecraft.wheat.*                            # (default: true) PLACE Crops
+fe.protection.trample.minecraft.wooden_button.*                    # (default: true) PLACE Button
+fe.protection.trample.minecraft.wooden_door.*                      # (default: true) PLACE Wooden Door
+fe.protection.trample.minecraft.wooden_pressure_plate.*            # (default: true) PLACE Pressure Plate
+fe.protection.trample.minecraft.wooden_slab.*                      # (default: true) PLACE tile.woodSlab.name
+fe.protection.trample.minecraft.wool.*                             # (default: true) PLACE Wool
+fe.protection.trample.minecraft.yellow_flower.*                    # (default: true) PLACE tile.flower1.name
 ````
