@@ -64,12 +64,12 @@ You want to get the permission for breaking stone blocks. `/itemperm` with stone
 </tr><tr>
 	<td>fe.protection.inventory.[itemname].[meta]</td>
 	<td>Allow or ban certain items.
-	<br>Items will be automatically dropped from players if they enter a zone where they are banned.</td>
+	<br>Items will be automatically dropped <br>from players if they enter a zone where they are banned.</td>
 	<td>true</td>
 </tr><tr>
 	<td>fe.protection.exist.[itemname].[meta]</td>
 	<td>Allow or ban certain items.
-	<br>Items will be automatically DESTROYED from players if they enter a zone where they are banned.</td>
+	<br>Items will be automatically DESTROYED <br>from players if they enter a zone where they are banned.</td>
 	<td>true</td>
 </tr>
 </table>
