@@ -15,6 +15,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 * [Core Features](Core-Features)
 
 ### Feature references
+* [Scripting](JS-Scripting)
 * [Client mod](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/FE-Client-mod)
 * [Afterlife / Deathchests](Afterlife---Deathchests)
 * [Economy](Economy Module)
@@ -22,9 +23,9 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [Plots](Plots)
 * [PlayerLogger] (playerLogger)
 * [Multiworld](Multiworld)
-* [Scripting](Scripting)
-  * [Script arguments](Script-Arguments)
-  * [Script methods](Script-Methods)
+* ~~[Scripting](Scripting)~~
+  * ~~[Script arguments](Script-Arguments)~~
+  * ~~[Script methods](Script-Methods)~~
 * [SignTools](Sign Tools Module)
 * [Ticket](Ticket Module)
 * [Vote](Voting Module)
