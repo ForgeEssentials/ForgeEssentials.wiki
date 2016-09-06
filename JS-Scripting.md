@@ -70,7 +70,7 @@ Even though it is of course possible to write scripts as simple JavaScript, we h
 
 Also you get auto-completion for methods and fields which makes writing scripts a lot easier.
 
-### Setup with Atom
+### Setup for Atom
 
 1. Download and install [Atom](https://atom.io/)
 2. Open Atom settings (Ctrl+,) and install `atom-typescript`
