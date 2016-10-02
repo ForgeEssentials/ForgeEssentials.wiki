@@ -6,14 +6,14 @@
 - [PermissionList_Blocks.txt](PermissionList_Blocks.txt)
 - [PermissionList_Items.txt](PermissionList_Items.txt)
 
-[raw version](https://raw.githubusercontent.com/wiki/ForgeEssentials/ForgeEssentialsMain/PermissionList.txt.md)
+[raw version](https://raw.githubusercontent.com/wiki/ForgeEssentials/ForgeEssentials/PermissionList.txt.md)
 
 ````
 #// ------------ PERMISSIONS LIST ---------- \\#
 #// --------------- 25.08 00:58 ------------ \\#
 #// ----------- Total amount: 2148 --------- \\#
 #// ---------------------------------------- \\#
-can_claim_plot                                                     # (default: true) Permission for Pattern command /giveplot
+/giveplot
 command./calc                                                      # (default: true) 
 command./searchitem                                                # (default: true) 
 command./sel                                                       # (default: true) 
