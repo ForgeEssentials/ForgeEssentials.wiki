@@ -1,5 +1,4 @@
 * [Quickstart](#quickstart)
-* [PlayerLogger](#PlayerLogger)
 
 # Quickstart
 
