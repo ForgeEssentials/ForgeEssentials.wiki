@@ -29,7 +29,7 @@
 /rb confirm      : Confirm rollback and apply changes
 ````
 
-# PlayerLogger
+# Recorded events
 
 ## Setting a filter
 
