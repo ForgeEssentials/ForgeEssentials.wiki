@@ -27,22 +27,22 @@ The wiki is being rewritten, some information may be wrong or missing.
 * ~~[Scripting](Scripting)~~
   * ~~[Script arguments](Script-Arguments)~~
   * ~~[Script methods](Script-Methods)~~
-* [SignTools](Sign Tools Module)
-* [Ticket](Ticket Module)
-* [Vote](Voting Module)
-* [Commands](Commands Module)
+* [Sign Tools](Sign-Tools-Module)
+* [Ticket](Ticket-Module)
+* [Vote](Voting-Module)
+* [Commands](Commands-Module)
 
 ### Modules
 (Stuff below probably outdated)
-* [Teleport](Teleport Module)
-* [World-Border](World-Border Module)
-* [Backup](Backup Module)
-* [Authentication](Authentication Module)
-* [Chat](Chat Module)
+* [Teleport](Teleport-Module)
+* [World-Border](World-Border-Module)
+* [Backup](Backup-Module)
+* [Authentication](Authentication-Module)
+* [Chat](Chat-Module)
 
-### Miscellaneous 
+### Miscellaneous
 * [About ForgeEssentials](About-ForgeEssentials)
 * [Minecraft Forums Post](http://www.minecraftforum.net/topic/1661157-)
-* [Latest beta builds] (http://ci.forgeessentials.com/job/FE/) **WARNING! MAY NOT BE STABLE!**
+* [Latest beta builds](http://ci.forgeessentials.com/job/FE/) **WARNING! MAY NOT BE STABLE!**
 * [About performance improvements](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Tips-on-performance-improvements)
 * [Developer documentation](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Developer-documentation)
