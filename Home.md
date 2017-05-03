@@ -13,6 +13,7 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [**Protection reference**](Protection-%28world-guard%29)  **(MUST READ!!)**
 * [How to set spawn](Guide%3A-How-to-set-spawn)
 * [Core Features](Core-Features)
+* [Players Guide to ForgeEssentials](../Players-Guide-to-ForgeEssentials)
 
 ### Feature references
 * [Scripting](JS-Scripting)
