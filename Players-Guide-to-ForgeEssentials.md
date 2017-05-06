@@ -11,7 +11,7 @@ _“But why doesn’t /sethome work as I always used it?”_
 Because FE (ForgeEssentials) is not a clone of Bukkit Essentials. FE however provides a lot of common functionality. So let’s dive in those fancy commands you can use on a FE powered server!
 
 ### Rules
-Before go any further, this must be done. No one likes rules but remember you are a guest on the server. So be sure you read the rules! On the chat you type in **/rules** and press enter.
+Before going any further, this must be done. No one likes rules but remember you are a guest on the server. So be sure you read the rules! On the chat you type in **/rules** and press enter.
 
 All of the sudden a list of commandments appear.
 
