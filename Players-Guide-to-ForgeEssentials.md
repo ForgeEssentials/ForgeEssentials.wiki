@@ -31,15 +31,17 @@ Well, not so bad after all isn’t it?
 ### Set Home
 So after getting the rules of the server, we can go back to your question. You used to use “/sethome” on Bukkit. That’s great, and easy. You even could set multiple homes with that command. FE does provide you to set only ONE single home.
 
-On the chat line you type **/home set here** and all of the sudden you have a home to teleport to. It’s up to you build that home around this position though.
+On the chat line you type **/home here** and all of the sudden you have a home to teleport to. It’s up to you build that home around this position though.
 <table><tr>
   <th>Command</th>
   <th>Explanation</th>
 </tr><tr>
-  <td>/home set here</td>
+  <td>/home here<br>
+      /fehome here</td>
   <td>Set’s your home to your current position.</td>
 </tr><tr>
-  <td>/home</td>
+  <td>/home<br>
+      /fehome</td>
   <td>Warps you to your home unless you haven’t set your home yet.</td>
 </tr>
 </table>
