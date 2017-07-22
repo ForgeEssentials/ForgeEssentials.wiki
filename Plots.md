@@ -1,5 +1,5 @@
 **Note about plots:**  
-The plot feature is still considered as a beta-feature. Even though plots work quite good already, keep in mind that some settings or even complete plots might be lost when upgrading FE, until this feature is finished.
+The plot feature is still considered as a beta-feature. Even though plots work quite well already, keep in mind that some settings or even complete plots might be lost when upgrading FE, until this feature is finished.
 
 # Quickstart
 
