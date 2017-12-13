@@ -7,7 +7,7 @@ Command Usage                         |Permission Node      |Description
 `/ap <zone> enable`                   |`fe.perm.autoPromote`|Enables autopromote for that zone.
 `/ap <zone> <disable>`                |`fe.perm.autoPromote`|Disables autopromote for that zone.
 `/ap <zone> edit add <number> <group>`|`fe.perm.autoPromote`|Add a group to a numbered position the list.
-`/ap <zone> edit delete <number>`     |`fe.perm.autoPromote`|Add a numbered position from the list.
+`/ap <zone> edit delete <number>`     |`fe.perm.autoPromote`|Delete a numbered position from the list.
 `/ap <zone> message [get]`            |`fe.perm.autoPromote`|Get the current message
 `/ap <zone> message enable`           |`fe.perm.autoPromote`|Enables the autopromote message for that zone.
 `/ap <zone> message disable`          |`fe.perm.autoPromote`|Disables the autopromote message for that zone.
