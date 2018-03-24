@@ -76,7 +76,7 @@ Teleport player to target
 * ``/tppos x y z``  
 Teleport to a position
 
-For teleporting to a different dimension use [``/mwtp``](#mwtp)
+For teleporting to a different dimension use [``/mwtp``](Multiworld#mwtp-name-player-x-y-z)
 
 ### ``/warp``
 * ``/warp``  
