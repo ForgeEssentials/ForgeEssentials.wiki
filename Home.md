@@ -24,6 +24,7 @@ The wiki is being rewritten, some information may be wrong or missing.
   * [Plots](Plots)
 * [PlayerLogger](PlayerLogger)
 * [Multiworld](Multiworld)
+* [JS Scripting](JS-Scripting)
 * ~~[Scripting](Scripting)~~
   * ~~[Script arguments](Script-Arguments)~~
   * ~~[Script methods](Script-Methods)~~
