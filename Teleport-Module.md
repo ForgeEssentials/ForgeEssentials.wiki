@@ -79,7 +79,7 @@ Teleport to a position
 For teleporting to a different dimension use [``/mwtp``](Multiworld#mwtp-name-player-x-y-z)
 
 ### ``/warp``
-* ``/warp``  
+* ``/warp list``  
 Retrieve a list of warppoints
 * ``/warp <warpname>``  
 Teleport to a warp point
