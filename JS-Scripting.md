@@ -79,4 +79,10 @@ Also, you get auto-completion for methods and fields, which makes writing script
 
 ForgeEssentials should have already created the necessary `tsconfig.json`, `mc.d.ts` and `fe.d.ts` inside the JScripting directory to help you start coding right out of the box.
 
+### Setup for Visual Studio Code
+
+1. Download and install [Visual Studio Code](https://code.visualstudio.com/download)
+2. In Visual Studio Code, open the directory `./ForgeEssentials/JScripting`
+3. Create your own .ts file and start coding!
+
 <div style="height: 500px"></div>
