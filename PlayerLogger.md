@@ -5,7 +5,7 @@
 ## Checking logs
 
 - Equip the default minecraft clock item
-- Left click a block to check the log of the clock
+- Left click a block to check the log of the block
   - Right click to check the block adjacent to the side of the block you clicked
 - Click multiple times to go further back in time
 
