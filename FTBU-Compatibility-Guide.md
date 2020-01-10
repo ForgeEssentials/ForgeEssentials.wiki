@@ -1,0 +1,26 @@
+FTBU is not compatible with FE out of the box.  There are some additional configuration steps you must follow to get FTBU to work with FE.
+
+a) Disable Ranks
+ranks {
+    ...
+    # Enables ranks and adds command.x permissions and allows ranks to control them.
+    B:enabled=false
+    ...
+    # Adds chat colors/rank-specific syntax.
+    B:override_chat=false
+    ...
+}
+b) Disable AFK
+c) Disable Commands
+Commands (
+B:back=false
+B:fly=false
+B:heal=false
+B:home=false
+B:mute=false
+B:nick=false
+B:ranks=false
+B:tpa=false
+B:warp=false
+B:spawn=false
+)
