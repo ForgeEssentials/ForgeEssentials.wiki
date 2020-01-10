@@ -1,6 +1,7 @@
 FTBU is not compatible with FE out of the box.  There are some additional configuration steps you must follow to get FTBU to work with FE.
 
 a) Disable Ranks
+```
 ranks {
     ...
     # Enables ranks and adds command.x permissions and allows ranks to control them.
@@ -10,8 +11,11 @@ ranks {
     B:override_chat=false
     ...
 }
+```
 b) Disable AFK
+
 c) Disable Commands
+```
 Commands (
 B:back=false
 B:fly=false
@@ -24,3 +28,4 @@ B:tpa=false
 B:warp=false
 B:spawn=false
 )
+```
