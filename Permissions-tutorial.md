@@ -39,6 +39,11 @@ You can use [minecraft formatting codes](http://minecraft.gamepedia.com/Formatti
 
 ---
 
+# Common Issues
+
+- Command still says permission denied after giving it the correct permission node.
+  - Check that you have FTBU installed and if so follow the FTBU comparability guide [here](https://github.com/ForgeEssentials/ForgeEssentials/wiki/FTBU-Compatibility-Guide)
+
 # Permissions
 
 Permissions consist of nodes.  
