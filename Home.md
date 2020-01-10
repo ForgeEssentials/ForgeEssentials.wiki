@@ -44,6 +44,7 @@ The wiki is being rewritten, some information may be wrong or missing.
 
 ### Miscellaneous
 * [About ForgeEssentials](About-ForgeEssentials)
+* [Discord](https://discord.gg/FNRQjmr)
 * [Minecraft Forums Post](http://www.minecraftforum.net/topic/1661157-)
 * [Latest beta builds](http://ci.forgeessentials.com/job/FE/) **WARNING! MAY NOT BE STABLE!**
 * [About performance improvements](https://github.com/ForgeEssentials/ForgeEssentialsMain/wiki/Tips-on-performance-improvements)
