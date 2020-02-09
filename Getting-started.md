@@ -17,9 +17,9 @@ If your server crashes after adding FE, please make sure you use the latest vers
 
 The ForgeEssentials client mod is an *optional* mod that can be added to the client to provide additional features. This is especially useful for server admins, because one of these features allows you to see selections in the world. See the [ForgeEssentials client mod page](FE-Client-mod) for more information.
 
-## WorldEdit
+## WorldEdit (Available [here](https://www.curseforge.com/minecraft/mc-mods/worldedit))
 
-ForgeEssentials comes with WorldEdit in-box. WorldEdit is a powerful and flexible world-editing toolkit, and provides selection services for FE if installed. FE also regulates permissions for WorldEdit commands.
+ForgeEssentials comes with WorldEdit comparability. WorldEdit is a powerful and flexible world-editing toolkit, and provides selection services for FE if installed. FE also regulates permissions for WorldEdit commands.
 
 Please refer to [EngineHub's wiki](http://wiki.sk89q.com/wiki/WorldEdit) for more information on WorldEdit.
 
