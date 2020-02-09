@@ -21,7 +21,7 @@ The ForgeEssentials client mod is an *optional* mod that can be added to the cli
 
 ForgeEssentials comes with WorldEdit comparability. WorldEdit is a powerful and flexible world-editing toolkit, and provides selection services for FE if installed. FE also regulates permissions for WorldEdit commands.
 
-Please refer to [EngineHub's wiki](http://wiki.sk89q.com/wiki/WorldEdit) for more information on WorldEdit.
+Please refer to [EngineHub's wiki](https://worldedit.enginehub.org/en/latest/) for more information on WorldEdit.
 
 # 2) Basic configuration
 
