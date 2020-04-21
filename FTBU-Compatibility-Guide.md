@@ -13,19 +13,29 @@ ranks {
 }
 ```
 b) Disable AFK
+```
+afk {
+    # Enables afk timer.
+    B:enabled=false
+```
 
 c) Disable Commands
 ```
-Commands (
-B:back=false
-B:fly=false
-B:heal=false
-B:home=false
-B:mute=false
-B:nick=false
-B:ranks=false
-B:tpa=false
-B:warp=false
-B:spawn=false
-)
+commands {
+    B:back=false
+    B:chunks=true
+    B:fly=false
+    B:heal=false
+    B:home=false
+    B:inv=false
+    ..
+    B:mute=false
+    ..
+    B:nick=false
+    B:ranks=false
+    ..
+    B:tpa=false
+    ..
+    B:warp=false
+}
 ```
