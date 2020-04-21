@@ -1,4 +1,4 @@
-FTBU is not compatible with FE out of the box.  There are some additional configuration steps you must follow to get FTBU to work with FE.
+FTB Utilities (FTBU) is not compatible with FE out of the box.  There are some additional configuration steps you must follow to get FTBU to work with FE. Edit these in your `ftbutilities.cfg`:
 
 a) Disable Ranks
 ```
