@@ -56,7 +56,7 @@ FEServer.registerCommand({
 });
 ````
 
-[More examples available from project repository.](https://github.com/ForgeEssentials/ForgeEssentials/tree/develop/jscripting)
+[More examples available from project repository.](https://github.com/ForgeEssentials/FEJSScripts)
 
 ## API
 
