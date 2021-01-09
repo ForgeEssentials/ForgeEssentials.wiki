@@ -23,8 +23,13 @@ ForgeEssentials comes with WorldEdit comparability. WorldEdit is a powerful and 
 
 Please refer to [EngineHub's wiki](https://worldedit.enginehub.org/en/latest/) for more information on WorldEdit.
 
-# 2) Basic configuration
+# 2) Basic configuration **STUB**
+YOU NEED TO RUN YOUR SERVER ONCE AND HAVE A WORLD GENERATED TO CONFIGURE USING FILES.
+Locate your Config file Example: \AllTheMods6Server\world\serverconfig\ftbessentials-server.toml
+Within this, you may set how long in between each command may be executed and other general settings.
 
-# 3) Permissions
+# 3) Permissions **STUB**
+https://github.com/ForgeEssentials/ForgeEssentials/wiki/Permissions-tutorial
 
-# 4) Advanced configuration
+# 4) Advanced configuration **STUB**
+https://github.com/ForgeEssentials/ForgeEssentials/wiki/Guide%3A-How-to-set-spawn
