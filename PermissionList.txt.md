@@ -559,6 +559,7 @@ plot_free                                                          # (default: t
 worldedit.*                                                        # (OP only: true) 
 worldedit.analysis.count                                           # (OP only: true) 
 worldedit.analysis.distr                                           # (OP only: true) 
+worldedit.anyblock                                                 # (OP only: true) Allows usage of disallowed blocks in the WorldEdit configuration
 worldedit.biome.info                                               # (OP only: true) 
 worldedit.biome.list                                               # (OP only: true) 
 worldedit.biome.set                                                # (OP only: true) 
@@ -596,15 +597,21 @@ worldedit.help                                                     # (OP only: t
 worldedit.history.clear                                            # (OP only: true) 
 worldedit.history.redo                                             # (OP only: true) 
 worldedit.history.undo                                             # (OP only: true) 
+worldedit.inventory.unrestricted                                   # (OP only: true) Override the use-inventory option if enabled in the WorldEdit configuration
 worldedit.limit                                                    # (OP only: true) 
+worldedit.limit.unrestricted                                       # (OP only: true) Allow players to set a limit higher than the maximum in the WorldEdit configuration 
 worldedit.listchunks                                               # (OP only: true) 
 worldedit.navigation.ascend                                        # (OP only: true) 
 worldedit.navigation.ceiling                                       # (OP only: true) 
 worldedit.navigation.descend                                       # (OP only: true) 
 worldedit.navigation.jumpto.command                                # (OP only: true) 
-worldedit.navigation.thru.command                                  # (OP only: true) 
+worldedit.navigation.jumpto.tool                                   # (OP only: true) Allow usage of the navigation wand’s /jumpto shortcut (left click)
+worldedit.navigation.thru.command                                  # (OP only: true)
+worldedit.navigation.thru.tool                                     # (OP only: true) Allow usage of the navigation wand’s /thru shortcut (right click)
 worldedit.navigation.unstuck                                       # (OP only: true) 
 worldedit.navigation.up                                            # (OP only: true) 
+worldedit.override.bedrock                                         # (OP only: true) Allow breaking of bedrock with the super-pickaxe tool
+worldedit.override.data-cycler                                     # (OP only: true) Allow cycling non-whitelisted blocks with the data cycler tool
 worldedit.regen                                                    # (OP only: true) 
 worldedit.region.center                                            # (OP only: true) 
 worldedit.region.curve                                             # (OP only: true) 
@@ -626,6 +633,7 @@ worldedit.removeabove                                              # (OP only: t
 worldedit.removebelow                                              # (OP only: true) 
 worldedit.removenear                                               # (OP only: true) 
 worldedit.replacenear                                              # (OP only: true) 
+worldedit.report.pastebin                                          # (OP only: true) Allow uploading report files to pastebin automatically with the /worledit report command
 worldedit.scripting.execute                                        # (OP only: true) 
 worldedit.selection.chunk                                          # (default: true) 
 worldedit.selection.contract                                       # (default: true) 
@@ -635,11 +643,13 @@ worldedit.selection.inset                                          # (default: t
 worldedit.selection.outset                                         # (default: true) 
 worldedit.selection.pos                                            # (default: true) 
 worldedit.selection.shift                                          # (default: true) 
-worldedit.selection.size                                           # (default: true) 
+worldedit.selection.size                                           # (default: true)
+worldedit.setnbt                                                   # (OP only: true) Allow setting extra data on blocks such as signs or chests 
 worldedit.snapshots.restore                                        # (OP only: true) 
 worldedit.snow                                                     # (OP only: true) 
 worldedit.superpickaxe                                             # (OP only: true) 
 worldedit.thaw                                                     # (OP only: true) 
+worldedit.timeout.unrestricted                                     # (OP only: true) Allow setting the calculation timeout via //timeout higher than the maximum in the WorldEdit configuration
 worldedit.tool.data-cycler                                         # (OP only: true) 
 worldedit.tool.deltree                                             # (OP only: true) 
 worldedit.tool.farwand                                             # (OP only: true) 
