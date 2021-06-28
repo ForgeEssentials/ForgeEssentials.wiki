@@ -5,3 +5,16 @@ When the Voting module is enabled, scripts in the 'ForgeEssentials/scripts/serve
 To add a reward, simply create a script in that folder that runs a specified command or set of commands when the vote is issued.
 
 For more information on scripting visit [Here](Scripting)
+
+[update 2021-06-29 (needs formatting)] 
+A demo JS script that is triggered by the onVote event:
+```// Server.chatConfirm("Voting script loaded!");
+function onServervote(sender: mc.ICommandSender) {
+    //Server.chatConfirm("Vote event callled");
+    Server.runCommand(sender.doAs(null, true), 'wallet', sender.getPlayer().getName(), 'add', 100);
+    sender.chatConfirm('You are rewarded for voting ' + sender.getPlayer().getName() + '!' );
+
+}
+
+// Server.registerEvent("onServervote", onServervote);
+```
