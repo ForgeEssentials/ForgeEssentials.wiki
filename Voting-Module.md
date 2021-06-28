@@ -1,4 +1,4 @@
-**_Last updated for forgeessentials-1.7.10-1.4.4.1174_**
+**_Last updated for forgeessentials-1.12.2-1.4.x_**
 
 When the Voting module is enabled, scripts in the 'ForgeEssentials/scripts/servervote' folder will be executed when a player votes.
 
