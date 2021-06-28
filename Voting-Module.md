@@ -4,7 +4,7 @@ When the Voting module is enabled, scripts in the 'ForgeEssentials/scripts/serve
 
 To add a reward, simply create a script in that folder that runs a specified command or set of commands when the vote is issued.
 
-For more information on scripting visit [Here](Scripting)
+For more information on scripting visit [Here](https://github.com/ForgeEssentials/FEJSScripts)
 
 [update 2021-06-29 (needs formatting)] 
 A demo JS script that is triggered by the onVote event:
