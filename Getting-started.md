@@ -4,10 +4,10 @@
 ForgeEssentials requires Java 8 or newer versions of Java. It is suggested to uninstall all old versions of JRE, install [the newest JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html), then restart your computer before installing ForgeEssentials.
 
 ## [Forge](http://files.minecraftforge.net/) Version
-To be able to run the current ForgeEssentials mod for Minecraft 1.7.10, Forge version 10.13.4.1558 is required.
-To be able to run the current ForgeEssentials mod for Minecraft 1.8.x, Forge version ??.??.?.???? is required.
-To be able to run the current ForgeEssentials mod for Minecraft 1.12.2, Forge version 14.23.5.2855 is required.
-To be able to run the current ForgeEssentials mod for Minecraft 1.16.5, Forge version 36.2.34+ is required.
+* To be able to run the current ForgeEssentials mod for Minecraft 1.7.10, Forge version 10.13.4.1558 is required.
+* To be able to run the current ForgeEssentials mod for Minecraft 1.8.x, Forge version ??.??.?.???? is required.
+* To be able to run the current ForgeEssentials mod for Minecraft 1.12.2, Forge version 14.23.5.2855 is required.
+* To be able to run the current ForgeEssentials mod for Minecraft 1.16.5, Forge version 36.2.34+ is required.
 
 ## Server mod
 
@@ -30,7 +30,7 @@ YOU NEED TO RUN YOUR SERVER ONCE AND HAVE A WORLD GENERATED TO CONFIGURE USING F
 Locate your Config files:
 * 1.17.10-1.12.2 -Main config file is found at /yourServerFolder/ForgeEssentials/main.cfg
 * 1.16.5+        -Main config file is found at /yourServerFolder/ForgeEssentials/main.toml and Modules config is found at /yourServerFolder/ForgeEssentials/Modules.cfg
-Within this, you may set how long in between each command may be executed and other general settings.
+* Within this folder, you may find settings for every module separated into the appropriate toml/cfg files.
 
 # 3) Permissions **STUB**
 https://github.com/ForgeEssentials/ForgeEssentials/wiki/Permissions-tutorial
