@@ -34,7 +34,9 @@ Request a player to pay you a specified amount.
 Pays a player from your own wallet.
 
 # Shop Setup
-You can setup shops on your sever by using command blocks (make sure they are enabled on your server).
+Shops can be setup using signs [explained here](https://github.com/ForgeEssentials/ForgeEssentials/wiki/Shops)
+
+You can also setup shops on your sever by using command blocks (make sure they are enabled on your server).
 
 ### `/paidcommand`
 `/paidcommand <playername> <amount> <command...>`  
