@@ -62,7 +62,7 @@ FEServer.registerCommand({
 
 The API is fully documented as TypeScript typings, which is automatically generated from the internal wrapper classes used to access Minecraft / Forge / ForgeEssentials features.
 
-[Type definition files (`mc.d.ts` and `fe.d.ts`)](https://github.com/ForgeEssentials/ForgeEssentials/tree/develop/jscripting)  are available from project repository and should be included when writing scripts with a compatible TypeScript editor like [Atom](https://atom.io/).
+[Type definition files (`mc.d.ts` and `fe.d.ts`)](https://github.com/ForgeEssentials/ForgeEssentials/releases)  are attached to the release and should be included when writing scripts with a compatible TypeScript editor like [Atom](https://atom.io/).
 
 ## Typescript
 
