@@ -58,8 +58,8 @@ Bruce is scared of Members griefing his house, so he asks us to make a World Gua
 
 5. If you have problems getting the protection to work, try the following two commands (I recommend only using one at a time) to test the permissions:
   
-  `/p debug` To show the tested permissions and in which zone and for which group they are registered
-  `/protectdebug` To show the tested protection-permissions
+  * `/p debug` To show the tested permissions and in which zone and for which group they are registered
+  * `/protectdebug` To show the tested protection-permissions
   For both commands to show anything, you need to do some actions in the world with your player.
 
 This is it!  
