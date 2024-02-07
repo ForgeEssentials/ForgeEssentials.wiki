@@ -4,7 +4,7 @@
 ForgeEssentials requires Java 8 or newer versions of Java. It is suggested to uninstall all old versions of JRE, install [the newest JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html), then restart your computer before installing ForgeEssentials.
 
 ## [Forge](http://files.minecraftforge.net/) Version
-* To be able to run the current ForgeEssentials mod for Minecraft 1.7.10, Forge version 10.13.4.1558 is required.
+* To be able to run the current ForgeEssentials mod for Minecraft 1.7.10, Forge version 10.13.4.1558+ is required.
 * To be able to run the current ForgeEssentials mod for Minecraft 1.8.x, Forge version ??.??.?.???? is required.
 * To be able to run the current ForgeEssentials mod for Minecraft 1.12.2, Forge version 14.23.5.2855 is required.
 * To be able to run the current ForgeEssentials mod for Minecraft 1.16.5, Forge version 36.2.34+ is required.
