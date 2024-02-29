@@ -8,7 +8,7 @@ Multiworld allows dynamic creation of new, individual dimensions in Minecraft.
 
 `/mw` is the central management command for multiworld and allows creation and deletion of worlds. It has a few sub-commands, which are explained in the following chapters:
 
-### /mw create &lt;name> [provider] [type] [seed]
+### /mw create &lt;name> [provider] [type] [seed] [generatorOptions]
 
 This command allows you to create a new multiworld. Multiworld are referenced by names instead of dimension-IDs, because the dimenion-IDs **can** change upon server restart.
 
@@ -22,6 +22,13 @@ Currently the following values are supported:
 - flat
 - largeBiomes
 - amplified
+
+The `seed` defines the seed used for random generation. If you want to define `generatorOptions` then just enter `-` as seed to ignore the parameter and generate a random seed.
+
+The `generatorOptions` argument defines generator options. You probably know what you do if you want to define them. You don't need to escape the argument with quotes or similar, just add them to the end of the command. A basic example:
+```
+{"seaLevel"\:63}
+```
 
 ### /mw delete &lt;name>
 
