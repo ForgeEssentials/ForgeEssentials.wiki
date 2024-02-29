@@ -27,7 +27,7 @@ The `seed` defines the seed used for random generation. If you want to define `g
 
 The `generatorOptions` argument defines generator options. You probably know what you do if you want to define them. You don't need to escape the argument with quotes or similar, just add them to the end of the command. A basic example:
 ```
-{"seaLevel"\:63}
+{"seaLevel":63}
 ```
 
 ### /mw delete &lt;name>
