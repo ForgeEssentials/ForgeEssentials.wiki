@@ -8,6 +8,7 @@ providing rich features and high performance.
 
 ForgeEssentials also automatically generates type definitions for all available features so you can not only write your scripts in oldschool JavaScript, but instead use TypeScript, which will provide awesome features like API documentation, code completion and error detection.
 
+**Note, you still need to transpile your Type Script files back to Javascript since FE can't transpile Typescript natively.***
 <!-- TODO: insert sample gif here? -->
 
 ## Example
