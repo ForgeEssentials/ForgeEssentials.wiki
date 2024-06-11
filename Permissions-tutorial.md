@@ -129,6 +129,15 @@ That way you can also make any group the default group, for example `members`:
 
 That will make any permissions applied to `members` also apply to `_GUESTS_`.
 
+Permission inheritance works recursively too. You could take this `members` group, and include it into a `veterans` group, and `veterans` would receive the permissions from both `members` and `_GUESTS_`, like so:
+
+````
+/p group _GUESTS_ include add members
+/p group members include add veterans
+````
+
+You can check which groups a user has gained strictly without includes through `/p user <player> group`, and you can check their total group inheritance through `/p user <player>`
+
 # Zones
 
 There exist three types of zones that can be used on a server:
