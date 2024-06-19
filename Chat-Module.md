@@ -34,6 +34,11 @@ Sends a message to someone which can be read later.
 `fe.chat.msg`  
 Sends a message directly to a player. Sends a private message.
 
+**_Group Msg_**  
+`/gmsg (<group>) <message>`  
+`fe.chat.groupmessage`  
+Sends a message to a group, where `<group>` is the FE group name, as written in `permissions.json` (example: `_GUESTS_`)
+
 **_Mute_**  
 `/mute <playername>`  
 `fe.chat.mute`  
