@@ -7,7 +7,7 @@ ranks {
     # Enables ranks and adds command.x permissions and allows ranks to control them.
     B:enabled=false
 
-# Allow to configure commands with ranks. Disable this if you want to use other permission mod for that.
+    # Allow to configure commands with ranks. Disable this if you want to use other permission mod for that.
     B:override_commands=true
     ...
     # Adds chat colors/rank-specific syntax.
