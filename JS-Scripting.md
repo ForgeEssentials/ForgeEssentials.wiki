@@ -142,6 +142,8 @@ What this command does, is installs TypeScript "globally" to be used anywhere on
 
 4. Run `tsc yourscript.ts`
 
+Newer versions of tsc ignore the tsconfig file if you specify a ts file it seems.  To work around, either run tsc at the project level, (no arguments), or instruct tsc to only use the es5 lib.  ex: `tsc -lib es5  mc.d.ts fe.d.ts yourscript.ts`
+
 This will now transpile `yourscript.ts` and write the output to the `JScripting` folder as `yourscript.js`
 
 And that's it! Fire up your server, and try out your new command!
