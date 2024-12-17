@@ -10,6 +10,7 @@ When using TypeScript to write your script, if you are doing something wrong, yo
 
 However, **you will need to transpile your TypeScript files back to Javascript, since ForgeEssentials cannot transpile Typescript natively.**
 
+Alternatively, you can run `/script upgrade` to convert a pattern script (per legacy scripting [documentation](https://github.com/ForgeEssentials/ForgeEssentials/wiki/Scripting)) into a Javascript script.
 ## Editor Setup
 
 You will need an editor to make scripts. You can use any editor of your choice, but if you don't have one, we recommend Visual Studio Code.
