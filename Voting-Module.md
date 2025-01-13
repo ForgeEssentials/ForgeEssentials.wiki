@@ -8,6 +8,7 @@ For more information on scripting visit [Here](https://github.com/ForgeEssential
 
 [update 2021-06-29 (needs formatting)] 
 A demo TS script that is triggered by the onVote event:
+
 (note: needs to be transpiled to Javascript.  In this example, simply removing `: mc.ICommandSender` will do the trick)
 
 ```// Server.chatConfirm("Voting script loaded!");
