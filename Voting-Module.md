@@ -1,6 +1,7 @@
 **_Last updated for forgeessentials-1.12.2-1.4.x_**
 
 When the Voting module is enabled, scripts in the 'ForgeEssentials/scripts/servervote' folder will be executed when a player votes.
+(Note: any folder will work as long as a script has the onServerVote event method in it.)
 
 To add a reward, simply create a script in that folder that runs a specified command or set of commands when the vote is issued.
 
